@@ -1,1 +1,4 @@
-Welcome to the group-notes wiki!
+# Welcome to the EdgeVU research group!
+
+We focus on research of computer systems for edge computing
+

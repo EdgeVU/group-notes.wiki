@@ -7,3 +7,5 @@
 ## Surveys 
   * Orchestrating the Development Lifecycle of Machine Learning-based IoT Applications: A Taxonomy and Survey, ACM CSUR Aug 2020 ([link](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3398020))
     * Should give state of the art about ML and Edge stuff 
+## Groups 
+  * [https://www-users.cs.umn.edu/~weiss039/pubs.htm](https://www-users.cs.umn.edu/~weiss039/pubs.htm)

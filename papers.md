@@ -3,6 +3,7 @@
    * Put your picks and small summary | expectations here. 
 ### ACM SEC 
    * Put your picks and small summary | expectations here. 
+   *  Position Paper: Towards a Robust Edge-Native Storage System (SEC 2020) 
 
 ## Surveys 
   * Orchestrating the Development Lifecycle of Machine Learning-based IoT Applications: A Taxonomy and Survey, ACM CSUR Aug 2020 ([link](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3398020))

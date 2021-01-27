@@ -4,5 +4,5 @@ We focus on research of computer systems for edge computing
 
 [[papers]]
 
-[[deadlines]]
+[[deadlines-and-plan]]
 

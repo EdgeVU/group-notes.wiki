@@ -11,5 +11,9 @@
     * Should give state of the art about ML and Edge stuff 
   * Edge-Oriented Computing Paradigms: A Survey on Architecture Design and System Management, ACM CSUR, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3154815, June 2018. 
     * Should give details about edge infrastructure  
+
 ## Groups 
   * [https://www-users.cs.umn.edu/~weiss039/pubs.htm](https://www-users.cs.umn.edu/~weiss039/pubs.htm)
+
+## Tools / Applications
+  * George et al 2020. OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf

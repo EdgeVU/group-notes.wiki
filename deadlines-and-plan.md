@@ -9,7 +9,6 @@
   - Abstract registration: April 2nd, 2021
   - Full Paper Submission: April 9th, 2021
   - https://sc21.supercomputing.org/submit/paper-submissions/
-* Supercomputing? 
   - 
 * Giulia: SEC (?)
 * Matthijs: SC (?)

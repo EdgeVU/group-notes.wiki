@@ -17,3 +17,4 @@
 
 ## Tools / Applications
   * George et al 2020. OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
+    * Application and infrastructure for edge computing experiments

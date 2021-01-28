@@ -19,8 +19,9 @@ Tools:
 
 Paper ideas:
 * Benchmarking at the edge
-** Spec group worked on creating such a benchmark, but it was dropped due to there not being enough interested people
-** Do work in our current group for a few months, then maybe organize a workshop to bring in more people to this research area
+  * Spec group worked on creating such a benchmark, but it was dropped due to there not being enough interested people
+  * Do work in our current group for a few months, then maybe organize a workshop to bring in more people to this research area
+  * Take a look at cloud benchmarks: How can we transfer it to the edge. Holistic overview: Only reporting energy usage or performance won't help, need to combine metrics to create a clear picture.
 * Reference architecture for edge RM&S (Matthijs)
 * Evaluating consistency protocols based on latency of used technology (Giulia)
 

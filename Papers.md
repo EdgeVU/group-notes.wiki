@@ -22,3 +22,5 @@
 ## Edge Paper Shortlist
   * Satyanarayanan et al 2019. The Computing Landscape of the 21st Century. HotMobile. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357
     * Introduction to the 4 tier infrastructure model for edge computing
+  * Mortazavi et al 2017. CloudPath: A Multi-Tier Cloud Computing Framework. SEC. https://cse.buffalo.edu/faculty/tkosar/cse710_spring19/mortavazi-sec17.pdf
+    * Scheduling workload across the entire path from sensor to cloud, not just on a single edge node

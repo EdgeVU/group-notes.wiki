@@ -26,3 +26,5 @@
     * Scheduling workload across the entire path from sensor to cloud, not just on a single edge node
   * Khare et al 2019. Linearize, predict and place: Minimizing the Makespan for edge-based stream processing of directed acyclic graphs. SEC. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363315
     * How to schedule and execute a multi-process application (DAG) in the edge
+  * Zhang et al 2020. EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes. HotEdge. https://www.usenix.org/system/files/hotedge20_paper_zhang.pdf
+    * Load balancing in the edge based on network traffic

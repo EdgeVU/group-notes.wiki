@@ -24,3 +24,5 @@
     * Introduction to the 4 tier infrastructure model for edge computing
   * Mortazavi et al 2017. CloudPath: A Multi-Tier Cloud Computing Framework. SEC. https://cse.buffalo.edu/faculty/tkosar/cse710_spring19/mortavazi-sec17.pdf
     * Scheduling workload across the entire path from sensor to cloud, not just on a single edge node
+  * Khare et al 2019. Linearize, predict and place: Minimizing the Makespan for edge-based stream processing of directed acyclic graphs. SEC. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363315
+    * How to schedule and execute a multi-process application (DAG) in the edge

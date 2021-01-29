@@ -28,3 +28,7 @@
     * How to schedule and execute a multi-process application (DAG) in the edge
   * Zhang et al 2020. EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes. HotEdge. https://www.usenix.org/system/files/hotedge20_paper_zhang.pdf
     * Load balancing in the edge based on network traffic
+  * Shillaker et al 2020. FAASM: Lightweight isolation for efficient stateful serverless computing. ATC. https://www.usenix.org/system/files/atc20-shillaker.pdf
+    * Serverless stateful resource management
+  * Gadepalli et al 2020. Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge. Middleware. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3423211.3425680
+    * Serverless stateless RM&S in the edge

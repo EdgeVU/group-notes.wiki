@@ -18,3 +18,7 @@
 ## Tools / Applications
   * George et al 2020. OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
     * Application and infrastructure for edge computing experiments
+
+## Edge Paper Shortlist
+  * Satyanarayanan et al 2019. The Computing Landscape of the 21st Century. HotMobile. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357
+    * Introduction to the 4 tier infrastructure model for edge computing

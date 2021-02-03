@@ -27,8 +27,8 @@ Paper ideas:
 
 Next meeting:
 * Pick an edge application, research what kind of infrastructure / tools are needed to deploy this application, and deploy it. What part of it is edge specific compared to normal cloud solutions?
-** Machine learning, stateless (Matthijs)
-** Federated learning, self-driving cars, stateful (Giulia)
+  * Machine learning, stateless (Matthijs)
+  * Federated learning, self-driving cars, stateful (Giulia)
 * Paper plan: What is the story, give a small pitch (+ write a paper introduction)
 
 ## 21/1/2021

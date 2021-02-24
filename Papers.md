@@ -11,6 +11,10 @@
     * Should give state of the art about ML and Edge stuff 
   * Li et al 2018. Edge-Oriented Computing Paradigms: A Survey on Architecture Design and System Management. ACM CSUR. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3154815 
     * Should give details about edge infrastructure  
+  * Resource Management in Fog/Edge Computing: A Survey on Architectures, Infrastructure, and Algorithms, https://dl.acm.org/doi/abs/10.1145/3326066, ACM Surveys, September 2019. 
+    * Resource management at the edge 
+
+
 
 ## Groups 
   * [https://www-users.cs.umn.edu/~weiss039/pubs.htm](https://www-users.cs.umn.edu/~weiss039/pubs.htm)

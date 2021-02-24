@@ -4,6 +4,13 @@ What we have done in the last three weeks:
 * Giulia: Working on a edge / storage vision paper, submission is this Friday. Started with a simple application setup for the edge using Cassandra
 * Matthijs: Created a simple stateless machine learning pipeline for the edge. Started working on the reference architecture for resource management at the edge paper
 
+We need to create an infrastructure on which we can run our edge experiments:
+* Find a 'killer app' that all 3 phd students can use (Something with a shared state like an online game?)
+* Simulate real world network delay between endpoints using tc
+  * Need some trace or data about exact behaviour of real network traffic
+  * This is probably difficult to find for 5g, so focus on doing this for 4g for the time being
+* Create Usenix and ACM latex templates for offline latex compilation, and add them to github (instead of using overleaf)
+
 To do for next meeting (10/3/2021):
 * George: Determine what to do for a first paper
 * Giulia: Finish writing the edge vision paper and submit it. Continue with setting up an infrastructure for stateful edge applications using Cassandra

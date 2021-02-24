@@ -11,6 +11,10 @@ We need to create an infrastructure on which we can run our edge experiments:
   * This is probably difficult to find for 5g, so focus on doing this for 4g for the time being
 * Create Usenix and ACM latex templates for offline latex compilation, and add them to github (instead of using overleaf)
 
+Notes on the current edge application infrastructure
+* Giulia: Try to avoid using epbf unless it is really needed for the next paper
+* Matthijs: Try using either firecracker or kubeedge as a resource management / scheduling framework for the edge. These frameworks already have a lot of functionalities that you want.
+
 To do for next meeting (10/3/2021):
 * George: Determine what to do for a first paper
 * Giulia: Finish writing the edge vision paper and submit it. Continue with setting up an infrastructure for stateful edge applications using Cassandra

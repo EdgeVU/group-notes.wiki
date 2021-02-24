@@ -1,3 +1,14 @@
+## 24/2/2021
+What we have done in the last three weeks:
+* George: Just started his PhD, so he is still exploring / reading papers
+* Giulia: Working on a edge / storage vision paper, submission is this Friday. Started with a simple application setup for the edge using Cassandra
+* Matthijs: Created a simple stateless machine learning pipeline for the edge. Started working on the reference architecture for resource management at the edge paper
+
+To do for next meeting (10/3/2021)
+* George: Determine what to do for a first paper
+* Giulia: Finish writing the edge vision paper and submit it. Continue with setting up an infrastructure for stateful edge applications using Cassandra
+* Matthijs: Continue working on the reference architecture paper, finish the introduction / background and create a selection of resource managers to focus on.
+
 ## 27/1/2021
 Applications for the edge:
 * Machine learning (object detection, face recognition etc)

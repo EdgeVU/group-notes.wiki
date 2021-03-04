@@ -18,6 +18,7 @@
 
 ## Groups 
   * [https://www-users.cs.umn.edu/~weiss039/pubs.htm](https://www-users.cs.umn.edu/~weiss039/pubs.htm)
+  * UC SB [https://sites.cs.ucsb.edu/~ckrintz/](https://sites.cs.ucsb.edu/~ckrintz/)
 
 ## Tools / Applications
   * George et al 2020. OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf

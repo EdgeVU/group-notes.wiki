@@ -36,3 +36,5 @@
     * Serverless stateful resource management
   * Gadepalli et al 2020. Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge. Middleware. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3423211.3425680
     * Serverless stateless RM&S in the edge
+
+[[atr-paper-reading-list]] 

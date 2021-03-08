@@ -17,7 +17,7 @@
   * Top layer: Workflow / Application specific workloads (ML, gaming). Also includes systems that consider sensor-edge instead of only edge, or connections between cloudlets, or edge-cloud.
 
 **Planning for next meeting:**
-- Plan a meeting with Animesh and Alex for next week
+- Plan a meeting with Animesh and Alex for next week (Monday March 15th 9h-12h or Tuesday march 16th all day except 12h-14h?)
 - Make a page 2 figure of the reference architecture
 - Make a list of papers to map to the reference architecture (should cover all aspects of the ref arch)
 - Add the list of papers to the EdgeVU GitHub wiki

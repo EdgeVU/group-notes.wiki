@@ -1,6 +1,28 @@
 ### 08-03-2021
-.
+**What has been done:**
+* Made a first version of the introduction and background for the edge reference architecture paper
+* Did background research, mostly about low level hypervisor / container / OS
 
+**Comments:**
+* Remove 'serverless' from the title. Serverless is just one of the options in the ref arch.
+* Introduction
+  * Par 1: Introduce edge computing. Don't use more text (which is the case at the moment). People already know what edge computing is.
+  * Par 2: What has changed "however, serving so many users in the edge is challenging because the edge has constrained resources compared to the cloud"
+  * Par 3: What is the problem caused by the shift. Possibly a summation of problems.
+  * Par 4 / 5: This paper
+* Page 2 diagram
+  * Based on: The SPEC-RG Reference Architecture for FaaS
+  * Bottom layer: Resource (hardware) layer. Consists of vm / container / language vm / bare metal(?)
+  * Middle layer: Application management. Storing apps, deploying them etc (like docker)
+  * Top layer: Workflow / Application specific workloads (ML, gaming). Also includes systems that consider sensor-edge instead of only edge, or connections between cloudlets, or edge-cloud.
+
+**Planning for next meeting:**
+- Plan a meeting with Animesh and Alex for next week
+- Make a make 2 figure of the reference architecture
+- Make a list of paper to map to the reference architecture (should cover all aspects of the ref arch)
+- Add the list of papers to the EdgeVU GitHub wiki
+- Think how to do an evaluation of the ref arch? How to validate it?
+- Link the Overleaf Latex project to this GitHub
 
 ### Pre 08-03-2021
 https://docs.google.com/document/d/1XFJ1j1r7tpaFbAL3IKtIRcniwxL39bURl1GjrOWJDEE

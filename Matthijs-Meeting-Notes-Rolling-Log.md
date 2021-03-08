@@ -19,7 +19,7 @@
 **Planning for next meeting:**
 - Plan a meeting with Animesh and Alex for next week
 - Make a page 2 figure of the reference architecture
-- Make a list of paper to map to the reference architecture (should cover all aspects of the ref arch)
+- Make a list of papers to map to the reference architecture (should cover all aspects of the ref arch)
 - Add the list of papers to the EdgeVU GitHub wiki
 - Think how to do an evaluation of the ref arch? How to validate it?
 - Link the Overleaf Latex project to this GitHub

@@ -6,3 +6,5 @@ We focus on research of computer systems for edge computing
 
 [[deadlines-and-plan]]
 
+[[infrastructure-setup]] 
+

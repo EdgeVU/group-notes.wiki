@@ -11,3 +11,7 @@ The idea is
   * Automate the whole deployment 
 
 We need to get started on building this. 
+
+### Papers 
+  * https://ucy-linc-lab.github.io/fogify/ (SEC 2020) 
+    * Fogify: A Fog Computing Emulation Framework, pp. 42-54, SEC 2020 

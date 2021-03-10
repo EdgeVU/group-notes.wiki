@@ -3,6 +3,9 @@
 - https://www2.eecs.berkeley.edu/Pubs/TechRpts/2018/EECS-2018-29.html
 - https://anakli.inf.ethz.ch/papers/thesis.pdf
 
+CSUR 
+* Data Storage Management in Cloud Environments: Taxonomy, Survey, and Future Directions, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3136623 
+* Consistency in Non-Transactional Distributed Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/2926965 
 
 ## Lin
 

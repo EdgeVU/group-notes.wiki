@@ -8,6 +8,10 @@ CSUR
 * Consistency in Non-Transactional Distributed Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/2926965 
 * A Survey and Classification of Software-Defined Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3385896 
 
+Related 
+  * A survey of address translation technologies for flash memories, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/2512961 
+  * Algorithms and data structures for flash memories, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/1089733.1089735  
+
 ## Lin
 
 - 

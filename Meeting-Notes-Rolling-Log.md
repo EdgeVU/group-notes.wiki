@@ -1,3 +1,18 @@
+## 10/3/2021
+What we have done:
+* Matthijs: Worked on edge resource management reference architecture paper
+* Matthijs / Giulia: EuroSys artifact evaluation
+* George: Exploring, reading, finding an interesting research direction
+
+Notes:
+* We need to make an experimental setup for all edge papers, especially for the NSDI paper that we plan on writing. We can't make much progress in the next 2 weeks as Giulia is taking some time off and Matthijs is writing a paper
+* Frogify paper (https://ucy-linc-lab.github.io/fogify/) has an interesting and open source test setup
+* Current idea for the system: 3 layers (sensor, edge, cloud), model network traffic between these layers in terms of bandwidth, latency and jitter using tc. This is important to model different network topologies.
+
+Planning:
+* Matthijs: Continue writing the reference architecture paper. Try to finish it before summer.
+* Giulia: Takes some time off. 
+
 ## 24/2/2021
 What we have done in the last three weeks:
 * George: Just started his PhD, so he is still exploring / reading papers

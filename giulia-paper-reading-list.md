@@ -6,6 +6,7 @@
 CSUR 
 * Data Storage Management in Cloud Environments: Taxonomy, Survey, and Future Directions, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3136623 
 * Consistency in Non-Transactional Distributed Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/2926965 
+* A Survey and Classification of Software-Defined Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3385896 
 
 ## Lin
 

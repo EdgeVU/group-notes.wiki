@@ -15,3 +15,4 @@ We need to get started on building this.
 ### Papers 
   * https://ucy-linc-lab.github.io/fogify/ (SEC 2020) 
     * Fogify: A Fog Computing Emulation Framework, pp. 42-54, SEC 2020 
+  * Experiences with Modeling Network Topologies at Multiple Levels of Abstraction, NSDI 2020 https://www.usenix.org/system/files/nsdi20-paper-mogul.pdf 

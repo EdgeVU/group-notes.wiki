@@ -7,7 +7,7 @@
 * Willner, A., & Gowtham, V. (2020). Toward a Reference Architecture Model for Industrial Edge Computing. IEEE Communications Standards Magazine, 4(4), 42-48. https://arxiv.org/pdf/2008.04164.pdf 
 * OpenFog Reference Architecture for Fog Computing (adopted as an official standard by the IEEE, resulting in standard IEEE 1934). http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf 
 * ETSI, M. (2016). Mobile Edge Computing (MEC); Framework and Reference Architecture GS MEC 003 V1. 1.1. https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
-* OpenNebula (2021). Edge Cloud Architecture - White Paper. https://support.opennebula.pro/hc/en-us/articles/360050302811 
+* OpenNebula (2021). Edge Cloud Architecture - White Paper. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871
 
 ### Tiered Edge Ecosystem
 * Wang, J., Feng, Z., George, S., Iyengar, R., Pillai, P., & Satyanarayanan, M. (2019, November). Towards scalable edge-native applications. In Proceedings of the 4th ACM/IEEE Symposium on Edge Computing (pp. 152-165). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 

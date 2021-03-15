@@ -20,6 +20,7 @@
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
 * LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
 * Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
+* Liu, P., Willis, D., & Banerjee, S. (2016, October). Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge. In 2016 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 1-13). IEEE. https://par.nsf.gov/servlets/purl/10067801 
 
 ### Commercial Resource Management Systems
 * AWS Greengrass. https://aws.amazon.com/greengrass/

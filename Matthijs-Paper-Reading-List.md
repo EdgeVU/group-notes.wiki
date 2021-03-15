@@ -1,5 +1,5 @@
 ## Edge Resource Management
-* Hong, C. H., & Varghese, B. (2019). Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms. ACM Computing Surveys (CSUR), 52(5), 1-37. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3326066 
+* Hong, C. H., & Varghese, B. (2019). Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms. ACM Computing Surveys (CSUR), 52(5), 1-37. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3326066
 
 ## Related Reference Architectures
 * Van Eyk, E., Grohmann, J., Eismann, S., Bauer, A., Versluis, L., Toader, L., ... & Iosup, A. (2019). The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms. IEEE Internet Computing, 23(6), 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 

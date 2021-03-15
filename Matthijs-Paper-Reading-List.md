@@ -12,3 +12,17 @@
 ### Tiered Edge Ecosystem
 * Wang, J., Feng, Z., George, S., Iyengar, R., Pillai, P., & Satyanarayanan, M. (2019, November). Towards scalable edge-native applications. In Proceedings of the 4th ACM/IEEE Symposium on Edge Computing (pp. 152-165). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 
 * Satyanarayanan, M., Gao, W., & Lucia, B. (2019, February). The computing landscape of the 21st century. In Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications (pp. 45-50). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
+
+### Academic Resource Management Systems
+* Wang, N., Varghese, B., Matthaiou, M., & Nikolopoulos, D. S. (2017). ENORM: A framework for edge node resource management. IEEE transactions on services computing. https://arxiv.org/pdf/1709.04061.pdf 
+* Zhang, Q., Zhang, Q., Shi, W., & Zhong, H. (2018). Firework: Data processing and sharing for hybrid cloud-edge analytics. IEEE Transactions on Parallel and Distributed Systems, 29(9), 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
+* LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
+* LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
+* Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
+
+### Commercial Resource Management Systems
+* AWS Greengrass. https://aws.amazon.com/greengrass/
+* Google Cloud IoT Core. https://cloud.google.com/iot-core
+* Microsoft Azure IoT. https://azure.microsoft.com/en-us/services/iot-hub/ 
+* IBM Watson IoT. https://www.ibm.com/cloud/watson-iot-platform 
+* Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 

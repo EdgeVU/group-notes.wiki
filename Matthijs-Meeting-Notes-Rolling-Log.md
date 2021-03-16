@@ -1,5 +1,8 @@
 ### 16-03-2021
-Meeting with Animesh and Alex
+Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper, specifically about the reference architecture figure Matthijs prepared.
+
+**Notes**
+* 
 
 
 **Planning**

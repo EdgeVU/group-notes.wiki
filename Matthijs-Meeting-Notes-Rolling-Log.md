@@ -1,7 +1,7 @@
-### 16-03-2021
+# 16-03-2021
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper, specifically about the reference architecture figure Matthijs prepared.
 
-**Notes**
+## Notes
 * This reference architecture should be a superset of all edge-related systems / already published reference architectures. Examples of these are:
   * Mobile cloud: only mobile nodes, in a p2p network, which can offload to each other
   * Mobile edge computing: mobile + edge nodes, focuses mostly on network side
@@ -10,7 +10,7 @@ Meeting with Animesh and Alex about the Edge Resource Management Reference Archi
 * 
 
 
-**Planning**
+## Planning
 * Come up with a publication plan 
   * Write a good paper, push into a conference. Aim for Symposium on Edge Computing (SEC), abstract deadline 17 June, paper deadline 24 June. http://acm-ieee-sec.org/2021/call%20for%20papers.php
   * Afterwards, you can adapt / summarize the paper and push for CACM or some magazine
@@ -20,12 +20,12 @@ Meeting with Animesh and Alex about the Edge Resource Management Reference Archi
 
 
 
-### 08-03-2021
-**What has been done:**
+# 08-03-2021
+## What has been done
 * Made a first version of the introduction and background for the edge reference architecture paper
 * Did background research, mostly about low level hypervisor / container / OS
 
-**Comments:**
+## Comments
 * Remove 'serverless' from the title. Serverless is just one of the options in the ref arch.
 * Introduction
   * Par 1: Introduce edge computing. Don't use more text (which is the case at the moment). People already know what edge computing is.
@@ -38,7 +38,7 @@ Meeting with Animesh and Alex about the Edge Resource Management Reference Archi
   * Middle layer: Application management. Storing apps, deploying them etc (like docker)
   * Top layer: Workflow / Application specific workloads (ML, gaming). Also includes systems that consider sensor-edge instead of only edge, or connections between cloudlets, or edge-cloud.
 
-**Planning for next meeting:**
+## Planning for next meeting
 * Plan a meeting with Animesh and Alex for next week 
   * (Monday March 15th 9h-12h or Tuesday march 16th all day except 12h-14h?)
 * Make a page 2 figure of the reference architecture
@@ -47,5 +47,5 @@ Meeting with Animesh and Alex about the Edge Resource Management Reference Archi
 * Think about how to do an evaluation of the ref arch. How to validate it?
 * Link the Overleaf Latex project to this GitHub
 
-### Pre 08-03-2021
+# Pre 08-03-2021
 https://docs.google.com/document/d/1XFJ1j1r7tpaFbAL3IKtIRcniwxL39bURl1GjrOWJDEE

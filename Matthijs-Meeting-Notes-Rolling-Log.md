@@ -2,7 +2,7 @@
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper, specifically about the reference architecture figure Matthijs prepared.
 
 ## Main points
-The reference architecture is distinct from others because:
+This reference architecture is distinct from others because:
 1. It should be a superset of all edge-related systems / already published reference architectures. Examples of these are:
   * Mobile cloud: only mobile nodes, in a p2p network, which can offload to each other
   * Mobile edge computing: mobile + edge nodes, focuses mostly on network side

@@ -7,11 +7,8 @@ The reference architecture is distinct from others because:
   * Mobile cloud: only mobile nodes, in a p2p network, which can offload to each other
   * Mobile edge computing: mobile + edge nodes, focuses mostly on network side
   * Mobile edge cloud: the edge as an extension of the cloud, edge nodes can be data centers
+  * Call the collection of mobile-edge-cloud either the cloud continuum or edge continuum. These other compound terms with mobile, edge and cloud are too confusing
 2. It should be application focused. Pick apps from a few domains (3-5: ML, gaming, video streaming, general sensing), and these should all map onto (the boxes in) the reference architecture. The architecture should have all relevant components for these applications. Think about what a TensorFlow app needs to be offloaded to the edge and run there for example
-
-## Notes
-* Call the collection of mobile-edge-cloud either the cloud continuum or edge continuum. These other compound terms with mobile, edge and cloud are too confusing
-*
 
 ## Planning
 * Come up with a publication plan 

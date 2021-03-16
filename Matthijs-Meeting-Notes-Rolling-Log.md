@@ -15,10 +15,9 @@ This reference architecture is distinct from others because:
   * Write a good paper, push into a conference. Aim for Symposium on Edge Computing (SEC), abstract deadline 17 June, paper deadline 24 June. http://acm-ieee-sec.org/2021/call%20for%20papers.php
   * Afterwards, you can adapt / summarize the paper and push for CACM or some magazine
   * Finally, try to publish a technical report with the SPEC group, so the reference architecture is SPEC endorsed.
-
-
-
-
+* Update the figure taking today's meeting into account (the details haven't been mentioned here)
+* Try to finish the reading list soon
+* Have a meeting with Animesh regularly, and with Alex in ~2 weeks
 
 # 08-03-2021
 Meeting with Animesh on the reference architecture paper

@@ -1,3 +1,14 @@
+### 16-03-2021
+Meeting with Animesh and Alex
+
+
+**Planning**
+* Aim for Symposium on Edge Computing (SEC), abstract deadline 17 June, paper deadline 24 June. http://acm-ieee-sec.org/2021/call%20for%20papers.php
+
+
+
+
+
 ### 08-03-2021
 **What has been done:**
 * Made a first version of the introduction and background for the edge reference architecture paper

@@ -21,6 +21,8 @@ Meeting with Animesh and Alex about the Edge Resource Management Reference Archi
 
 
 # 08-03-2021
+Meeting with Animesh on the reference architecture paper
+
 ## What has been done
 * Made a first version of the introduction and background for the edge reference architecture paper
 * Did background research, mostly about low level hypervisor / container / OS

@@ -69,5 +69,5 @@ Network slicing is a virtualization technique where the network gets divided int
 
 ## Component Specific Systems
 Systems that focus on 1 resource of a system, or multiple systems
-* [Edge Storage] Liu, J., Curry, M. L., Maltzahn, C., & Kufeldt, P. (2020). Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
-* [Mobile Networking] Lu, T., Xia, W., Zou, X., & Xia, Q. (2020). Adaptively Compressing IoT Data on the Resource-constrained Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_lu.pdf
+* _[Edge Storage]_ Liu, J., Curry, M. L., Maltzahn, C., & Kufeldt, P. (2020). Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
+* _[Mobile Networking]_ Lu, T., Xia, W., Zou, X., & Xia, Q. (2020). Adaptively Compressing IoT Data on the Resource-constrained Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_lu.pdf

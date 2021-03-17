@@ -2,14 +2,11 @@
 General information on the edge, edge resources and edge resource management
 * Hong, C. H., & Varghese, B. (2019). Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms. ACM Computing Surveys (CSUR), 52(5), 1-37. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3326066
 * Linux Foundation (2021). State of the Edge 2021. https://project.linuxfoundation.org/hubfs/LF%20Edge/StateoftheEdgeReport_2021.pdf and presentation https://www.lfedge.org/wp-content/uploads/2021/03/LF-Edge-web-mar2021.pdf 
-
-### Tiered Edge Ecosystem
-General information on the edge ecosystem
 * Wang, J., Feng, Z., George, S., Iyengar, R., Pillai, P., & Satyanarayanan, M. (2019, November). Towards scalable edge-native applications. In Proceedings of the 4th ACM/IEEE Symposium on Edge Computing (pp. 152-165). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 
 * Satyanarayanan, M., Gao, W., & Lucia, B. (2019, February). The computing landscape of the 21st century. In Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications (pp. 45-50). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
 
 ### Related Reference Architectures
-The 'competition', prior reference architectures in the same field
+The 'competition', prior work on reference architectures in the same field
 * Van Eyk, E., Grohmann, J., Eismann, S., Bauer, A., Versluis, L., Toader, L., ... & Iosup, A. (2019). The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms. IEEE Internet Computing, 23(6), 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 
 * Liu, F., Tong, J., Mao, J., Bohn, R., Messina, J., Badger, L., & Leaf, D. (2011). NIST cloud computing reference architecture. NIST special publication, 500(2011), 1-28. http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf 
 * Willner, A., & Gowtham, V. (2020). Toward a Reference Architecture Model for Industrial Edge Computing. IEEE Communications Standards Magazine, 4(4), 42-48. https://arxiv.org/pdf/2008.04164.pdf 
@@ -24,6 +21,7 @@ Systems that need to be mapped onto our architecture
 * Liu, P., Willis, D., & Banerjee, S. (2016, October). Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge. In 2016 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 1-13). IEEE. https://par.nsf.gov/servlets/purl/10067801 
 
 ### Commercial Resource Management Systems
+Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.
 * AWS Greengrass. https://aws.amazon.com/greengrass/
 * Google Cloud IoT Core. https://cloud.google.com/iot-core
 * Microsoft Azure IoT. https://azure.microsoft.com/en-us/services/iot-hub/ 
@@ -34,4 +32,5 @@ Systems that need to be mapped onto our architecture
 * Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
 
 ### Interesting Applications
+Applications that for which we may want to design an edge reference architecture
 * Xiong, Z., Feng, S., Wang, W., Niyato, D., Wang, P., & Han, Z. (2018). Cloud/fog computing resource management and pricing for blockchain networks. IEEE Internet of Things Journal, 6(3), 4585-4600. https://arxiv.org/pdf/1710.01567.pdf

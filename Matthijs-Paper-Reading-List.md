@@ -1,12 +1,12 @@
 ### Edge Resource Management
-General information on the edge, edge resources and edge resource management
+General information on the edge, edge resources and edge resource management.
 * Hong, C. H., & Varghese, B. (2019). Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms. ACM Computing Surveys (CSUR), 52(5), 1-37. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3326066
 * Linux Foundation (2021). State of the Edge 2021. https://project.linuxfoundation.org/hubfs/LF%20Edge/StateoftheEdgeReport_2021.pdf and presentation https://www.lfedge.org/wp-content/uploads/2021/03/LF-Edge-web-mar2021.pdf 
 * Wang, J., Feng, Z., George, S., Iyengar, R., Pillai, P., & Satyanarayanan, M. (2019, November). Towards scalable edge-native applications. In Proceedings of the 4th ACM/IEEE Symposium on Edge Computing (pp. 152-165). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 
 * Satyanarayanan, M., Gao, W., & Lucia, B. (2019, February). The computing landscape of the 21st century. In Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications (pp. 45-50). https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
 
 ### Related Reference Architectures
-The 'competition', prior work on reference architectures in the same field
+The 'competition', prior work on reference architectures in the same field.
 * Van Eyk, E., Grohmann, J., Eismann, S., Bauer, A., Versluis, L., Toader, L., ... & Iosup, A. (2019). The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms. IEEE Internet Computing, 23(6), 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 
 * Liu, F., Tong, J., Mao, J., Bohn, R., Messina, J., Badger, L., & Leaf, D. (2011). NIST cloud computing reference architecture. NIST special publication, 500(2011), 1-28. http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf 
 * Willner, A., & Gowtham, V. (2020). Toward a Reference Architecture Model for Industrial Edge Computing. IEEE Communications Standards Magazine, 4(4), 42-48. https://arxiv.org/pdf/2008.04164.pdf 
@@ -15,7 +15,7 @@ The 'competition', prior work on reference architectures in the same field
 * OpenNebula (2021). Edge Cloud Architecture - White Paper. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
 
 ### Academic Resource Management Systems
-Systems that need to be mapped onto our architecture
+Systems that need to be mapped onto our architecture.
 * Wang, N., Varghese, B., Matthaiou, M., & Nikolopoulos, D. S. (2017). ENORM: A framework for edge node resource management. IEEE transactions on services computing. https://arxiv.org/pdf/1709.04061.pdf 
 * Zhang, Q., Zhang, Q., Shi, W., & Zhong, H. (2018). Firework: Data processing and sharing for hybrid cloud-edge analytics. IEEE Transactions on Parallel and Distributed Systems, 29(9), 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
 * Liu, P., Willis, D., & Banerjee, S. (2016, October). Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge. In 2016 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 1-13). IEEE. https://par.nsf.gov/servlets/purl/10067801 
@@ -32,18 +32,18 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 * Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
 
 ### Interesting Applications
-Applications that for which we may want to design an edge reference architecture
+Applications that for which we may want to design an edge reference architecture.
 * Xiong, Z., Feng, S., Wang, W., Niyato, D., Wang, P., & Han, Z. (2018). Cloud/fog computing resource management and pricing for blockchain networks. IEEE Internet of Things Journal, 6(3), 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
 * George, S., Eiszler, T., Iyengar, R., Turki, H., Feng, Z., Wang, J., ... & Satyanarayanan, M. (2020). OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing, 19(4), 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
 * Hu, Z., Shvo, M., Jepson, A., & Mohomed, I. (2020). Interactive Planning-based Cognitive Assistance on the Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/conference/hotedge20/presentation/hu 
 
 ### Mobile Cloud Computing (MCC)
-Using the cloud as an offload target for mobile nodes
+Using the cloud as an offload target for mobile nodes.
 * Akherfi, K., Gerndt, M., & Harroud, H. (2018). Mobile cloud computing for computation offloading: Issues and challenges. Applied computing and informatics, 14(1), 1-16. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S2210832716300400
 * Zhou, B., & Buyya, R. (2018). Augmentation techniques for mobile cloud computing: A taxonomy, survey, and future directions. ACM Computing Surveys (CSUR), 51(1), 1-38. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3152397
 * Noor, T. H., Zeadally, S., Alfazi, A., & Sheng, Q. Z. (2018). Mobile cloud computing: Challenges and future research directions. Journal of Network and Computer Applications, 115, 70-85. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804518301504
 
-OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. This is something completely different than the previous definition of mobile cloud, but people use the same name
+OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. This is something completely different than the previous definition of mobile cloud, but people use the same name.
 * Zhou, A., Wang, S., Li, J., Sun, Q., & Yang, F. (2016). Optimal mobile device selection for mobile cloud service providing. The Journal of Supercomputing, 72(8), 3222-3235. https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s11227-016-1704-0
 * Fernando, N., Loke, S. W., & Rahayu, W. (2016). Computing with nearby mobile devices: a work sharing algorithm for mobile edge-clouds. IEEE Transactions on Cloud Computing, 7(2), 329-343. https://www.researchgate.net/profile/Seng-Loke/publication/301719756_Computing_with_Nearby_Mobile_Devices_A_Work_Sharing_Algorithm_for_Mobile_Edge-Clouds
 

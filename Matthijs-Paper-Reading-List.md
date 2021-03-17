@@ -65,3 +65,8 @@ Uses the edge computing 'mobile node - edge node - cloud' model, but focused on 
 Network slicing is a virtualization technique where the network gets divided into multiple, isolated sub-networks. These sub-networks can spawn the entire multi-tier edge ecosystem. This can be used to not only efficiently manage mobile / edge nodes, but also the network that connects them.
 * Barakabitze, A. A., Ahmad, A., Mijumbi, R., & Hines, A. (2020). 5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges. Computer Networks, 167, 106984. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1389128619304773
 * D'Oro, S., Bonati, L., Restuccia, F., Polese, M., Zorzi, M., & Melodia, T. (2020, October). Sl-EDGE: Network slicing at the edge. In Proceedings of the Twenty-First International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (pp. 1-10). https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3397166.3409133
+
+## Component Specific Systems
+Systems that focus on 1 resource of a system, or multiple systems
+* [Edge Storage] Liu, J., Curry, M. L., Maltzahn, C., & Kufeldt, P. (2020). Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
+* [Mobile Networking] Lu, T., Xia, W., Zou, X., & Xia, Q. (2020). Adaptively Compressing IoT Data on the Resource-constrained Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_lu.pdf

@@ -7,6 +7,7 @@
 - [Mobile Cloud Computing (MCC)](#mobile-cloud-computing--mcc-)
 - [Mobile Edge Computing (MEC)](#mobile-edge-computing--mec-)
 - [Network Slicing](#network-slicing)
+- [Component Specific Systems](#component-specific-systems)
 
 ### Edge Resource Management
 General information on the edge, edge resources and edge resource management.

@@ -28,3 +28,6 @@
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
 * LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
 * Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
+
+### Interesting Applications
+* Xiong, Z., Feng, S., Wang, W., Niyato, D., Wang, P., & Han, Z. (2018). Cloud/fog computing resource management and pricing for blockchain networks. IEEE Internet of Things Journal, 6(3), 4585-4600. https://arxiv.org/pdf/1710.01567.pdf

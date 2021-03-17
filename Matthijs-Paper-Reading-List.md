@@ -1,3 +1,13 @@
+## Table of Contents
+- [Edge Resource Management](#edge-resource-management)
+- [Related Reference Architectures](#related-reference-architectures)
+- [Academic Resource Management Systems](#academic-resource-management-systems)
+- [Commercial Resource Management Systems](#commercial-resource-management-systems)
+- [Interesting Applications](#interesting-applications)
+- [Mobile Cloud Computing (MCC)](#mobile-cloud-computing--mcc-)
+- [Mobile Edge Computing (MEC)](#mobile-edge-computing--mec-)
+- [Network Slicing](#network-slicing)
+
 ### Edge Resource Management
 General information on the edge, edge resources and edge resource management.
 * Hong, C. H., & Varghese, B. (2019). Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms. ACM Computing Surveys (CSUR), 52(5), 1-37. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3326066

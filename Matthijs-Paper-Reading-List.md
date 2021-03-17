@@ -37,7 +37,7 @@ Applications that for which we may want to design an edge reference architecture
 * George, S., Eiszler, T., Iyengar, R., Turki, H., Feng, Z., Wang, J., ... & Satyanarayanan, M. (2020). OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing, 19(4), 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
 * Hu, Z., Shvo, M., Jepson, A., & Mohomed, I. (2020). Interactive Planning-based Cognitive Assistance on the Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/conference/hotedge20/presentation/hu 
 
-### Mobile Cloud Computing
+### Mobile Cloud Computing (MCC)
 Using the cloud as an offload target for mobile nodes
 * Akherfi, K., Gerndt, M., & Harroud, H. (2018). Mobile cloud computing for computation offloading: Issues and challenges. Applied computing and informatics, 14(1), 1-16. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S2210832716300400
 * Zhou, B., & Buyya, R. (2018). Augmentation techniques for mobile cloud computing: A taxonomy, survey, and future directions. ACM Computing Surveys (CSUR), 51(1), 1-38. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3152397
@@ -46,6 +46,10 @@ Using the cloud as an offload target for mobile nodes
 OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. This is something completely different than the previous definition of mobile cloud, but people use the same name
 * Zhou, A., Wang, S., Li, J., Sun, Q., & Yang, F. (2016). Optimal mobile device selection for mobile cloud service providing. The Journal of Supercomputing, 72(8), 3222-3235. https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s11227-016-1704-0
 * Fernando, N., Loke, S. W., & Rahayu, W. (2016). Computing with nearby mobile devices: a work sharing algorithm for mobile edge-clouds. IEEE Transactions on Cloud Computing, 7(2), 329-343. https://www.researchgate.net/profile/Seng-Loke/publication/301719756_Computing_with_Nearby_Mobile_Devices_A_Work_Sharing_Algorithm_for_Mobile_Edge-Clouds
+
+### Mobile Edge Computing (MEC)
+Uses the edge computing 'mobile node - edge node - cloud' model, but focused on network providers: Edge nodes are directly connected to networking infrastructure, most notably 5g antennas. So: Note that MEC and edge computing are closely related, but not necessarily the same.
+* Pham, Q. V., Fang, F., Ha, V. N., Piran, M. J., Le, M., Le, L. B., ... & Ding, Z. (2020). A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art. IEEE Access, 8, 116974-117017. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=9113305
 
 ### Network Slicing
 Network slicing is a virtualization technique where the network gets divided into multiple, isolated sub-networks. These sub-networks can spawn the entire multi-tier edge ecosystem. This can be used to not only efficiently manage mobile / edge nodes, but also the network that connects them.

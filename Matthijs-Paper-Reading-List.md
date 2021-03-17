@@ -34,3 +34,13 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 ### Interesting Applications
 Applications that for which we may want to design an edge reference architecture
 * Xiong, Z., Feng, S., Wang, W., Niyato, D., Wang, P., & Han, Z. (2018). Cloud/fog computing resource management and pricing for blockchain networks. IEEE Internet of Things Journal, 6(3), 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
+
+### Mobile Cloud Computing
+Using the cloud as an offload target for mobile nodes
+* Akherfi, K., Gerndt, M., & Harroud, H. (2018). Mobile cloud computing for computation offloading: Issues and challenges. Applied computing and informatics, 14(1), 1-16. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S2210832716300400
+* Zhou, B., & Buyya, R. (2018). Augmentation techniques for mobile cloud computing: A taxonomy, survey, and future directions. ACM Computing Surveys (CSUR), 51(1), 1-38. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3152397
+* Noor, T. H., Zeadally, S., Alfazi, A., & Sheng, Q. Z. (2018). Mobile cloud computing: Challenges and future research directions. Journal of Network and Computer Applications, 115, 70-85. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804518301504
+
+OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. This is something completely different than the previous definition of mobile cloud, but people use the same name
+* Zhou, A., Wang, S., Li, J., Sun, Q., & Yang, F. (2016). Optimal mobile device selection for mobile cloud service providing. The Journal of Supercomputing, 72(8), 3222-3235. https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s11227-016-1704-0
+* Fernando, N., Loke, S. W., & Rahayu, W. (2016). Computing with nearby mobile devices: a work sharing algorithm for mobile edge-clouds. IEEE Transactions on Cloud Computing, 7(2), 329-343. https://www.researchgate.net/profile/Seng-Loke/publication/301719756_Computing_with_Nearby_Mobile_Devices_A_Work_Sharing_Algorithm_for_Mobile_Edge-Clouds

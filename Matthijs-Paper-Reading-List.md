@@ -27,9 +27,9 @@ The 'competition', prior work on reference architectures in the same field.
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.
-* Wang, N., Varghese, B., Matthaiou, M., & Nikolopoulos, D. S. (2017). ENORM: A framework for edge node resource management. IEEE transactions on services computing. https://arxiv.org/pdf/1709.04061.pdf 
-* Zhang, Q., Zhang, Q., Shi, W., & Zhong, H. (2018). Firework: Data processing and sharing for hybrid cloud-edge analytics. IEEE Transactions on Parallel and Distributed Systems, 29(9), 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
-* Liu, P., Willis, D., & Banerjee, S. (2016, October). Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge. In 2016 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 1-13). IEEE. https://par.nsf.gov/servlets/purl/10067801 
+* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). https://arxiv.org/pdf/1709.04061.pdf 
+* Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
+* Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.

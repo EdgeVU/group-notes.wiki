@@ -51,7 +51,7 @@ Applications we may want to map onto the edge reference architecture.
 ### Mobile Cloud Computing (MCC)
 Using the cloud as an offload target for mobile nodes.
 * Akherfi, Khadija, Micheal Gerndt, and Hamid Harroud. "Mobile cloud computing for computation offloading: Issues and challenges." Applied computing and informatics 14.1 (2018): 1-16. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S2210832716300400
-* Zhou, Xinyi, and Reza Zafarani. "Fake news: A survey of research, detection methods, and opportunities." arXiv preprint arXiv:1812.00315 2 (2018). https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3152397
+* Zhou, Bowen, and Rajkumar Buyya. "Augmentation techniques for mobile cloud computing: A taxonomy, survey, and future directions." ACM Computing Surveys (CSUR) 51.1 (2018): 1-38. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3152397
 * Noor, Talal H., et al. "Mobile cloud computing: Challenges and future research directions." Journal of Network and Computer Applications 115 (2018): 70-85. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804518301504
 
 OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. This is something completely different than the previous definition of mobile cloud, but people use the same name.
@@ -60,14 +60,14 @@ OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. T
 
 ### Mobile Edge Computing (MEC)
 Uses the edge computing 'mobile node - edge node - cloud' model, but focused on network providers: Edge nodes are directly connected to networking infrastructure, most notably 5g antennas. So: Note that MEC and edge computing are closely related, but not necessarily the same thing.
-* Pham, Q. V., Fang, F., Ha, V. N., Piran, M. J., Le, M., Le, L. B., ... & Ding, Z. (2020). A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art. IEEE Access, 8, 116974-117017. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=9113305
+* Pham, Quoc-Viet, et al. "A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art." IEEE Access 8 (2020): 116974-117017. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=9113305
 
 ### Network Slicing
 Network slicing is a virtualization technique where the network gets divided into multiple, isolated sub-networks. These sub-networks can spawn the entire multi-tier edge ecosystem. This can be used to not only efficiently manage mobile / edge nodes, but also the network that connects them.
-* Barakabitze, A. A., Ahmad, A., Mijumbi, R., & Hines, A. (2020). 5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges. Computer Networks, 167, 106984. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1389128619304773
-* D'Oro, S., Bonati, L., Restuccia, F., Polese, M., Zorzi, M., & Melodia, T. (2020, October). Sl-EDGE: Network slicing at the edge. In Proceedings of the Twenty-First International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (pp. 1-10). https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3397166.3409133
+* Barakabitze, Alcardo Alex, et al. "5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges." Computer Networks 167 (2020): 106984. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1389128619304773
+* D'Oro, Salvatore, et al. "Sl-EDGE: Network slicing at the edge." Proceedings of the Twenty-First International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3397166.3409133
 
 ## Component Specific Systems
 Systems that focus on 1 resource of a system, or multiple systems
-* _[Edge Storage]_ Liu, J., Curry, M. L., Maltzahn, C., & Kufeldt, P. (2020). Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
-* _[Mobile Networking]_ Lu, T., Xia, W., Zou, X., & Xia, Q. (2020). Adaptively Compressing IoT Data on the Resource-constrained Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/system/files/hotedge20_paper_lu.pdf
+* _[Edge Storage]_ Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
+* _[Mobile Networking]_ Lu, Tao, et al. "Adaptively Compressing IoT Data on the Resource-constrained Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_lu.pdf

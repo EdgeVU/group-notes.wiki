@@ -58,6 +58,9 @@ OR: Using a collection of nearby mobile nodes to make a cloud of mobile nodes. T
 * Zhou, Ao, et al. "Optimal mobile device selection for mobile cloud service providing." The Journal of Supercomputing 72.8 (2016): 3222-3235. https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s11227-016-1704-0
 * Fernando, Niroshinie, Seng W. Loke, and Wenny Rahayu. "Computing with nearby mobile devices: a work sharing algorithm for mobile edge-clouds." IEEE Transactions on Cloud Computing 7.2 (2016): 329-343. https://www.researchgate.net/profile/Seng-Loke/publication/301719756_Computing_with_Nearby_Mobile_Devices_A_Work_Sharing_Algorithm_for_Mobile_Edge-Clouds
 
+Both:
+* Phuttharak, Jurairat, and Seng W. Loke. "A review of mobile crowdsourcing architectures and challenges: Toward crowd-empowered internet-of-things." IEEE access 7 (2018): 304-324. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=8566148
+
 ### Mobile Edge Computing (MEC)
 Uses the edge computing 'mobile node - edge node - cloud' model, but focused on network providers: Edge nodes are directly connected to networking infrastructure, most notably 5g antennas. So: Note that MEC and edge computing are closely related, but not necessarily the same thing.
 * Pham, Quoc-Viet, et al. "A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art." IEEE Access 8 (2020): 116974-117017. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=9113305

@@ -40,13 +40,13 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 * Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
 * LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
-* Xiong, Y., Sun, Y., Xing, L., & Huang, Y. (2018, October). Extend cloud to edge with kubeedge. In 2018 IEEE/ACM Symposium on Edge Computing (SEC) (pp. 373-377). IEEE. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
+* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
 
 ### Interesting Applications
 Applications we may want to map onto the edge reference architecture.
-* Xiong, Z., Feng, S., Wang, W., Niyato, D., Wang, P., & Han, Z. (2018). Cloud/fog computing resource management and pricing for blockchain networks. IEEE Internet of Things Journal, 6(3), 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
-* George, S., Eiszler, T., Iyengar, R., Turki, H., Feng, Z., Wang, J., ... & Satyanarayanan, M. (2020). OpenRTiST: End-to-End Benchmarking for Edge Computing. IEEE Pervasive Computing, 19(4), 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
-* Hu, Z., Shvo, M., Jepson, A., & Mohomed, I. (2020). Interactive Planning-based Cognitive Assistance on the Edge. In 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). https://www.usenix.org/conference/hotedge20/presentation/hu 
+* Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
+* George, Shilpa, et al. "OpenRTiST: End-to-End Benchmarking for Edge Computing." IEEE Pervasive Computing 19.4 (2020): 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
+* Hu, Zhiming, et al. "Interactive Planning-based Cognitive Assistance on the Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/conference/hotedge20/presentation/hu 
 
 ### Mobile Cloud Computing (MCC)
 Using the cloud as an offload target for mobile nodes.

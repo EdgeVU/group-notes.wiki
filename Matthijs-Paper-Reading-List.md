@@ -20,7 +20,7 @@ General information on the edge, edge resources and edge resource management.
 The 'competition', prior work on reference architectures in the same field.
 * Van Eyk, Erwin, et al. "The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms." IEEE Internet Computing 23.6 (2019): 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 
 * Liu, Fang, et al. "NIST cloud computing reference architecture." NIST special publication 500.2011 (2011): 1-28. http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf 
-*Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. https://arxiv.org/pdf/2008.04164.pdf 
+* Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. https://arxiv.org/pdf/2008.04164.pdf 
 * OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf 
 * ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
 * OpenNebula (2021). Edge Cloud Architecture - White Paper. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3

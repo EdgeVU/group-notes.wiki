@@ -8,6 +8,7 @@
 - [Mobile Edge Computing (MEC)](#mobile-edge-computing--mec-)
 - [Network Slicing](#network-slicing)
 - [Component Specific Systems](#component-specific-systems)
+- [Benchmarks](#benchmarks)
 
 ### Edge Resource Management
 General information on the edge, edge resources and edge resource management.
@@ -70,7 +71,12 @@ Network slicing is a virtualization technique where the network gets divided int
 * Barakabitze, Alcardo Alex, et al. "5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges." Computer Networks 167 (2020): 106984. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1389128619304773
 * D'Oro, Salvatore, et al. "Sl-EDGE: Network slicing at the edge." Proceedings of the Twenty-First International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3397166.3409133
 
-## Component Specific Systems
+### Component Specific Systems
 Systems that focus on 1 resource of a system, or multiple systems
 * _[Edge Storage]_ Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
 * _[Mobile Networking]_ Lu, Tao, et al. "Adaptively Compressing IoT Data on the Resource-constrained Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_lu.pdf
+
+### Benchmarks
+Benchmarks that compare resource management systems at the edge
+* McChesney, Jonathan, et al. "Defog: fog computing benchmarks." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3318216.3363299
+* Das, Anirban, Stacy Patterson, and Mike Wittie. "Edgebench: Benchmarking edge computing platforms." 2018 IEEE/ACM International Conference on Utility and Cloud Computing Companion (UCC Companion). IEEE, 2018. https://arxiv.org/pdf/1811.05948.pdf

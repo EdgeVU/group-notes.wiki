@@ -39,7 +39,7 @@ Systems that need to be mapped onto our architecture.
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.
 * AWS Greengrass. https://aws.amazon.com/greengrass/
 * Google Cloud IoT Core. https://cloud.google.com/iot-core
-* Microsoft Azure IoT. https://azure.microsoft.com/en-us/services/iot-hub/ 
+* Microsoft Azure IoT. https://azure.microsoft.com/en-us/services/iot-hub/ and https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot
 * IBM Watson IoT. https://www.ibm.com/cloud/watson-iot-platform 
 * Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 

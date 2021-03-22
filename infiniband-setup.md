@@ -6,5 +6,7 @@
 86:00.2 DMA controller: Mellanox Technologies MT416842 BlueField SoC management interfac
 [atr@node1 ~]$ 
 ```
+The guide is available here: https://docs.mellanox.com/display/bluefieldsniceth/Hardware+Installation 
 
-https://docs.mellanox.com/display/bluefieldsniceth/Hardware+Installation 
+###
+Installing MOFED : https://www.mellanox.com/products/infiniband-drivers/linux/mlnx_ofed 

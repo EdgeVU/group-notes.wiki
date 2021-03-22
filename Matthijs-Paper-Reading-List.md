@@ -27,6 +27,7 @@ The 'competition', prior work on reference architectures in the same field.
 * OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
 * Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf
 * Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
+* Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.

@@ -24,7 +24,8 @@ The 'competition', prior work on reference architectures in the same field.
 * Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. https://arxiv.org/pdf/2008.04164.pdf 
 * OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf 
 * ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
-* OpenNebula (2021). Edge Cloud Architecture - White Paper. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
+* OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2021. https://support.opennebula.pro/hc/en-us/articles/360050302811 and https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
+* Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2021. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.

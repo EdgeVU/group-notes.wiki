@@ -41,6 +41,7 @@ Systems that need to be mapped onto our architecture.
 * Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
 * Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
 * Arkian, Hamid Reza, Abolfazl Diyanat, and Atefe Pourkhalili. "MIST: Fog-based data analytics scheme with cost-efficient resource provisioning for IoT crowdsensing applications." Journal of Network and Computer Applications 82 (2017): 152-165. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804517300188
+* Skarlat, Olena, et al. "A framework for optimization, service placement, and runtime operation in the fog." 2018 IEEE/ACM 11th International Conference on Utility and Cloud Computing (UCC). IEEE, 2018. https://dsg.tuwien.ac.at/team/skarlat/2018UCC.pdf
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.

@@ -28,6 +28,7 @@ The 'competition', prior work on reference architectures in the same field.
 * Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf. Related work: http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf and https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf
 * Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
 * Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
+* Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.

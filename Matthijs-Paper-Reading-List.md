@@ -39,6 +39,8 @@ Systems that need to be mapped onto our architecture.
 * Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). https://arxiv.org/pdf/1709.04061.pdf 
 * Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
 * Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
+* Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
+* Arkian, Hamid Reza, Abolfazl Diyanat, and Atefe Pourkhalili. "MIST: Fog-based data analytics scheme with cost-efficient resource provisioning for IoT crowdsensing applications." Journal of Network and Computer Applications 82 (2017): 152-165. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804517300188
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.
@@ -53,7 +55,6 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 
 ### Interesting Applications
 Applications we may want to map onto the edge reference architecture.
-* Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
 * George, Shilpa, et al. "OpenRTiST: End-to-End Benchmarking for Edge Computing." IEEE Pervasive Computing 19.4 (2020): 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
 * Hu, Zhiming, et al. "Interactive Planning-based Cognitive Assistance on the Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/conference/hotedge20/presentation/hu 
 

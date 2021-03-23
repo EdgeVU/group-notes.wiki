@@ -87,6 +87,7 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Mobile Networking]_ Lu, Tao, et al. "Adaptively Compressing IoT Data on the Resource-constrained Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_lu.pdf
 * _[Moving IoT Nodes]_ Puliafito, Carlo, et al. "Companion fog computing: Supporting things mobility through container migration at the edge." 2018 IEEE International Conference on Smart Computing (SMARTCOMP). IEEE, 2018. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/document/8421337
 * _[Hierarchical vs Flat Fog]_ Karagiannis, Vasileios, and Stefan Schulte. "Comparison of alternative architectures in fog computing." 2020 IEEE 4th International Conference on Fog and Edge Computing (ICFEC). IEEE, 2020. https://dsg.tuwien.ac.at/team/vkaragiannis/publications/ICFEC2020_fogArchitectures.pdf
+* _[Vehicular Fog Computing]_ Zhu, Chao, et al. "Folo: Latency and quality optimized task allocation in vehicular fog computing." IEEE Internet of Things Journal 6.3 (2018): 4150-4161. https://www.researchgate.net/profile/Jin-Tao-14/publication/328240738_Folo_Latency_and_Quality_Optimized_Task_Allocation_in_Vehicular_Fog_Computing
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

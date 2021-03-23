@@ -89,6 +89,8 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Hierarchical vs Flat Fog]_ Karagiannis, Vasileios, and Stefan Schulte. "Comparison of alternative architectures in fog computing." 2020 IEEE 4th International Conference on Fog and Edge Computing (ICFEC). IEEE, 2020. https://dsg.tuwien.ac.at/team/vkaragiannis/publications/ICFEC2020_fogArchitectures.pdf
 * _[Vehicular Fog Computing]_ Zhu, Chao, et al. "Folo: Latency and quality optimized task allocation in vehicular fog computing." IEEE Internet of Things Journal 6.3 (2018): 4150-4161. https://www.researchgate.net/profile/Jin-Tao-14/publication/328240738_Folo_Latency_and_Quality_Optimized_Task_Allocation_in_Vehicular_Fog_Computing
 * _[Smart Factory]_ Wan, Jiafu, et al. "Fog computing for energy-aware load balancing and scheduling in smart factory." IEEE Transactions on Industrial Informatics 14.10 (2018): 4548-4556. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/abstract/document/8323243
+* _[Vehicular Fog Computing]_ Ning, Zhaolong, Jun Huang, and Xiaojie Wang. "Vehicular fog computing: Enabling real-time traffic management for smart cities." IEEE Wireless Communications 26.1 (2019): 87-93. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/abstract/document/8641431
+* _[Smart Home]_ Verma, Prabal, and Sandeep K. Sood. "Fog assisted-IoT enabled patient health monitoring in smart homes." IEEE Internet of Things Journal 5.3 (2018): 1789-1796. https://www.researchgate.net/profile/Prabal-Verma/publication/323001182_Fog_Assisted-IoT_Enabled_Patient_Health_Monitoring_in_Smart_Homes
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

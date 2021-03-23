@@ -30,6 +30,7 @@ The 'competition', prior work on reference architectures in the same field.
 * Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
 * Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963
 * Mahmud, Redowan, Fernando Luiz Koch, and Rajkumar Buyya. "Cloud-fog interoperability in IoT-enabled healthcare solutions." Proceedings of the 19th international conference on distributed computing and networking. 2018. https://dl.acm.org/doi/abs/10.1145/3154273.3154347
+* Pop, Paul, et al. "The FORA fog computing platform for industrial IoT." Information Systems 98 (2021): 101727. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0306437921000053?dgcid=rss_sd_all
 
 Surveys, reviews, overviews
 * Ray, Partha Pratim, and Neeraj Kumar. "SDN/NFV architectures for edge-cloud oriented IoT: A systematic review." Computer Communications (2021). https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0140366421000396

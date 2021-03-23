@@ -29,6 +29,7 @@ The 'competition', prior work on reference architectures in the same field.
 * Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
 * Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
 * Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963
+* Mahmud, Redowan, Fernando Luiz Koch, and Rajkumar Buyya. "Cloud-fog interoperability in IoT-enabled healthcare solutions." Proceedings of the 19th international conference on distributed computing and networking. 2018. https://dl.acm.org/doi/abs/10.1145/3154273.3154347
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.

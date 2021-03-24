@@ -96,6 +96,7 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Vehicular Fog Computing]_ Ning, Zhaolong, Jun Huang, and Xiaojie Wang. "Vehicular fog computing: Enabling real-time traffic management for smart cities." IEEE Wireless Communications 26.1 (2019): 87-93. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/abstract/document/8641431
 * _[Smart Home]_ Verma, Prabal, and Sandeep K. Sood. "Fog assisted-IoT enabled patient health monitoring in smart homes." IEEE Internet of Things Journal 5.3 (2018): 1789-1796. https://www.researchgate.net/profile/Prabal-Verma/publication/323001182_Fog_Assisted-IoT_Enabled_Patient_Health_Monitoring_in_Smart_Homes
 * _[Load Balancer]_ Zhang, Wei, Abhigyan Sharma, and Timothy Wood. "EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_zhang.pdf
+* _[Storage]_ Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

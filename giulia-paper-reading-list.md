@@ -14,6 +14,17 @@ Related
 
 ## Lin
 
+Wireless network properties:
+
+- Understanding Operational 5G: A First Measurement Study on Its Coverage, Performance and Energy Consumption: https://dl.acm.org/doi/10.1145/3387514.3405882
+- A First Look at Commercial 5G Performance on Smartphones: https://www-users.cs.umn.edu/~fengqian/paper/5g_www.pdf
+- A Close Examination of Performance and Power Characteristics of 4G LTE Networks: https://www-users.cs.umn.edu/~fengqian/paper/lte_mobisys12.pdf
+
 Related
 - Liquid Data Networking: https://dl.acm.org/doi/pdf/10.1145/3405656.3418710
 - Cost-effective Cloud Edge Traffic Engineering with Cascara: https://www.usenix.org/conference/nsdi21/presentation/singh
+
+Tools/Traces
+
+- LTE Bandwidth Logs: https://users.ugent.be/~jvdrhoof/dataset-4g/
+- Bandwidth shaping code used by Vinod: https://github.com/vnigade/clownfish-proto/blob/1a42ab05b070b837895b426a980bf04cb3f9052c/scripts/shaper.sh

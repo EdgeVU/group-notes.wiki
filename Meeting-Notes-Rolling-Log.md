@@ -5,7 +5,7 @@ What we have done:
 * George: Mainly reading papers, gathering more knowledge on edge computing and related fields. Focused on papers about orbital edge computing, soft container loading / migration, programmable networks. 
 
 General notes:
-* We need to get an infrastructure up for doing experiments, this should be a priority for everyone. For now we will look into kubeedge and foggify
+* We need to get an infrastructure up for doing experiments, this should be a priority for everyone. For now we will look into kubeedge and foggify as a first step, afterwards we can look into deploying applications and further customizing the setup.
 
 Planning:
 * Matthijs: Deploy kubeedge, and look into foggify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.

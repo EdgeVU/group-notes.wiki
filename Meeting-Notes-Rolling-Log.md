@@ -1,3 +1,14 @@
+## 24/3/2021
+What we have done:
+* Matthijs: Worked on the edge resource management reference architecture paper, mainly on the [reading list](https://github.com/EdgeVU/group-notes/wiki/Matthijs-Paper-Reading-List) and a visualization of the reference architecture.
+* Giulia: Took some time off in the last two weeks. Deployed Cassandra.
+* George: Mainly reading papers, gathering more knowledge on edge computing and related fields. Focused on papers about orbital edge computing, soft container loading / migration, programmable networks. 
+
+Planning:
+* Matthijs: Deploy kubeedge, and look into foggify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.
+* Giulia: Deploy Foggify, YCSB and Cassandra. How can Foggify be used to simulate network traffic?
+* George: Come up with a concrete research goal. Some potential promising research fields include soft container loading, programmable networks, meta-programming and network modeling.
+
 ## 10/3/2021
 What we have done:
 * Matthijs: Worked on edge resource management reference architecture paper

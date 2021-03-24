@@ -21,6 +21,7 @@ Wireless network properties:
 - A Close Examination of Performance and Power Characteristics of 4G LTE Networks: https://www-users.cs.umn.edu/~fengqian/paper/lte_mobisys12.pdf
 
 Related
+- TinyEdge: Enabling Rapid Edge System Customization for IoT Applications: https://ieeexplore.ieee.org/document/9355665
 - Liquid Data Networking: https://dl.acm.org/doi/pdf/10.1145/3405656.3418710
 - Cost-effective Cloud Edge Traffic Engineering with Cascara: https://www.usenix.org/conference/nsdi21/presentation/singh
 

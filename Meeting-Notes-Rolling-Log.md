@@ -4,6 +4,9 @@ What we have done:
 * Giulia: Took some time off in the last two weeks. Deployed Cassandra.
 * George: Mainly reading papers, gathering more knowledge on edge computing and related fields. Focused on papers about orbital edge computing, soft container loading / migration, programmable networks. 
 
+General notes:
+* We need to get an infrastructure up for doing experiments, this should be a priority for everyone. For now we will look into kubeedge and foggify
+
 Planning:
 * Matthijs: Deploy kubeedge, and look into foggify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.
 * Giulia: Deploy Foggify, YCSB and Cassandra. How can Foggify be used to simulate network traffic?

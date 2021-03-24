@@ -106,6 +106,7 @@ Benchmarks that compare resource management systems at the edge
 * McChesney, Jonathan, et al. "Defog: fog computing benchmarks." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3318216.3363299
 * Das, Anirban, Stacy Patterson, and Mike Wittie. "Edgebench: Benchmarking edge computing platforms." 2018 IEEE/ACM International Conference on Utility and Cloud Computing Companion (UCC Companion). IEEE, 2018. https://arxiv.org/pdf/1811.05948.pdf
 * Gan, Yu, et al. "An open-source benchmark suite for microservices and their hardware-software implications for cloud & edge systems." Proceedings of the Twenty-Fourth International Conference on Architectural Support for Programming Languages and Operating Systems. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3297858.3304013
+* Wang, Yifan, et al. "CAVBench: A benchmark suite for connected and autonomous vehicles." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://arxiv.org/pdf/1810.06659.pdf
 
 ### Workflows
 Executing DAGs

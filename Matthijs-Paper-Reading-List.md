@@ -45,6 +45,7 @@ Systems that need to be mapped onto our architecture.
 * Arkian, Hamid Reza, Abolfazl Diyanat, and Atefe Pourkhalili. "MIST: Fog-based data analytics scheme with cost-efficient resource provisioning for IoT crowdsensing applications." Journal of Network and Computer Applications 82 (2017): 152-165. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804517300188
 * Skarlat, Olena, et al. "A framework for optimization, service placement, and runtime operation in the fog." 2018 IEEE/ACM 11th International Conference on Utility and Cloud Computing (UCC). IEEE, 2018. https://dsg.tuwien.ac.at/team/skarlat/2018UCC.pdf
 * Mortazavi, Seyed Hossein, et al. "Cloudpath: A multi-tier cloud computing framework." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3132211.3134464
+* Gadepalli, Phani Kishore, et al. "Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge." Proceedings of the 21st International Middleware Conference. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3423211.3425680
 
 Surveys, reviews, overviews
 * Reuther, Albert, et al. "Scalable system scheduling for HPC and big data." Journal of Parallel and Distributed Computing 111 (2018): 76-92. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0743731517301983

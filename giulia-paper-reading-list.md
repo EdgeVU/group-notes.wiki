@@ -26,5 +26,7 @@ Related
 
 Tools/Traces
 
-- LTE Bandwidth Logs: https://users.ugent.be/~jvdrhoof/dataset-4g/
+- LTE bandwidth logs: https://users.ugent.be/~jvdrhoof/dataset-4g/
+- WiFi traces collected by a Master's student is also available if needed
+- More traces check CRAWDAD: https://crawdad.org/index.html
 - Bandwidth shaping code used by Vinod: https://github.com/vnigade/clownfish-proto/blob/1a42ab05b070b837895b426a980bf04cb3f9052c/scripts/shaper.sh

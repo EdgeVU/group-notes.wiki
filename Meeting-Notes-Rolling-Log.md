@@ -5,11 +5,11 @@ What we have done:
 * George: Mainly reading papers, gathering more knowledge on edge computing and related fields. Focused on papers about orbital edge computing, soft container loading / migration, programmable networks. 
 
 General notes:
-* We need to get an infrastructure up for doing experiments, this should be a priority for everyone. For now we will look into kubeedge and foggify as a first step, afterwards we can look into deploying applications and further customizing the setup.
+* We need to get an infrastructure up for doing experiments, this should be a priority for everyone. For now we will look into kubeedge and Fogify as a first step, afterwards we can look into deploying applications and further customizing the setup.
 
 Planning:
-* Matthijs: Deploy kubeedge, and look into foggify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.
-* Giulia: Deploy Foggify, YCSB and Cassandra. How can Foggify be used to simulate network traffic?
+* Matthijs: Deploy kubeedge, and look into Fogify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.
+* Giulia: Deploy Fogify, YCSB and Cassandra. How can Fogify be used to simulate network traffic?
 * George: Come up with a concrete research goal. Some potential promising research fields include soft container loading, programmable networks, meta-programming and network modeling.
 
 ## 10/3/2021

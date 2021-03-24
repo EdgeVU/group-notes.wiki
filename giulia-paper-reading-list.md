@@ -14,4 +14,6 @@ Related
 
 ## Lin
 
-- 
+Related
+- Liquid Data Networking: https://dl.acm.org/doi/pdf/10.1145/3405656.3418710
+- Cost-effective Cloud Edge Traffic Engineering with Cascara: https://www.usenix.org/conference/nsdi21/presentation/singh

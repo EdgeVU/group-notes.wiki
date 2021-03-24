@@ -26,6 +26,7 @@ Related
 
 Tools/Traces
 
+- EmuEdge (based on Mininet): https://github.com/ykzeng/emuedge
 - LTE bandwidth logs: https://users.ugent.be/~jvdrhoof/dataset-4g/
 - WiFi traces collected by a Master's student is also available if needed
 - More traces check CRAWDAD: https://crawdad.org/index.html

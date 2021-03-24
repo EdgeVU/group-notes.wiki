@@ -108,3 +108,4 @@ Benchmarks that compare resource management systems at the edge
 ### Workflows
 Executing DAGs
 * Khare, Shweta, et al. "Linearize, predict and place: minimizing the makespan for edge-based stream processing of directed acyclic graphs." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3318216.3363315
+* Singhvi, Arjun, et al. "Archipelago: A scalable low-latency serverless platform." arXiv preprint arXiv:1911.09849 (2019). https://arxiv.org/pdf/1911.09849.pdf

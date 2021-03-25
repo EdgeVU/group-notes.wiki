@@ -10,6 +10,7 @@ General notes:
 Planning:
 * Matthijs: Deploy kubeedge, and look into Fogify (mainly how these two systems can cooperate). Continue working on the reference architecture paper, rewrite the introduction and background, and make the contributions more concrete.
 * Giulia: Deploy Fogify, YCSB and Cassandra. How can Fogify be used to simulate network traffic? Write a C++ benchmark against Cassandra API and understand what is happening. Understand YCSB different workload classes. 
+    * Giulia - you have a pending question from our meeting: is edge more heterogeneous than the cloud? Collect evidence and data. 
 * George: Come up with a concrete research goal. Some potential promising research fields include soft container loading, programmable networks, meta-programming and network modeling.
 
 ## 10/3/2021

@@ -8,7 +8,7 @@ ipmitool -H 192.168.1.201 -U username -P password sel
 
 ### Using it on Firefox
 1. Create ssh tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
-2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, SOCKS_v5
+2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, port 1080, SOCKS_v5
 3. Browse to 192.168.1.201
 4. Login
     * username: username

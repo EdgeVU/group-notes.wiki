@@ -29,3 +29,22 @@ in /etc/netplan
 1. /srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)
 2. chown -R nobody:nogroup /srv/nfstest/
 
+### Boot sequence
+Boot mode select: DUAL
+Legacy to EFI support: Disabled
+
+Boot option #1: UEFI USB Key
+Boot option #2: USB Hard Disk: Samsung Flash Drive FIT 1100
+
+Boot option #3: UEFI Network
+Boot option #4: UEFI Hard DIsk 
+Boot option #5: Hard Disk: Intel SSDSC2KB400GB
+
+Boot option #6: USB Floppy
+Boot option #7: USB Lan
+Boot option #8: CD/DVD
+Boot option #9: Network: IBA GE Slot 1800 v1584
+
+Boot option #10: UEFI CD/DVD
+Boot option #11: USB CD/DVD
+Boot option #12: UEFI USB CD/DVD:UEFI:Samsung Flaash Drive FIT 1100

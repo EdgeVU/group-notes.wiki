@@ -16,5 +16,6 @@ ipmitool -H 192.168.1.201 -U username -P password sel
 
 ### To make NAT work
 This is not persistent
+
 sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE
 

@@ -13,3 +13,7 @@ ipmitool -H 192.168.1.201 -U username -P password sel
 4. Login
     * username: username
     * password: password
+
+### To make NAT work
+sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE
+

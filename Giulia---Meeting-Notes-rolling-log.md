@@ -1,3 +1,9 @@
+## 26-03-2021
+
+With Lin:
+- HPDC reading group Sys4ML (FYI)
+- BSc thesis topic on in-network computing
+
 ## 5-3-2021
 
 - missing edge platform, need to build a system to deploy nodes/sensors and emulate different network conditions

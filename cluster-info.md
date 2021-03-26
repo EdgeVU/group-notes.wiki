@@ -19,3 +19,9 @@ This is not persistent
 
 sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE
 
+### Apply network update settings
+in /etc/netplan
+
+1. sudo netplan apply
+2. sudo systemctl restart systemd=network
+

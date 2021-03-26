@@ -1,1 +1,15 @@
 [[infiniband-setup]]
+
+### SSH to the nodes
+If your public ssh key is shared: ssh <username>@al01.anac.cs.vu.nl
+
+### Check IP conf on the nodes
+ipmitool -H 192.168.1.201 -U <username> -P <password> sel
+
+### Using it on Firefox
+1. Create ssh tunnel: ssh -D 1080 -q -N <username>@al01.anac.cs.vu.nl
+2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, SOCKS_v5
+3. Browse to 192.168.1.201
+4. Login
+    * username: <username>
+    * password: <password>

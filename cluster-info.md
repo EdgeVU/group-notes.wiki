@@ -25,3 +25,7 @@ in /etc/netplan
 1. sudo netplan apply
 2. sudo systemctl restart systemd=network
 
+### NFS server settings
+1. /srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)
+2. chown -R nobody:nogroup /srv/nfstest/
+

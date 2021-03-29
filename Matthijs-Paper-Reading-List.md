@@ -117,7 +117,7 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Smart Home]_ Verma, Prabal, and Sandeep K. Sood. "Fog assisted-IoT enabled patient health monitoring in smart homes." IEEE Internet of Things Journal 5.3 (2018): 1789-1796. https://www.researchgate.net/profile/Prabal-Verma/publication/323001182_Fog_Assisted-IoT_Enabled_Patient_Health_Monitoring_in_Smart_Homes
 * _[Load Balancer]_ Zhang, Wei, Abhigyan Sharma, and Timothy Wood. "EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_zhang.pdf
 * _[Intercommunication, pub-sub]_ Elbadry, Mohammed, et al. "Pub/Sub in the Air: A Novel Data-centric Radio Supporting Robust Multicast in Edge Environments." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a257/1rqEzGKZzJm
-* _[Queering tiered storage systems] Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
+* _[Queering tiered storage systems]_ Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

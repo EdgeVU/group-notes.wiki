@@ -5,6 +5,16 @@ Weekly progress meeting with Animesh
 * Progress on reference architecture paper -> Reading list is almost finished, page 2 figure has been updated.
 
 ## Comments
+General comments:
+* Introduction: Write the last paragraph of the introduction, what is the tone of the paper. Edge computing is here, but things are confusing, so we give a systematic overview of the filed with a reference architecture.
+* Contributions
+  1. General reference architecture for edge computing
+  2. We provide applications specific reference architectures for ...
+  3. We propose some guidelines for edge apps / systems based on our reference architectures. Maybe present a decision making flow chart, what kind of architecture does a developer need? Can he just use cloud computing?
+* Resulting structure of the paper: Introduction, background, general reference architecture, application specific reference architectures, guidelines
+* Invest heavily in writing the paper now, but slowly ramp up the time you spent on KubeEdge for the next paper.
+
+
 Add these papers to the reading list:
 * Towards Efficient Edge Cloud Augmentation for Virtual Reality MMOGs., SEC 2017 
 * SEC 2019 CSPOT: Portable, Multi-scale Functions-as-a-Service for IoT, https://sites.cs.ucsb.edu/~rich/publications/cspot-sec19.pdf 

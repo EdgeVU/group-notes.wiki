@@ -6,6 +6,7 @@
 - [Interesting Applications](#interesting-applications)
 - [Mobile Cloud Computing (MCC)](#mobile-cloud-computing--mcc-)
 - [Mobile Edge Computing (MEC)](#mobile-edge-computing--mec-)
+- [Edge Cloud](#edge-cloud)
 - [Network Slicing](#network-slicing)
 - [Specialized Systems](#specialized-systems)
 - [Benchmarks](#benchmarks)
@@ -84,6 +85,10 @@ Both:
 Uses the edge computing 'mobile node - edge node - cloud' model, but focused on network providers: Edge nodes are directly connected to networking infrastructure, most notably 5g antennas. So: Note that MEC and edge computing are closely related, but not necessarily the same thing.
 * Pham, Quoc-Viet, et al. "A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art." IEEE Access 8 (2020): 116974-117017. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/stamp/stamp.jsp?arnumber=9113305
 * Taleb, Tarik, et al. "On multi-access edge computing: A survey of the emerging 5G network edge cloud architecture and orchestration." IEEE Communications Surveys & Tutorials 19.3 (2017): 1657-1681. http://www.mosaic-lab.org/uploads/papers/c191e2bf-70d4-40ed-ba6d-e82f0c4c156c.pdf
+
+### Edge Cloud
+Moving cloud services closer to the users, to the edge.
+* Zhang, Wuyang, et al. "Towards efficient edge cloud augmentation for virtual reality mmogs." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3132211.3134463
 
 ### Network Slicing
 Network slicing is a virtualization technique where the network gets divided into multiple, isolated sub-networks. These sub-networks can spawn the entire multi-tier edge ecosystem. This can be used to not only efficiently manage mobile / edge nodes, but also the network that connects them.

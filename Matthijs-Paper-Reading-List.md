@@ -55,6 +55,7 @@ Systems that need to be mapped onto our architecture.
 * Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314 
   * NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a220/1rqEvEI5zFK
 * Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a206/1rqEwGyHrFu
+* Shekhar, Shashank, et al. "Urmila: A performance and mobility-aware fog/edge resource management middleware." 2019 IEEE 22nd International Symposium on Real-Time Distributed Computing (ISORC). IEEE, 2019. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isorc/2019/015100a118/1bzYE6ZtlXW
 
 Surveys, reviews, overviews
 * Reuther, Albert, et al. "Scalable system scheduling for HPC and big data." Journal of Parallel and Distributed Computing 111 (2018): 76-92. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0743731517301983

@@ -18,6 +18,7 @@ General information on the edge, edge resources and edge resource management.
 * Linux Foundation (2021). State of the Edge 2021. https://project.linuxfoundation.org/hubfs/LF%20Edge/StateoftheEdgeReport_2021.pdf and presentation https://www.lfedge.org/wp-content/uploads/2021/03/LF-Edge-web-mar2021.pdf 
 * Wang, Junjue, et al. "Towards scalable edge-native applications." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 
 * Satyanarayanan, Mahadev, Wei Gao, and Brandon Lucia. "The computing landscape of the 21st century." Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
+* Maheshwari, Sumit, et al. "Scalability and performance evaluation of edge cloud systems for latency constrained applications." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://fbronzino.com/documents/papers/sec18.pdf
 
 ### Related Reference Architectures
 The 'competition', prior work on reference architectures in the same field.

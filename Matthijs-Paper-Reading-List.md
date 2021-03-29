@@ -24,10 +24,15 @@ The 'competition', prior work on reference architectures in the same field.
 * Van Eyk, Erwin, et al. "The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms." IEEE Internet Computing 23.6 (2019): 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 
 * Liu, Fang, et al. "NIST cloud computing reference architecture." NIST special publication 500.2011 (2011): 1-28. http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf 
 * Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. https://arxiv.org/pdf/2008.04164.pdf 
-* OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf (later version: https://standards.ieee.org/standard/1934-2018.html)
+* OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf 
+  * Later version: https://standards.ieee.org/standard/1934-2018.html
 * ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
-* OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. https://support.opennebula.pro/hc/en-us/articles/360050302811. Related work: https://support.opennebula.pro/hc/en-us/articles/360050159871 and https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
-* Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf. Related work: http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf and https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf
+* OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. https://support.opennebula.pro/hc/en-us/articles/360050302811. 
+  * Related work 1: https://support.opennebula.pro/hc/en-us/articles/360050159871 
+  * Related work 2: https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
+* Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf. 
+  * Related work 1: http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf 
+  * Related work 2: https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf
 * Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
 * Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
 * Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963
@@ -47,7 +52,8 @@ Systems that need to be mapped onto our architecture.
 * Skarlat, Olena, et al. "A framework for optimization, service placement, and runtime operation in the fog." 2018 IEEE/ACM 11th International Conference on Utility and Cloud Computing (UCC). IEEE, 2018. https://dsg.tuwien.ac.at/team/skarlat/2018UCC.pdf
 * Mortazavi, Seyed Hossein, et al. "Cloudpath: A multi-tier cloud computing framework." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3132211.3134464
 * Gadepalli, Phani Kishore, et al. "Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge." Proceedings of the 21st International Middleware Conference. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3423211.3425680
-* Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314 (NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEvEI5zFK/pdf)
+* Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314 
+  * NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEvEI5zFK/pdf
 * Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEwGyHrFu/pdf
 
 Surveys, reviews, overviews
@@ -62,7 +68,9 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 * Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
 * LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
-* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf and https://kubeedge.io/en/docs/kubeedge/. KubeEdge is part of Akraino.
+* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf 
+  * Official docs: https://kubeedge.io/en/docs/kubeedge/
+  * KubeEdge is part of Akraino.
 
 ### Interesting Applications
 Applications we may want to map onto the edge reference architecture.

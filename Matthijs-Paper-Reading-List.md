@@ -122,6 +122,7 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Intercommunication, pub-sub]_ Elbadry, Mohammed, et al. "Pub/Sub in the Air: A Novel Data-centric Radio Supporting Robust Multicast in Edge Environments." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a257/1rqEzGKZzJm
   * _[pub-sub]_ Khare, Shweta, et al. "Scalable edge computing for low latency data dissemination in topic-based publish/subscribe." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/2355/2019/04/14141542/sec18.pdf
 * _[Queering tiered storage systems]_ Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
+* _[Power budget]_ Badri, Hossein, et al. "Risk-Aware Application Placement in Mobile Edge Computing Systems: A Learning-based Optimization Approach." 2020 IEEE International Conference on Edge Computing (EDGE). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1pDrgMvmyQw/pdf
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

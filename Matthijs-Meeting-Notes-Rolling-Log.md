@@ -12,6 +12,7 @@ Weekly progress meeting with Animesh
   2. We provide applications specific reference architectures for ...
   3. We propose some guidelines for edge apps / systems based on our reference architectures. Maybe present a decision making flow chart, what kind of architecture does a developer need? Can he just use cloud computing?
 * Resulting structure of the paper: Introduction, background, general reference architecture, application specific reference architectures, guidelines
+* Make a document will a stuff you have done / are doing related to your PhD for the go / no-go decision at the end of year 1.
 
 **Add these papers to the reading list**
 * Towards Efficient Edge Cloud Augmentation for Virtual Reality MMOGs., SEC 2017 

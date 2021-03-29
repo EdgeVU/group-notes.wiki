@@ -53,8 +53,8 @@ Systems that need to be mapped onto our architecture.
 * Mortazavi, Seyed Hossein, et al. "Cloudpath: A multi-tier cloud computing framework." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3132211.3134464
 * Gadepalli, Phani Kishore, et al. "Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge." Proceedings of the 21st International Middleware Conference. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3423211.3425680
 * Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314 
-  * NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEvEI5zFK/pdf
-* Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEwGyHrFu/pdf
+  * NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a220/1rqEvEI5zFK
+* Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a206/1rqEwGyHrFu
 
 Surveys, reviews, overviews
 * Reuther, Albert, et al. "Scalable system scheduling for HPC and big data." Journal of Parallel and Distributed Computing 111 (2018): 76-92. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0743731517301983
@@ -76,7 +76,7 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 Applications we may want to map onto the edge reference architecture.
 * George, Shilpa, et al. "OpenRTiST: End-to-End Benchmarking for Edge Computing." IEEE Pervasive Computing 19.4 (2020): 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
 * Hu, Zhiming, et al. "Interactive Planning-based Cognitive Assistance on the Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/conference/hotedge20/presentation/hu 
-* Nigade, Vinod, Lin Wang, and Henri Bal. "Clownfish: Edge and Cloud Symbiosis for Video Stream Analytics." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqExHM8FIk/pdf
+* Nigade, Vinod, Lin Wang, and Henri Bal. "Clownfish: Edge and Cloud Symbiosis for Video Stream Analytics." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a055/1rqExHM8FIk
 
 ### Mobile Cloud Computing (MCC)
 Using the cloud as an offload target for mobile nodes.
@@ -116,7 +116,8 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Vehicular Fog Computing]_ Ning, Zhaolong, Jun Huang, and Xiaojie Wang. "Vehicular fog computing: Enabling real-time traffic management for smart cities." IEEE Wireless Communications 26.1 (2019): 87-93. https://ieeexplore-ieee-org.vu-nl.idm.oclc.org/abstract/document/8641431
 * _[Smart Home]_ Verma, Prabal, and Sandeep K. Sood. "Fog assisted-IoT enabled patient health monitoring in smart homes." IEEE Internet of Things Journal 5.3 (2018): 1789-1796. https://www.researchgate.net/profile/Prabal-Verma/publication/323001182_Fog_Assisted-IoT_Enabled_Patient_Health_Monitoring_in_Smart_Homes
 * _[Load Balancer]_ Zhang, Wei, Abhigyan Sharma, and Timothy Wood. "EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_zhang.pdf
-* _[Intercommunication, pub-sub]_ Elbadry, Mohammed, et al. "Pub/Sub in the Air: A Novel Data-centric Radio Supporting Robust Multicast in Edge Environments." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEzGKZzJm/pdf
+* _[Intercommunication, pub-sub]_ Elbadry, Mohammed, et al. "Pub/Sub in the Air: A Novel Data-centric Radio Supporting Robust Multicast in Edge Environments." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a257/1rqEzGKZzJm
+* _[Queering tiered storage systems] Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge
@@ -129,4 +130,4 @@ Benchmarks that compare resource management systems at the edge
 Executing DAGs
 * Khare, Shweta, et al. "Linearize, predict and place: minimizing the makespan for edge-based stream processing of directed acyclic graphs." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3318216.3363315
 * Singhvi, Arjun, et al. "Archipelago: A scalable low-latency serverless platform." arXiv preprint arXiv:1911.09849 (2019). https://arxiv.org/pdf/1911.09849.pdf
-* Ray, Kaustabha, Ansuman Banerjee, and Nanjangud C. Narendra. "Proactive Microservice Placement and Migration for Mobile Edge Computing." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqEyGVhcY0/pdf
+* Ray, Kaustabha, Ansuman Banerjee, and Nanjangud C. Narendra. "Proactive Microservice Placement and Migration for Mobile Edge Computing." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a028/1rqEyGVhcY0

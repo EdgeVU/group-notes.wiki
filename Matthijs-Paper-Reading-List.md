@@ -20,6 +20,7 @@ General information on the edge, edge resources and edge resource management.
 * Satyanarayanan, Mahadev, Wei Gao, and Brandon Lucia. "The computing landscape of the 21st century." Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
 * Maheshwari, Sumit, et al. "Scalability and performance evaluation of edge cloud systems for latency constrained applications." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://fbronzino.com/documents/papers/sec18.pdf
 * Gedeon, Julien, et al. "From cell towers to smart street lamps: Placing cloudlets on existing urban infrastructures." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/gedeon-sec18.pdf
+* Caprolu, Maurantonio, et al. "Edge computing perspectives: architectures, technologies, and open security issues." 2019 IEEE International Conference on Edge Computing (EDGE). IEEE, 2019. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/edge/2019/270800a116/1cMFjxxnkC4
 
 ### Related Reference Architectures
 The 'competition', prior work on reference architectures in the same field.

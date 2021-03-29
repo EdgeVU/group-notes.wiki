@@ -5,7 +5,7 @@ Weekly progress meeting with Animesh
 * Progress on reference architecture paper -> Reading list is almost finished, page 2 figure has been updated.
 
 ## Comments
-General comments:
+**General comments**
 * Introduction: Write the last paragraph of the introduction, what is the tone of the paper. Edge computing is here, but things are confusing, so we give a systematic overview of the filed with a reference architecture.
 * Contributions
   1. General reference architecture for edge computing
@@ -13,29 +13,31 @@ General comments:
   3. We propose some guidelines for edge apps / systems based on our reference architectures. Maybe present a decision making flow chart, what kind of architecture does a developer need? Can he just use cloud computing?
 * Resulting structure of the paper: Introduction, background, general reference architecture, application specific reference architectures, guidelines
 
-Add these papers to the reading list:
+**Add these papers to the reading list**
 * Towards Efficient Edge Cloud Augmentation for Virtual Reality MMOGs., SEC 2017 
 * SEC 2019 CSPOT: Portable, Multi-scale Functions-as-a-Service for IoT, https://sites.cs.ucsb.edu/~rich/publications/cspot-sec19.pdf 
 
-BSc theses:
+**BSc theses**
 * Weekly group meeting with all BSc students on Thursday. Join the first meeting, see if it helps that I'm there, decide afterwards what to do.
 * I will be involved with Richard's thesis. 
 * General plan: Build simple stuff -> test simple stuff -> only then add fancy stuff.
 
-KubeEdge
+**KubeEdge**
 * Do we want to use KubeEdge and built on top of it, or build or own stuff -> use KubeEdge for now, see how difficult it is, and how impactful making extending KubeEdge would be. Examples: Model resources better, to more research intro heterogeneity.
-* What are the interesting properties we should benchmark against in KubeEdge? (memory overhead, speed of instantiation, scalability of maintaining meta data, decision making time)
+* How to benchmark KubeEdge
+  * Compare to other systems: Nuclio, OpenFaaS (other Kubernetes related systems). Also choose something non-kubernetes related (edgeXfoundry, academic systems).
+  * Pick a few benchmark applications, then some interesting metrics (basic performance, memory overhead, speed of instantiation, scalability of maintaining meta data, data structures, decision making time)
+  * Contribution: Systematically compare edge benchmark frameworks (mini-survey, theoretical exercise). Explain why they are suitable / unsuitable (in-depth, timeline etc for KubeEdge), identify gaps. Third: the benchmark / experiments
+  * Potential submit to eurosys, icdcs, nsdi. Should be heavy into coding around June.
+  * When KubeEdge is up and running, make a baseline, write the benchmarks. Automation scripts in Bash / Python, benchmarks themselves in a lower level language like C or Go. What are the API options for KubeEdge (probably mostly REST interfaces, so any language will work).
 * Potential MSc thesis: Add webassembly support to KubeEdge (integrate sledge into KubeEdge). Add this to the large thesis document if you think it is feasible. The student should be comfortable with GoLang.
-
 
 ## Planning
 * Redo the introduction. Leave the background section for now, that can be filled in later.
 * Consider the reading list as finished for now, stop aimlessly adding papers.
 * Add the page 2 figure to the paper, start mapping the papers from the reading list to the figure. Introduction / background / general reference architecture should be the first 4-5 pages of the paper.
-* Gradually start working on KubeEdge. Understand what is does, compile it, deploy it, fork to our Git repository, make a hello world example. 
-* Try to make a timeline of when what happens in KubeEdge, and benchmark each part -> in 2 / 4 weeks.
-
-
+* Gradually start working on KubeEdge. Understand what is does, compile it, deploy it, fork to our Git repository, make a hello world example -> 1 / 2 weeks
+* Try to make a timeline of when what happens in KubeEdge, and benchmark each part -> in 2 / 4 weeks
 
 # 16-03-2021
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper, specifically about the reference architecture figure Matthijs prepared.

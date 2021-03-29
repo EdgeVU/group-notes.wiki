@@ -67,6 +67,7 @@ Systems that need to be mapped onto our architecture. Some of these systems may 
 Applications we may want to map onto the edge reference architecture.
 * George, Shilpa, et al. "OpenRTiST: End-to-End Benchmarking for Edge Computing." IEEE Pervasive Computing 19.4 (2020): 10-18. http://elijah.cs.cmu.edu/DOCS/george2020-openrtist.pdf
 * Hu, Zhiming, et al. "Interactive Planning-based Cognitive Assistance on the Edge." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/conference/hotedge20/presentation/hu 
+* Nigade, Vinod, Lin Wang, and Henri Bal. "Clownfish: Edge and Cloud Symbiosis for Video Stream Analytics." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1rqExHM8FIk/pdf
 
 ### Mobile Cloud Computing (MCC)
 Using the cloud as an offload target for mobile nodes.

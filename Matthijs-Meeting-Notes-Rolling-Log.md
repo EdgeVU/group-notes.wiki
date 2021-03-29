@@ -12,8 +12,6 @@ General comments:
   2. We provide applications specific reference architectures for ...
   3. We propose some guidelines for edge apps / systems based on our reference architectures. Maybe present a decision making flow chart, what kind of architecture does a developer need? Can he just use cloud computing?
 * Resulting structure of the paper: Introduction, background, general reference architecture, application specific reference architectures, guidelines
-* Invest heavily in writing the paper now, but slowly ramp up the time you spent on KubeEdge for the next paper.
-
 
 Add these papers to the reading list:
 * Towards Efficient Edge Cloud Augmentation for Virtual Reality MMOGs., SEC 2017 
@@ -24,11 +22,18 @@ BSc theses:
 * I will be involved with Richard's thesis. 
 * General plan: Build simple stuff -> test simple stuff -> only then add fancy stuff.
 
+KubeEdge
+* Do we want to use KubeEdge and built on top of it, or build or own stuff -> use KubeEdge for now, see how difficult it is, and how impactful making extending KubeEdge would be. Examples: Model resources better, to more research intro heterogeneity.
+* What are the interesting properties we should benchmark against in KubeEdge? (memory overhead, speed of instantiation, scalability of maintaining meta data, decision making time)
+* Potential MSc thesis: Add webassembly support to KubeEdge (integrate sledge into KubeEdge). Add this to the large thesis document if you think it is feasible. The student should be comfortable with GoLang.
+
+
 ## Planning
 * Redo the introduction. Leave the background section for now, that can be filled in later.
 * Consider the reading list as finished for now, stop aimlessly adding papers.
 * Add the page 2 figure to the paper, start mapping the papers from the reading list to the figure. Introduction / background / general reference architecture should be the first 4-5 pages of the paper.
 * Gradually start working on KubeEdge. Understand what is does, compile it, deploy it, fork to our Git repository, make a hello world example. 
+* Try to make a timeline of when what happens in KubeEdge, and benchmark each part -> in 2 / 4 weeks.
 
 
 

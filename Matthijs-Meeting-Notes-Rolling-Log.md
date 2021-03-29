@@ -1,7 +1,31 @@
+# 25-03-2021
+Weekly progress meeting with Animesh
+
+## What has been done
+* Progress on reference architecture paper -> Reading list is almost finished, page 2 figure has been updated.
+
+## Comments
+Add these papers to the reading list:
+* Towards Efficient Edge Cloud Augmentation for Virtual Reality MMOGs., SEC 2017 
+* SEC 2019 CSPOT: Portable, Multi-scale Functions-as-a-Service for IoT, https://sites.cs.ucsb.edu/~rich/publications/cspot-sec19.pdf 
+
+BSc theses:
+* Weekly group meeting with all BSc students on Thursday. Join the first meeting, see if it helps that I'm there, decide afterwards what to do.
+* I will be involved with Richard's thesis. 
+* General plan: Build simple stuff -> test simple stuff -> only then add fancy stuff.
+
+## Planning
+* Redo the introduction. Leave the background section for now, that can be filled in later.
+* Consider the reading list as finished for now, stop aimlessly adding papers.
+* Add the page 2 figure to the paper, start mapping the papers from the reading list to the figure. Introduction / background / general reference architecture should be the first 4-5 pages of the paper.
+* Gradually start working on KubeEdge. Understand what is does, compile it, deploy it, fork to our Git repository, make a hello world example. 
+
+
+
 # 16-03-2021
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper, specifically about the reference architecture figure Matthijs prepared.
 
-## Main points
+## Comments
 This reference architecture is distinct from others because:
 1. It should be a superset of all edge-related systems / already published reference architectures. Examples of these are:
   * Mobile cloud: only mobile nodes, in a p2p network, which can offload to each other

@@ -1,3 +1,18 @@
+## Topics
+[Storage Systems](#storage systems)
+[Networking](#networking)
+[Consistency](#consistency)
+[Benchmarks](#benchmarks)
+
+##Storage Systems
+
+##Networking
+
+##Consistency
+
+##Benchmarks
+* https://arxiv.org/pdf/2004.11725.pdf
+
 ## Giulia
 - https://arxiv.org/pdf/2004.11725.pdf
 

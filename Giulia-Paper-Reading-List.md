@@ -1,5 +1,5 @@
 ## Topics
-* [Storage Systems](#storage systems)
+* [Storage Systems](#storagesystems)
 * [Wireless and Mobile Networking](#networking)
 * [Consistency](#consistency)
 * [Benchmarks](#benchmarks)

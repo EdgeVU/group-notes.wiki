@@ -4,13 +4,13 @@
 [Consistency](#consistency)
 [Benchmarks](#benchmarks)
 
-##Storage Systems
+## Storage Systems
 
-##Networking
+## Networking
 
-##Consistency
+## Consistency
 
-##Benchmarks
+## Benchmarks
 * https://arxiv.org/pdf/2004.11725.pdf
 
 ## Giulia

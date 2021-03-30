@@ -1,3 +1,6 @@
+## Giulia
+- https://arxiv.org/pdf/2004.11725.pdf
+
 ## Animesh
 
 - https://www2.eecs.berkeley.edu/Pubs/TechRpts/2018/EECS-2018-29.html

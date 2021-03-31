@@ -5,7 +5,7 @@
 - [Commercial Resource Management Systems](#commercial-resource-management-systems)
 - [Interesting Applications](#interesting-applications)
 - [Mobile Cloud Computing (MCC)](#mobile-cloud-computing-mcc)
-- [Mobile Edge Computing (MEC)](#mobile-edge-computing-mec-)
+- [Mobile Edge Computing (MEC)](#mobile-edge-computing-mec)
 - [Edge Cloud](#edge-cloud)
 - [Network Slicing](#network-slicing)
 - [Specialized Systems](#specialized-systems)

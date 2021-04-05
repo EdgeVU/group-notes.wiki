@@ -1,5 +1,8 @@
 [[infiniband-setup]]
 
+### Get access to DAS first 
+see https://animeshtrivedi.github.io/das-readme 
+
 ### SSH to the nodes
 If your public ssh key is shared: ssh username@al01.anac.cs.vu.nl
 

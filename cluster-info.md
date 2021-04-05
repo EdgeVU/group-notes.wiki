@@ -11,6 +11,27 @@ ssh you@al01.anac.cs.vu.nl
 
 al01 is a special head node, 1 of the 4 machines that we have. For all sense and purposes it is the same like other machines, but be careful with the network setting. As if this node goes down, everything goes down. 
 
+Sample of ssh config file that atr is using (`~/.ssh/config`) : 
+
+```bash
+ServerAliveInterval 10
+
+Host vu-ssh
+	HostName ssh.data.vu.nl
+	User ati850
+	IdentityFile ~/.ssh/das.pub
+
+Host das5
+	HostName fs0.das5.cs.vu.nl
+	User atrivedi
+	ProxyJump vu-ssh
+
+Host al01
+	HostName al01.anac.cs.vu.nl
+	User atr
+	ProxyJump vu-ssh
+	IdentityFile ~/.ssh/al01.pub
+```
 ## What is the network configuration 
 1 Gbps link is 
   * 192.168.1.100 (al01, head node) 

@@ -1,26 +1,41 @@
-[[infiniband-setup]]
+We have 4 machine cluster that we will do experiments one. Here are the notes. 
 
-### Get access to DAS first 
-see https://animeshtrivedi.github.io/das-readme 
+## How to access 
+Ask us to setup an account for you. Send us a username (you) and your ssh public key. No password access please. 
 
-### SSH to the nodes
-If your public ssh key is shared: ssh username@al01.anac.cs.vu.nl
+Step 1 : 
+ssh VUNETID@ssh.data.vu.nl (login here using your vunetid and password) 
 
-### Check IP conf on the nodes
-ipmitool -H 192.168.1.201 -U username -P password sel
+Step 2: 
+ssh you@al01.anac.cs.vu.nl
 
-### Using it on Firefox
-1. Create ssh tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
-2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, port 1080, SOCKS_v5
-3. Browse to 192.168.1.201
-4. Login
-    * username: username
-    * password: password
+al01 is a special head node, 1 of the 4 machines that we have. For all sense and purposes it is the same like other machines, but be careful with the network setting. As if this node goes down, everything goes down. 
+
+## What is the network configuration 
+1 Gbps link is 
+  * 192.168.1.100 (al01, head node) 
+  * 192.168.1.101
+  * 192.168.1.102
+  * 192.168.1.103 
+
+IPMI IPs 
+  * 192.168.1.200 (al01, head node) 
+  * 192.168.1.201
+  * 192.168.1.202
+  * 192.168.1.203 
+
+IB network 
+  * TBC 
+
 
 ### To make NAT work
+(needed on the head node after reboot)
 This is not persistent
 
-sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE
+```
+echo 1 > /proc/sys/net/ipv4/ip_forward
+sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE # check the right NIC 
+```
 
 ### Apply network update settings
 in /etc/netplan
@@ -28,9 +43,35 @@ in /etc/netplan
 1. sudo netplan apply
 2. sudo systemctl restart systemd=network
 
+## How to add a new user with sudo access 
+`sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr`
+
+On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. 
+
+## How to power cycle and reboot machines and use IPMI tools 
+Get to the al01 node. From there (broken atm): 
+  * Accessing a machines's event logs: `ipmitool -H 192.168.1.201 -U username -P password sel` 
+  * Rebooting a machine : `ipmitool -H 192.168.1.201 -U username -P password power reset`  (do not do power cycle) 
+
+### Setting up the web interface access to IPMI using it on Firefox
+1. Create ssh tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
+2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, port 1080, SOCKS_v5
+3. Browse to 192.168.1.201
+4. Login
+    * username: username
+    * password: password
+
 ### NFS server settings
-1. /srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)
-2. chown -R nobody:nogroup /srv/nfstest/
+On the server in the `/etc/exports` file 
+1. Add this line: `/srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)`
+2. Then set the correct permission `chown -R nobody:nogroup /srv/nfstest/`
+
+On the client side: 
+`sudo mount -t nfs 192.168.1.100:/srv/nfstest/ /mnt/nfs/` 
+
+We should put this in fstab 
+
+[ref] https://linuxize.com/post/how-to-mount-an-nfs-share-in-linux/
 
 ### Boot sequence
 * Boot mode select: DUAL
@@ -51,3 +92,5 @@ in /etc/netplan
 * Boot option #10: UEFI CD/DVD
 * Boot option #11: USB CD/DVD
 * Boot option #12: UEFI USB CD/DVD:UEFI:Samsung Flaash Drive FIT 1100
+
+[[infiniband-setup]]

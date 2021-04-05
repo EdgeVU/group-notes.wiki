@@ -67,7 +67,13 @@ in /etc/netplan
 ## How to add a new user with sudo access 
 `sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr`
 
-On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. 
+On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. After a user is created, change its password 
+```bash 
+# as atl 
+$ sudo su 
+$ (as root) passwd new_user 
+```
+*note* we may want to share this with students and let them do their own user account management. 
 
 ## How to power cycle and reboot machines and use IPMI tools 
 Get to the al01 node. From there (broken atm): 

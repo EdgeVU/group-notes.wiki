@@ -58,7 +58,10 @@ IPMI IPs
   * 192.168.1.203 
 
 IB network 
-  * TBC 
+  * 10.10.1.100 (al01, head node) 
+  * 10.10.1.101
+  * 10.10.1.102
+  * 10.10.1.101 
 
 ### Hostnames 
 This file has been copied to all hosts `/etc/hosts`, please check the hostname and convention here: 
@@ -70,6 +73,10 @@ This file has been copied to all hosts `/etc/hosts`, please check the hostname a
 192.168.1.101 node1
 192.168.1.102 node2
 192.168.1.103 node3
+10.10.1.100 node0-ib
+10.10.1.101 node1-ib
+10.10.1.102 node2-ib
+10.10.1.103 node3-ib
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback

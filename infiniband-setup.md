@@ -1,3 +1,8 @@
+### NOTE 
+Changes on `al01` are not yet persistent. Perhaps if you reboot then 
+  * check the subnet manager 
+  * assign IP by hand as : `sudo ifconfig ibs2f1 10.10.1.100 netmask 255.255.0.0` (i did not yet put this in the netplan) 
+
 ## Setup 
 Each IB network needs a subnet manager, typically this is on the switch but can be any machine. In our case, it is `al01`
 
@@ -162,6 +167,4 @@ The guide is available here: https://docs.mellanox.com/display/bluefieldsniceth/
 
 ### Download and Install sw 
 Installing MOFED : https://www.mellanox.com/products/infiniband-drivers/linux/mlnx_ofed 
-
-### Logs 
 April 6th 2021 : [[mlx4-installation-log]] on node 3 

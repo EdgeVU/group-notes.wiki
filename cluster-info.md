@@ -1,6 +1,6 @@
 We have 4 machine cluster that we will do experiments one. Here are the notes. 
 
-***Please take care of the cluster*** whenever in doubt please post it on the slack as well. There are many clusters in the world, but I like mine :) 
+***Please enjoy the cluster responsibly*** whenever in doubt please post issues on the slack as well. There are many clusters in the world, but I like mine :) 
 
 ## Software packages and maintenance 
 if you are installing a new package with sudo apt-get on one machine, please make sure to install on all machines to keep the software in sync. 

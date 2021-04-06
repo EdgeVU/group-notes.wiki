@@ -178,4 +178,5 @@ atr@node1:/mnt/nfs$
 * Boot option #11: USB CD/DVD
 * Boot option #12: UEFI USB CD/DVD:UEFI:Samsung Flaash Drive FIT 1100
 
+## InfiniBand details 
 [[infiniband-setup]]

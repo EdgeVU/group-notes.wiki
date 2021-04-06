@@ -155,6 +155,10 @@ network:
   version: 2
 ```
 
+netplan examples: 
+  * https://netplan.io/examples/ 
+  * How to Configure Static IP Address on Ubuntu 20.04, https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/ 
+
 ### What hardware we have 
 ```bash
 [atr@node1 ~]$ lspci | grep -i Mellanox 

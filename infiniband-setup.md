@@ -10,3 +10,5 @@ The guide is available here: https://docs.mellanox.com/display/bluefieldsniceth/
 
 ###
 Installing MOFED : https://www.mellanox.com/products/infiniband-drivers/linux/mlnx_ofed 
+
+April 6th 2021 : [[mlx4-installation-log]] on node 3 

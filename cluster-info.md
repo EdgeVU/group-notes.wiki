@@ -48,6 +48,24 @@ IPMI IPs
 IB network 
   * TBC 
 
+### Hostnames 
+This file has been copied to all hosts `/etc/hosts`, please check the hostname and convention here: 
+```
+127.0.0.1 localhost
+#127.0.1.1 al01
+192.168.1.100 al01
+192.168.1.100 node0
+192.168.1.101 node1
+192.168.1.102 node2
+192.168.1.103 node3
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+```
 
 ### To make NAT work
 (needed on the head node after reboot)
@@ -100,14 +118,19 @@ What are the different NFS export options do: https://linux.die.net/man/5/export
 On the client side: 
 `sudo mount -t nfs 192.168.1.100:/srv/nfstest/ /mnt/nfs/` 
 
+This is not mounted by default on the fresh booted machine, so in case this is missing, please mount it at /mnt/nfs. 
 We should put this in fstab 
 
 [ref] https://linuxize.com/post/how-to-mount-an-nfs-share-in-linux/
 
 How to restart the NFS server : `service nfs-kernel-server restart` (there are other options too: `{start|stop|status|reload|force-reload|restart}`) 
 
-
-
+How to check if nfs is mounted: 
+```bash
+atr@node1:/mnt/nfs$ mount | grep nfs 
+192.168.1.100:/srv/nfstest on /mnt/nfs type nfs4 (rw,relatime,vers=4.2,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=192.168.1.101,local_lock=none,addr=192.168.1.100)
+atr@node1:/mnt/nfs$ 
+```
 ## Boot sequence
 * Boot mode select: DUAL
 * Legacy to EFI support: Disabled

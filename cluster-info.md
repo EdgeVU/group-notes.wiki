@@ -180,3 +180,13 @@ atr@node1:/mnt/nfs$
 
 ## InfiniBand details 
 [[infiniband-setup]]
+
+## Specs
+
+System Configuration
+* CPU: 2 x Intel Xeon Silver 4210R (10 cores, 3.2GHz) = 20 cores
+* DRAM: 4 x 64GB DDR4-2400 = 256GB
+* Optane: 2 x 280GB Optane SSD 900p = 560GB
+* Boot Drive: 480GB Intel SATA SSD D3-S4510
+* NIC: Mellanox Bluefield (ConnectX-5 generation)
+* PCIe ports: 4 x x16; 1 x x8

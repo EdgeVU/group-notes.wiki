@@ -168,3 +168,11 @@ The guide is available here: https://docs.mellanox.com/display/bluefieldsniceth/
 ### Download and Install sw 
 Installing MOFED : https://www.mellanox.com/products/infiniband-drivers/linux/mlnx_ofed 
 April 6th 2021 : [[mlx4-installation-log]] on node 3 
+
+## References 
+  * IP over InfiniBand (IPoIB), https://docs.mellanox.com/pages/viewpage.action?pageId=25138271
+  * Configuring IPoIB on Linux, https://docs.oracle.com/cd/E19436-01/820-3522-10/ch4-linux.html 
+  * Subnet Manager, https://docs.mellanox.com/display/MLNXOSv381000/Subnet+Manager 
+  * https://wiki.archlinux.org/index.php/InfiniBand 
+  * Start the Subnet Manager With the opensmd Daemon, https://docs.oracle.com/cd/E19632-01/835-0783-03/z400000b1835922.html 
+

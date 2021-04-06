@@ -1,3 +1,4 @@
+```bash
 atr@node2:/home/atr/MLNX_OFED_LINUX-4.9-2.2.4.0-ubuntu20.04-x86_64$ sudo ./mlnxofedinstall
 Logs dir: /tmp/MLNX_OFED_LINUX.16917.logs
 General log file: /tmp/MLNX_OFED_LINUX.16917.logs/general.log
@@ -205,3 +206,4 @@ Installation passed successfully
 To load the new driver, run:
 /etc/init.d/openibd restart
 atr@node2:/home/atr/MLNX_OFED_LINUX-4.9-2.2.4.0-ubuntu20.04-x86_64$ 
+```

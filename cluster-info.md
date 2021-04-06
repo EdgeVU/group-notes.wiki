@@ -107,7 +107,13 @@ Get to the al01 node. From there (broken atm):
     * password: password
 
 ## NFS server settings
-On the server in the `/etc/exports` file 
+Ubuntu NFS write up: 
+  * (short) https://ubuntu.com/server/docs/service-nfs 
+  * (long) https://help.ubuntu.com/community/SettingUpNFSHowTo 
+
+Install package on the server side: `apt-get install nfs-kernel-server` (if in case it is missing) 
+
+Then on the server in the `/etc/exports` file 
 1. Add this line: `/srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)`
 2. Then set the correct permission `chown -R nobody:nogroup /srv/nfstest/`
 
@@ -116,7 +122,9 @@ On the server in the `/etc/exports` file
 What are the different NFS export options do: https://linux.die.net/man/5/exports 
 
 On the client side: 
-`sudo mount -t nfs 192.168.1.100:/srv/nfstest/ /mnt/nfs/` 
+  * may be packages are missing: `sudo apt-get install rpcbind nfs-common` 
+  * create the mount point, if missing: `sudo mkdir -p /mnt/nfs` 
+  * then mount `sudo mount -t nfs 192.168.1.100:/srv/nfstest/ /mnt/nfs/` 
 
 This is not mounted by default on the fresh booted machine, so in case this is missing, please mount it at /mnt/nfs. 
 We should put this in fstab 

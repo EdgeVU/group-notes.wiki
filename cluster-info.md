@@ -6,7 +6,7 @@ We have 4 machine cluster that we will do experiments one. Here are the notes.
 if you are installing a new package with sudo apt-get on one machine, please make sure to install on all machines to keep the software in sync. 
 
 **[atr: April 6th log]**
-  * common packages installed on all `sudo apt-get install build-essential cmake git libaio1 libaio-dev ifstat numactl flex libncurses-dev elfutils libelf-dev libssl-dev` 
+  * common packages installed on all `sudo apt-get install build-essential cmake git libaio1 libaio-dev ifstat numactl flex libncurses-dev elfutils libelf-dev libssl-dev net-tools` 
   * change the default editor from nano (duh!) to vim: sudo update-alternatives --config editor (pick the vim.basic) 
   * enable passwordless sudo (**be careful**) 
     * `sudo visudo`

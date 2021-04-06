@@ -1,9 +1,13 @@
 We have 4 machine cluster that we will do experiments one. Here are the notes. 
 
-## Software packages 
+## Software packages and maintenance 
 if you are installing a new package with sudo apt-get on one machine, please make sure to install on all machines to keep the software in sync. 
 
 [atr: April 6th log] : 
+  * change the default editor from nano (duh!) to vim: sudo update-alternatives --config editor (pick the vim.basic) 
+  * enable passwordless sudo (**be careful**) 
+    * `sudo visudo`
+    * then add `%sudo   ALL=(ALL) NOPASSWD: ALL` (if it is not there already)
 
 ## How to access 
 Ask us to setup an account for you. Send us a username (you) and your ssh public key. No password access please. 

@@ -88,10 +88,14 @@ Get to the al01 node. From there (broken atm):
     * username: username
     * password: password
 
-### NFS server settings
+## NFS server settings
 On the server in the `/etc/exports` file 
 1. Add this line: `/srv/nfstest (rw,sync,all_squash,anonuid=1026,anongid=1026)`
 2. Then set the correct permission `chown -R nobody:nogroup /srv/nfstest/`
+
+[April 6th] atr: I am setting 777 permissions on `/srv/nfstest`
+
+What are the different NFS export options do: https://linux.die.net/man/5/exports 
 
 On the client side: 
 `sudo mount -t nfs 192.168.1.100:/srv/nfstest/ /mnt/nfs/` 
@@ -100,7 +104,11 @@ We should put this in fstab
 
 [ref] https://linuxize.com/post/how-to-mount-an-nfs-share-in-linux/
 
-### Boot sequence
+How to restart the NFS server : `service nfs-kernel-server restart` (there are other options too: `{start|stop|status|reload|force-reload|restart}`) 
+
+
+
+## Boot sequence
 * Boot mode select: DUAL
 * Legacy to EFI support: Disabled
 

@@ -1,3 +1,24 @@
+## 7/4/2021
+What we have done:
+* Matthijs: Started working with KubeEdge, but it is quite complicated to deploy it, this needs more time.
+* Giulia: Worked on deploying Fogify, is still working on it. 
+* George: Learning p4, reading on in-network aggregation
+
+Notes:
+* KubeEdge: See https://kubeedge.io/en/docs/kubeedge/ for the KubeEdge architecture. Main idea:
+  * 1 central controller in the cloud, "cloudcore", that manages all edge nodes, "edgecore"
+  * 1 controller per edge site, "edgecore", that runs an kubernetes deployment (so it can do RM&S all nodes in that edge site)
+  * There is no direct communication between edgecores, that has to go through the cloudcore
+  * There are still many questions: What is the exact interaction between cloud and edges? What kind of hardware can edgecores run on?
+* Fogify: It seems like you can only deploy 1 application per edge node. You can't model an edge node that runs multiple applications at the same time.
+
+Planning:
+* Matthijs: Deploy KubeEdge with an example application. Give a short presentation on how KubeEdge works.
+  * Run it on the cluster we have running at the VU, in containers.
+* Giulia: Deploy Fogify. Email the authors if needed.
+* George: Look at in-network aggregation. How does it work, maybe deploy a framework that does this.
+
+
 ## 24/3/2021
 What we have done:
 * Matthijs: Worked on the edge resource management reference architecture paper, mainly on the [reading list](https://github.com/EdgeVU/group-notes/wiki/Matthijs-Paper-Reading-List) and a visualization of the reference architecture.

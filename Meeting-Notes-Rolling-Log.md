@@ -15,7 +15,7 @@ Notes:
 Planning:
 * Matthijs: Deploy KubeEdge with an example application. Give a short presentation on how KubeEdge works.
   * Run it on the cluster we have running at the VU, in containers.
-* Giulia: Deploy Fogify. Email the authors if needed.
+* Giulia: Deploy Fogify. Email the authors if needed. Give a short presentation on Fogify.
 * George: Look at in-network aggregation. How does it work, maybe deploy a framework that does this.
 
 

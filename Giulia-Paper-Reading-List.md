@@ -26,6 +26,7 @@
 * https://arxiv.org/pdf/2004.11725.pdf
 
 ## Edge
+* Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
 - TinyEdge: Enabling Rapid Edge System Customization for IoT Applications: https://ieeexplore.ieee.org/document/9355665
 - Liquid Data Networking: https://dl.acm.org/doi/pdf/10.1145/3405656.3418710
 - Cost-effective Cloud Edge Traffic Engineering with Cascara: https://www.usenix.org/conference/nsdi21/presentation/singh

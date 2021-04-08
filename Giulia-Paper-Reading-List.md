@@ -23,7 +23,7 @@
 * Consistency in Non-Transactional Distributed Storage Systems, https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/2926965
 
 ## Benchmarks
-* https://arxiv.org/pdf/2004.11725.pdf
+* A Survey on Edge Performance Benchmarking https://arxiv.org/pdf/2004.11725.pdf
 
 ## Edge
 * Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf

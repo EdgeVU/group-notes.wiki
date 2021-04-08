@@ -1,3 +1,20 @@
+# 04-01-2021
+Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper
+
+## What has been done
+* Progress on the reference architecture paper. Reading list is finished, added page 2 figure to the paper and started writing more.
+
+## Comments
+* Ask Giulia for the reviews she got for her last paper submission, use that feedback
+* Add more figures / tables to the paper: You want to avoid walls of text
+  * In the reference architecture section add a new figure which describes data / program flow between all components of the edge continuum
+* Hint to next and future work in the paper (that you will be doing). For example in the application specific architectures or in the guidelines (suggest possible experiments). But don't do too much, otherwise the future work isn't needed anymore
+* Guidelines section: what type of research is overexplored, what is underexplored. Create a heatmap similar to https://arxiv.org/pdf/1808.04224.pdf figure 5
+* Do related work at the end of the paper with a table ('previous work did ..., we did ...')
+
+## Planning
+* More writing :D 
+
 # 25-03-2021
 Weekly progress meeting with Animesh
 

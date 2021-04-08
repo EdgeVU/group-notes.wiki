@@ -26,6 +26,7 @@
 * A Survey on Edge Performance Benchmarking https://arxiv.org/pdf/2004.11725.pdf
 
 ## Edge
+* Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
 * Liu, Jianshen, et al. "Scale-out Edge Storage Systems with Embedded Storage Nodes to Get Better Availability and Cost-Efficiency At the Same Time." 3rd {USENIX} Workshop on Hot Topics in Edge Computing (HotEdge 20). 2020. https://www.usenix.org/system/files/hotedge20_paper_liu_jianshen.pdf
 - TinyEdge: Enabling Rapid Edge System Customization for IoT Applications: https://ieeexplore.ieee.org/document/9355665
 - Liquid Data Networking: https://dl.acm.org/doi/pdf/10.1145/3405656.3418710

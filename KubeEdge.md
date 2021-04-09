@@ -61,3 +61,20 @@ TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
 Do the following step on both the cloud and edge VM:
 
 1. `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.
+
+## Run example application
+Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
+
+1. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local`
+   then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
+   and reload the environment: `source ~/.profile`.
+   Finally test if it works: `go version`
+2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
+   Check if the image is correctly downloaded: `docker images`
+3. Clone the examples git: `git clone https://github.com/kubeedge/examples.git`
+4. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
+5. Check if the app is running: `kubectl get pods`
+6. Get go app dependencies: `go get -u github.com/yosssi/gmq/mqtt` and `go get -u github.com/yosssi/gmq/mqtt/client`
+7. Run the app: `go build testmachine.go` and `./testmachine`
+
+TODO: The app runs, but crashes with connection refused.

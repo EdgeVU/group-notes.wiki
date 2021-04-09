@@ -54,7 +54,8 @@ Do the following step on the cloud VM only:
 
 6. Check if the setup has succeeded: `kubectl get nodes`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge
 
-## TODO: Enable the Metrics-server
+## Enable the Metrics-server
+TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
 
 ## Stop the cluster
 Do the following step on both the cloud and edge VM:

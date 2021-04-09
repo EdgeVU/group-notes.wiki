@@ -50,6 +50,10 @@ Do the following steps on the edge VM only:
 
 5. Join the cloudcore and install mandatory software (such as mosquito): `cd keadm-v1.6.1-linux-amd64/keadm` and `sudo ./keadm join --cloudcore-ipport=cloud_ip_here:10000 --token=token_from_previous_step`
 
+Do the following step on the cloud VM only:
+
+6. Check if the setup has succeeded: `kubectl get nodes`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge
+
 ## TODO: Enable the Metrics-server
 
 ## Stop the cluster

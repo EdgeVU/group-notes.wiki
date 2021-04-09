@@ -1,7 +1,12 @@
 # How to run KubeEdge locally
 Using KVM to run KubeEdge on your local machine
 
-## Seting up the machines
+KubeEdge documentation:
+* https://github.com/kubeedge/kubeedge/blob/master/docs/getting-started.md
+* https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
+* https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
+
+## Setting up the machines
 
 1. Get the Ubuntu 20.04 server iso: https://releases.ubuntu.com/20.04/
 2. Install KVM: https://linuxize.com/post/how-to-install-kvm-on-ubuntu-20-04/
@@ -17,12 +22,18 @@ To login via SSH, start the VM and do `ssh username@ip` with the username being 
 6. Change the hostname of the VMs to 'cloud' and 'edge1': Either use `sudo hostnamectl set-hostname 'name'` or https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
 7. Check if the host can see both VMs and the VMs can see each other and the host by using the 'ping' command.
 
-## Installing Kubernetes
+## Setting up Kubernetes
 Inspired by: https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/
 
 1. Disable swap. First check if swap is enabled: `swapon -s`. If there is no output, swap is disabled. Otherwise, edit /etc/fstab by commenting out the line with 'swap' in it.
 2. Enable ipv4 forwarding: Uncomment the line 'net.ipv4.ip_forward=1' in /etc/sysctl.conf
 3. Install docker: `sudo apt update` and `sudo apt install -y docker.io`, then start docker `sudo systemctl enable docker.service --now` and check if it is correctly started `systemctl status docker`
-4. Install kubernetes: `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet kubeadm kubectl`
+4. Install kubernetes (version 1.21.0 at the time of writing): `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet kubeadm kubectl`
+5. Initialize kubernetes: `sudo kubeadm init` (note: kubernetes now uses cgroup as the docker driver, not the recommended systemd)
+6. Start using the cluster: `mkdir -p $HOME/.kube` and `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config` and `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
-## Installing KubeEdge
+## Setting up KubeEdge
+
+1. Create a symbolic link so keadm can find kubernetes: `sudo ln -s ~/.kube /root`
+2. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`
+3. Execute keadm: `cd keadm-v1.6.1-linux-amd64/keadm` and then `sudo ./keadm init --advertise-address="cloud-ip-here"`

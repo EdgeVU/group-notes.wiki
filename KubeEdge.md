@@ -55,4 +55,4 @@ Do the following steps on the edge VM only:
 ## Stop the cluster
 Do the following step on both the cloud and edge VM:
 
-1. `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the previous section.
+1. `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.

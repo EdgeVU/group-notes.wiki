@@ -23,7 +23,7 @@ To login via SSH, start the VM and do `ssh username@ip` with the username being 
 7. Check if the host can see both VMs and the VMs can see each other and the host by using the 'ping' command.
 
 ## Setting up Kubernetes
-Inspired by: https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/
+Inspired by: https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/ <br>
 Do the following steps on the cloud and edge vm:
 
 1. Disable swap. First check if swap is enabled: `swapon -s`. If there is no output, swap is disabled. Otherwise, edit /etc/fstab by commenting out the line with 'swap' in it.

@@ -55,4 +55,4 @@ Do the following steps on the edge VM only:
 ## Stop the cluster
 Do the following step on both the cloud and edge VM:
 
-1. sudo keadm reset
+1. `sudo keadm reset`

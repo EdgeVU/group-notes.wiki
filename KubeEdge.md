@@ -48,4 +48,4 @@ Do the following steps on the cloud vm only:
 
 Do the following steps on the edge vm only:
 
-5. 
+5. Join the cloudcore and install mandatory software (such as mosquito): `cd keadm-v1.6.1-linux-amd64/keadm` and `sudo ./keadm join --cloudcore-ipport=cloud_ip_here:10000 --token=token_from_previous_step`

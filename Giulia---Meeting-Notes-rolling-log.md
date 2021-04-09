@@ -1,7 +1,21 @@
 ## 9-04-2021
 ### action points
+- update on fogify state of things
+- solved missing image so now I can deploy barebone fogify controllers, but still not deploy an application scenario
+- problem at the moment is that they treat and deploy the application and infrastructure in a coupled way, whereas I would find it more convenient to deploy them separately
 
+roadmap:
+- finish taxi demo
+- identify network capabilities in fogify, can it support mobility scenarios, network trace emulations, degradation of quality of signal as user moves, nodes joining and leaving
+- deploy empty docker images on fogify, decouple infrastructure from application
+- cassandra on docker (off fogify) 
+- YCSB experiment on the cluster, plot the results and understand how the latency behaves and if it matches with the cluster specs
+- cassandra on docker (on fogify)
+- evaluate cassandra at the edge
 ### todo for next meeting
+- Create a couple of slides with fogify infrastructure overview and functionality
+- run demo example for the taxi app
+- (hopefully) run cassandra example on docker
 
 ## 26-03-2021
 

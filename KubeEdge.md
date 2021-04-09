@@ -37,11 +37,15 @@ Do the following steps on the cloud vm only:
 6. Start using the cluster: `mkdir -p $HOME/.kube` and `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config` and `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
 ## Setting up KubeEdge
+Do the following step on the cloud and edge vm:
+1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`
+
 Do the following steps on the cloud vm only:
 
-1. Create a symbolic link so keadm can find kubernetes: `sudo ln -s ~/.kube /root`
-2. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`
+2. Create a symbolic link so keadm can find kubernetes: `sudo ln -s ~/.kube /root`
 3. Execute keadm: `cd keadm-v1.6.1-linux-amd64/keadm` and then `sudo ./keadm init --advertise-address="cloud-ip-here"`
 4. Get the token which is used to join the edge vm: `sudo ./keadm gettoken`. Don't forget this token.
 
 Do the following steps on the edge vm only:
+
+5. 

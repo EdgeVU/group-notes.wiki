@@ -6,7 +6,7 @@ Using KVM to run KubeEdge on your local machine
 1. Get the Ubuntu 20.04 server iso: https://releases.ubuntu.com/20.04/
 2. Install KVM: https://linuxize.com/post/how-to-install-kvm-on-ubuntu-20-04/
 
-From here on out, either use the 'virsh' command to manage VMs, or use the Virtual Machine Manager application (GUI).
+To manage VMs, either use the 'virsh' command, the 'qemu-system-x86_64' command , or use the Virtual Machine Manager application (GUI).
 
 3. Create a VM called 'template' using the Ubuntu 20.04 iso. Install the OpenSSH server (this is an option during the installation). Keep this VM as is, we will clone it to create VMs we will actually use. In this way if a VM gets corrupted in some way and you need a new one, you can simply clone this template without having to install Ubuntu from scratch.
 4. Clone the template VM twice, call the first VM 'cloud' and the second VM 'edge1'. These will represent a single KubeEdge cloudcore and edgecore. 

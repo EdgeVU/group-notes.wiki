@@ -117,6 +117,8 @@ Get to the al01 node. From there (broken atm):
   * Accessing a machines's event logs: `ipmitool -H 192.168.1.201 -U username -P password sel` 
   * Rebooting a machine : `ipmitool -H 192.168.1.201 -U username -P password power reset`  (do not do power cycle) 
 
+https://www.thomas-krenn.com/en/wiki/Configuring_IPMI_under_Linux_using_ipmitool
+
 ### Setting up the web interface access to IPMI using it on Firefox
 1. Create ssh tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
 2. Firefox -> Preferences -> Connection settings -> Socks host: localhost, port 1080, SOCKS_v5

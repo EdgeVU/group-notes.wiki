@@ -12,5 +12,5 @@ Examples on how to use the database:
 ### List of conferences with artifact evaluation
 * SIGCOMM '18: https://dl.acm.org/doi/proceedings/10.1145/3230543
 * EuroSys '21: https://sysartifacts.github.io/eurosys2021/results.html
-* OSDI '20: https://www.usenix.org/conference/osdi20/technical-sessions
+* OSDI '20: https://sysartifacts.github.io/osdi2020/results.html
 * ASPLOS '20: https://dl.acm.org/doi/proceedings/10.1145/3373376

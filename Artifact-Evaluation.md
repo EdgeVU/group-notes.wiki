@@ -10,7 +10,8 @@ Examples on how to use the database:
 * https://cknowledge.io/?q=%22reproduced-papers%22+AND+%28+asplos+OR+sc+%29
 
 ### List of conferences with artifact evaluation
-* SIGCOMM '18: https://dl.acm.org/doi/proceedings/10.1145/3230543
+* ASPLOS '20: https://dl.acm.org/doi/proceedings/10.1145/3373376
 * EuroSys '21: https://sysartifacts.github.io/eurosys2021/results.html
 * OSDI '20: https://sysartifacts.github.io/osdi2020/results.html
-* ASPLOS '20: https://dl.acm.org/doi/proceedings/10.1145/3373376
+* SIGCOMM '18: https://dl.acm.org/doi/proceedings/10.1145/3230543
+* SOSP '19: https://sysartifacts.github.io/sosp2019/results.html

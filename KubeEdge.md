@@ -60,7 +60,11 @@ TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
 ## Stop the cluster
 Do the following step on both the cloud and edge VM:
 
-1. `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.
+1. Stop KubeEdge: `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.
+
+Do the following step on the cloud VM only:
+
+2. (Optional) Stop Kubernetes: `sudo kubeadm reset`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
 
 ## Run example application
 Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md

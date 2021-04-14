@@ -69,16 +69,18 @@ Do the following step on both the cloud and endpoint VM:
 1. Clone the examples git: `git clone https://github.com/kubeedge/examples.git`
 
 Do the following step on the cloud VM only:
+
 2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
    Check if the image is correctly downloaded: `docker images`
 3. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
 4. Check if the app is running: `kubectl get pods`
 
 Do the following step on the endpoint VM only:
+
 5. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz`, and `sudo tar -xf go1.14.1.linux-amd64.tar.gz -C /usr/local`, then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
    and reload the environment: `source ~/.profile`.
    Finally test if it works: `go version`
 6. Get go app dependencies: `go get -u github.com/yosssi/gmq/mqtt` and `go get -u github.com/yosssi/gmq/mqtt/client`
-7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, then `go build testmachine.go` and `./testmachine`
+7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, do `vim testmachines.go` and change the ip address on line 88 to the ip of the edge vm, then do `go build testmachine.go` and `./testmachine`
 
 TODO: This doesn't work yet

@@ -65,8 +65,7 @@ Do the following step on both the cloud and edge VM:
 ## Run example application
 Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
 
-1. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local`
-   then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
+1. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz`, and `sudo tar -xf go1.14.1.linux-amd64.tar.gz -C /usr/local`, then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
    and reload the environment: `source ~/.profile`.
    Finally test if it works: `go version`
 2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
@@ -75,6 +74,6 @@ Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/RE
 4. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
 5. Check if the app is running: `kubectl get pods`
 6. Get go app dependencies: `go get -u github.com/yosssi/gmq/mqtt` and `go get -u github.com/yosssi/gmq/mqtt/client`
-7. Run the app: `go build testmachine.go` and `./testmachine`
+7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, then `go build testmachine.go` and `./testmachine`
 
 TODO: The app runs, but crashes with connection refused.

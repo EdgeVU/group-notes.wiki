@@ -64,7 +64,7 @@ Do the following step on both the cloud and edge VM:
 
 Do the following step on the cloud VM only:
 
-2. (Optional) Stop Kubernetes: `sudo kubeadm reset`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
+2. (Optional) Stop Kubernetes: `sudo kubeadm reset` and `rm -r ~/.kube`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
 
 ## Run example application
 Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md

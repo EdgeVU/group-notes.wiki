@@ -76,7 +76,7 @@ Do the following step on the cloud VM only:
 
 2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
    Check if the image is correctly downloaded: `docker images`
-3. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
+3. Deploy the app: `kubectl apply -f ~/examples/apache-beam-analysis/deployment.yaml`
 4. Check if the app is running: `kubectl get pods`
 
 Do the following step on the endpoint VM only:

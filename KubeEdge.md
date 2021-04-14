@@ -84,3 +84,16 @@ Do the following step on the endpoint VM only:
 7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, do `vim testmachines.go` and change the ip address on line 88 to the ip of the edge vm, then do `go build testmachine.go` and `./testmachine`
 
 TODO: This doesn't work yet
+
+## Common Kubernetes / KubeEdge commands
+For the cloud VM only:
+
+* Get deployment plans / pods: `kubectl get pods`
+* Get all kubernetes connected nodes: `kubectl get nodes`
+* Delete pod: `kubectl delete -f <path-to-config-yaml>` or `kubectl delete pod <podname> --grace-period=0 --force`
+* Delete node: `kubectl delete node <nodename>`
+* Get pod details: `kubectl describe pods <podname>`
+* Get logs: `less /var/log/kubeedge/cloudcore.log`
+
+For the edge VM only:
+* Get logs: `journalctl -u edgecore.service -b`

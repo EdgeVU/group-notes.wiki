@@ -52,7 +52,7 @@ Do the following steps on the edge VM only:
 
 Do the following step on the cloud VM only:
 
-6. Check if the setup has succeeded: `kubectl get nodes`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge
+6. Check if the setup has succeeded: `kubectl get nodes`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge. `kubectl describe nodes edge1` should show the resources of the edge VM that are available to the cloudcore.
 
 ## Enable the Metrics-server
 TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md

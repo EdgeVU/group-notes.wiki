@@ -14,12 +14,12 @@ KubeEdge documentation:
 To manage VMs, either use the `virsh` command, the `qemu-system-x86_64` command , or use the Virtual Machine Manager application (GUI).
 
 3. Create a VM called 'template' using the Ubuntu 20.04 iso. Install the OpenSSH server (this is an option during the installation). Keep this VM as is, we will clone it to create VMs we will actually use. In this way if a VM gets corrupted in some way and you need a new one, you can simply clone this template without having to install Ubuntu from scratch.
-4. Clone the template VM twice, call the first VM 'cloud' and the second VM 'edge1'. These will represent a single KubeEdge cloudcore and edgecore. 
+4. Clone the template VM three times, call the first VM 'cloud', the second VM 'edge1' and the third 'endpoint1'. These will represent a single KubeEdge cloudcore, edgecore and endpoint system. 
 5. Change the IP of the VMs: https://bobcares.com/blog/virsh-set-ip-address/ and https://serverfault.com/questions/627238/kvm-libvirt-how-to-configure-static-guest-ip-addresses-on-the-virtualisation-ho
 
 To login via SSH, start the VM and do `ssh username@ip` with the username being the one you chose during installation, and the ip you can find via: https://www.cyberciti.biz/faq/find-ip-address-of-linux-kvm-guest-virtual-machine/
 
-6. Change the hostname of the VMs to 'cloud' and 'edge1': Either use `sudo hostnamectl set-hostname 'name'` or https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
+6. Change the hostname of the VMs to 'cloud', 'edge1' and 'endpoint1': Either use `sudo hostnamectl set-hostname 'name'` or https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
 7. Check if the host can see both VMs and the VMs can see each other and the host by using the 'ping' command.
 
 ## Setting up Kubernetes
@@ -64,16 +64,21 @@ Do the following step on both the cloud and edge VM:
 
 ## Run example application
 Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
+Do the following step on both the cloud and endpoint VM:
 
-1. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz`, and `sudo tar -xf go1.14.1.linux-amd64.tar.gz -C /usr/local`, then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
-   and reload the environment: `source ~/.profile`.
-   Finally test if it works: `go version`
+1. Clone the examples git: `git clone https://github.com/kubeedge/examples.git`
+
+Do the following step on the cloud VM only:
 2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
    Check if the image is correctly downloaded: `docker images`
-3. Clone the examples git: `git clone https://github.com/kubeedge/examples.git`
-4. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
-5. Check if the app is running: `kubectl get pods`
+3. Deploy the app: `kubectl apply -f examples/apache-beam-analysis/deployment.yaml`
+4. Check if the app is running: `kubectl get pods`
+
+Do the following step on the endpoint VM only:
+5. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz`, and `sudo tar -xf go1.14.1.linux-amd64.tar.gz -C /usr/local`, then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
+   and reload the environment: `source ~/.profile`.
+   Finally test if it works: `go version`
 6. Get go app dependencies: `go get -u github.com/yosssi/gmq/mqtt` and `go get -u github.com/yosssi/gmq/mqtt/client`
 7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, then `go build testmachine.go` and `./testmachine`
 
-TODO: The app runs, but crashes with connection refused.
+TODO: This doesn't work yet

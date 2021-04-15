@@ -1,3 +1,11 @@
+# 04-15-2021
+* Progress on KubeEdge has been made: It is deployed locally on some KVMs, and a manual has been created on how to use and install it: https://github.com/EdgeVU/group-notes/wiki/KubeEdge. The 'hello world' application does not work yet, more debugging is needed.
+* Reference architecture paper: System model section is finished, starting with the reference architecture section. Animesh will do a quick read through the introduction and system model sections to see if the general tone is ok.
+
+# 04-08-2021
+Weekly progress meeting with Animesh
+* Talk about the reference architecture paper and KubeEdge
+
 # 04-01-2021
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper
 

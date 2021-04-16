@@ -28,7 +28,7 @@ roadmap:
 - Create a couple of slides with fogify infrastructure overview and functionality
 - run demo example for the taxi app
 - (hopefully) run cassandra example on docker
-
+---
 ## 26-03-2021
 
 With Lin:
@@ -36,7 +36,7 @@ With Lin:
 - discussed BSc thesis topic on in-network computing
 ### todo for next meeting
 - 
-
+---
 
 ## 5-3-2021
 ### action points
@@ -44,11 +44,11 @@ With Lin:
 - need to do paper reading for background and foundational papers for storage and networking
 ### todo for next meeting
 - create wiki page for papers to dump
-
+---
 ## 26-2-2021
 
 - final review and work to submit the edgesys paper
-
+---
 ## 19-2-2021
 
 - skipped meeting due to ACE seminar

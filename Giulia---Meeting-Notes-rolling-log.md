@@ -9,7 +9,7 @@
 ### todo for next meeting
 - docker deployment to test latency, bandwidth and drop rate compliance, does fogify match the expected behavior?
 - make revision plan for hotstorage for position paper, address the comments from the reviewers
-
+---
 ## 9-04-2021
 ### action points
 - update on fogify state of things

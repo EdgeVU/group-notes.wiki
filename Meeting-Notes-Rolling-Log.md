@@ -11,7 +11,7 @@ Notes:
 
 Planning:
 * Matthijs: Continue working on KubeEdge. Read on how KubeEdge works: What are the scheduling policies, docker overhead etc. Present this.
-* Giulia: Continue with Fogify. How to combine KubeEdge and Fogify.
+* Giulia: Continue with Fogify. Try to prepare  more complex demo, cassandra deployment on fogify and bare docker containers on fogify. How to combine KubeEdge and Fogify.
 * George:
 * Read EdgeSys (and ICPE) papers and search for interesting papers
 

@@ -43,8 +43,8 @@ Do the following step on the cloud and edge VM:
 Do the following steps on the cloud VM only:
 
 2. Create a symbolic link so keadm can find kubernetes: `sudo ln -s ~/.kube /root`
-3. Start keadm: `keadm init --advertise-address="cloud-ip-here"`
-4. Get the token which is used to join the edge VM: `sudo ./keadm gettoken`. Don't forget this token.
+3. Start keadm: `sudo keadm init --advertise-address="cloud-ip-here" --kubeedge-version=1.6.1`
+4. Get the token which is used to join the edge VM: `sudo keadm gettoken`. Don't forget this token.
 
 Do the following steps on the edge VM only:
 

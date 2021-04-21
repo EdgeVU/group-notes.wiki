@@ -38,12 +38,12 @@ Do the following steps on the cloud VM only:
 
 ## Setting up KubeEdge
 Do the following step on the cloud and edge VM:
-1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`
+1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`. Make it an executable: cd keadm-v1.6.1-linux-amd64/keadm && chmod +x keadm && mv keadm /usr/local/bin
 
 Do the following steps on the cloud VM only:
 
 2. Create a symbolic link so keadm can find kubernetes: `sudo ln -s ~/.kube /root`
-3. Execute keadm: `cd keadm-v1.6.1-linux-amd64/keadm` and then `sudo ./keadm init --advertise-address="cloud-ip-here"`
+3. Start keadm: `keadm init --advertise-address="cloud-ip-here"`
 4. Get the token which is used to join the edge VM: `sudo ./keadm gettoken`. Don't forget this token.
 
 Do the following steps on the edge VM only:

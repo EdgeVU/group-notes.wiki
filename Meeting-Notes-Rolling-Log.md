@@ -1,3 +1,30 @@
+## 21/4/2021
+What we have done:
+* Matthijs: Paper progress is going well. KubeEdge: A new bug appeared, I am waiting for the devs to answer a github issue.
+* Giulia: Worked on Fogify, will do a presentation and demo (we were out of time, so the demo will be in a next session).
+* George:
+
+Notes:
+* KubeEdge: Some new problems arose, so there is delay in successfully deploying it.
+* Fogify: Uses Docker Swarm to manage Docker containers, with each Docker container being a cloud node, an edge node or an IoT node.
+* An idea of how to combine of KubeEdge and Fogify: Use fogify to simulate an edge environment (we don't have real Raspberry Pi's and 5G networks), and run KubeEdge on top of that. Problem: Kubernetes can't run in a Docker container, and Fogify is based on docker containers so that seems difficult to combine.
+
+Planning:
+* Matthijs: Continue working on KubeEdge. Read on how KubeEdge works: What are the scheduling policies, docker overhead etc. Present this.
+* Giulia: Continue with Fogify. How to combine KubeEdge and Fogify.
+* George:
+* Read EdgeSys (and ICPE) papers and search for interesting papers
+
+EdgeSys papers:
+* .
+
+ICPE papers:
+* PIERES: A Playground for Network Interrupt Experiments on Real-Time Embedded Systems in the IOT (Franz Bender, Jan Jonas Brune, Nick Lauritz Keutel, Ilja Behnke, and Lauritz Thamsen) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451189
+* Viability of Azure IoT Hub for Processing High Velocity Large Scale IoT Data (Wajdi Halabi, Daniel Smith, Linh Ngo, Amy Apon, John Hill, Jason Anderson, and Brandon Posey) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451187
+* Performance Evaluation and Improvement of Real-Time Computer Vision Applications for Edge Computing Devices (Julian Gutierrez, Nicolas Bohm Agostini and David Kaeli) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451202
+
+
+
 ## 7/4/2021
 What we have done:
 * Matthijs: Started working with KubeEdge, but it is quite complicated to deploy it, this needs more time.

@@ -32,7 +32,7 @@ Do the following steps on the cloud and edge VM:
 
 Do the following steps on the cloud VM only:
 
-4. Install kubernetes (version 1.21.0 at the time of writing): `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet kubeadm kubectl`
+4. Install kubernetes (version 1.19.3 for KubeEdge 1.6.1): `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet=1.19.3-00 kubeadm=1.19.3-00 kubectl=1.19.3-00`
 5. Initialize kubernetes: `sudo kubeadm init` (note: kubernetes now uses cgroup as the docker driver, not the recommended systemd)
 6. Start using the cluster: `mkdir -p $HOME/.kube` and `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config` and `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 

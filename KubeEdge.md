@@ -38,7 +38,7 @@ Do the following steps on the cloud VM only:
 
 ## Setting up KubeEdge
 Do the following step on the cloud and edge VM:
-1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`. Make it an executable: cd keadm-v1.6.1-linux-amd64/keadm && chmod +x keadm && mv keadm /usr/local/bin
+1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`. Make it an executable: `cd keadm-v1.6.1-linux-amd64/keadm && chmod +x keadm && sudo mv keadm /usr/local/bin
 
 Do the following steps on the cloud VM only:
 

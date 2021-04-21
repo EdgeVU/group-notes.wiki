@@ -32,7 +32,7 @@ Do the following steps on the cloud and edge VM:
 
 Do the following steps on the cloud VM only:
 
-4. Install kubernetes (version 1.21.0 for KubeEdge 1.6.1): `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet=1.21.0-00 kubeadm=1.21.0-00 kubectl=1.21.0-00`
+4. Install kubernetes (version 1.19.0 for KubeEdge 1.6.1): `sudo apt install -y apt-transport-https curl` and `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add` and `sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"` and `sudo apt update` and finally `sudo apt install -y kubelet=1.19.0-00 kubeadm=1.19.0-00 kubectl=1.19.0-00`
 5. Initialize kubernetes: `sudo kubeadm init` (note: kubernetes now uses cgroup as the docker driver, not the recommended systemd)
 6. Start using the cluster: `mkdir -p $HOME/.kube` and `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config` and `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
@@ -48,7 +48,7 @@ Do the following steps on the cloud VM only:
 
 Do the following steps on the edge VM only:
 
-5. Join the cloudcore and install mandatory software (such as mosquito): `cd keadm-v1.6.1-linux-amd64/keadm` and `sudo ./keadm join --cloudcore-ipport=cloud_ip_here:10000 --token=token_from_previous_step`
+5. Join the cloudcore and install mandatory software (such as mosquito): `sudo keadm join --cloudcore-ipport=cloud_ip_here:10000 --token=token_from_previous_step`
 
 Do the following step on the cloud VM only:
 
@@ -60,7 +60,7 @@ TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
 ## Stop the cluster
 Do the following step on both the cloud and edge VM:
 
-1. Stop KubeEdge: `sudo ./keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.
+1. Stop KubeEdge: `sudo keadm reset`. To start KubeEdge next time, repeat step 3, 4 and 5 from the "Setting up KubeEdge" section.
 
 Do the following step on the cloud VM only:
 

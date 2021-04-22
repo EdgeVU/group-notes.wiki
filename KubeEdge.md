@@ -28,7 +28,7 @@ Do the following steps on the cloud and edge VM:
 
 1. Disable swap. First check if swap is enabled: `swapon -s`. If there is no output, swap is disabled. Otherwise, edit /etc/fstab by commenting out the line with 'swap' in it.
 2. Enable ipv4 forwarding: Uncomment the line 'net.ipv4.ip_forward=1' in /etc/sysctl.conf
-3. Install docker: `sudo apt update` and `sudo apt install -y docker.io`, then start docker `sudo systemctl enable docker.service --now` and check if it is correctly started `systemctl status docker`
+3. Install docker: `sudo apt update` and `sudo apt install -y docker.io`, then start docker `sudo systemctl enable docker.service --now` and check if it is correctly started `systemctl status docker`. If docker doesn't work for some reason, try to install version 19.03.
 
 Do the following steps on the cloud VM only:
 

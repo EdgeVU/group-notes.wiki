@@ -23,6 +23,8 @@ EdgeSys papers:
 * .
 
 ICPE papers:
+* Prantl, Thomas, et al. "Performance Impact Analysis of Securing MQTT Using TLS." Proceedings of the ACM/SPEC International Conference on Performance Engineering. 2021. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3427921.3450253
+* Ogden, Samuel S., Xiangnan Kong, and Tian Guo. "PieSlicer: Dynamically Improving Response Time for Cloud-based CNN Inference." Proceedings of the ACM/SPEC International Conference on Performance Engineering. 2021. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3427921.3450256
 * PIERES: A Playground for Network Interrupt Experiments on Real-Time Embedded Systems in the IOT (Franz Bender, Jan Jonas Brune, Nick Lauritz Keutel, Ilja Behnke, and Lauritz Thamsen) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451189
 * Viability of Azure IoT Hub for Processing High Velocity Large Scale IoT Data (Wajdi Halabi, Daniel Smith, Linh Ngo, Amy Apon, John Hill, Jason Anderson, and Brandon Posey) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451187
 * Performance Evaluation and Improvement of Real-Time Computer Vision Applications for Edge Computing Devices (Julian Gutierrez, Nicolas Bohm Agostini and David Kaeli) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447545.3451202

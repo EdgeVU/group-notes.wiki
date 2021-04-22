@@ -16,6 +16,7 @@ Weekly progress meeting with Animesh
   * Add a script to the cloud VM, ask KubeEdge to deploy X (1/10/100/1000 etc) containers at some edge node. The containers are small dummies.
   * How to get time data: Create a separate timing server. The microbenchmark script sends a message to this server when it asks KubeEdge to deploy containers. Each container at startup sends a message to the server, then maybe sleeps for some time and stops. You can use this timing data to reason about how long it takes KubeEdge to startup containers (and how it handles overloading).
   * You can add this partially to the paper. This is the KubeEdge architecture, we have actually deployed it and benchmarked it for verification, this is the code for that.
+  * After that you can add a TC script to the container to emulate wifi / 5g network traffic between containers (and packet drop)
 
 ## Planning
 * More writing as usual

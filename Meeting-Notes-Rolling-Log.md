@@ -15,6 +15,9 @@ Planning:
 * George:
 * Read EdgeSys (and ICPE) papers and search for interesting papers
 
+EuroSys papers:
+* Achieving low tail-latency and high scalability for serializable transactions in edge computing (Chen et al.) https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3447786.3456238
+
 EdgeSys papers:
 * .
 

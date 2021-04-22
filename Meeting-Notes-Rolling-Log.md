@@ -8,6 +8,7 @@ Notes:
 * KubeEdge: Some new problems arose, so there is delay in successfully deploying it.
 * Fogify: Uses Docker Swarm to manage Docker containers, with each Docker container being a cloud node, an edge node or an IoT node.
 * An idea of how to combine of KubeEdge and Fogify: Use fogify to simulate an edge environment (we don't have real Raspberry Pi's and 5G networks), and run KubeEdge on top of that. Problem: Kubernetes can't run in a Docker container, and Fogify is based on docker containers so that seems difficult to combine.
+* https://edge-net.org/index.html
 
 Planning:
 * Matthijs: Continue working on KubeEdge. Read on how KubeEdge works: What are the scheduling policies, docker overhead etc. Present this.

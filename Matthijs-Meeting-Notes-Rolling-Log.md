@@ -1,12 +1,36 @@
-# 04-15-2021
+# 22-04-2021
+Weekly progress meeting with Animesh
+
+## What has been done
+* Reference architecture paper: I have 5 / 12 pages now, these are the introduction, the system model and part of the reference architecture sections. Progress is going well.
+* KubeEdge: There was a new bug suddenly, but the devs have fixed it thanks to a GitHub issue. A 'hello world' example still isn't working, but I am getting closer by the day.
+* I have read papers from and attended presentations at ICPE. I have also read quickly through the EuroSys program.
+
+## Comments
+* Some work on the ATDS 2022 course needs to be done (we talked about this last Monday). Find 6 good artifacts, workload has been split between me an Giulia
+* Reference architecture paper
+  * Reference architecture section: Keep the cloud part short, that isn't interesting / new. We focus on edge and endpoints. Add some good references instead. This section is getting a bit too big according to the page budget, but ignore that for now.
+  * Evaluation: maybe include some KubeEdge things. Explain the architecture, not results (that is for a next paper). Talk a bit more in-depth about this example, and do 1/2 other examples more high level.
+* KubeEdge microbenchmarks
+  * Create a microbenchmark for KubeEdge as baseline for its performance
+  * Add a script to the cloud VM, ask KubeEdge to deploy X (1/10/100/1000 etc) containers at some edge node. The containers are small dummies.
+  * How to get time data: Create a separate timing server. The microbenchmark script sends a message to this server when it asks KubeEdge to deploy containers. Each container at startup sends a message to the server, then maybe sleeps for some time and stops. You can use this timing data to reason about how long it takes KubeEdge to startup containers (and how it handles overloading).
+  * You can add this partially to the paper. This is the KubeEdge architecture, we have actually deployed it and benchmarked it for verification, this is the code for that.
+
+## Planning
+* More writing as usual
+* Make the hello world example working on KubeEdge as soon as possible
+
+# 15-04-2021
+Weekly progress meeting with Animesh
 * Progress on KubeEdge has been made: It is deployed locally on some KVMs, and a manual has been created on how to use and install it: https://github.com/EdgeVU/group-notes/wiki/KubeEdge. The 'hello world' application does not work yet, more debugging is needed.
 * Reference architecture paper: System model section is finished, starting with the reference architecture section. Animesh will do a quick read through the introduction and system model sections to see if the general tone is ok.
 
-# 04-08-2021
+# 08-04-2021
 Weekly progress meeting with Animesh
 * Talk about the reference architecture paper and KubeEdge
 
-# 04-01-2021
+# 01-04-2021
 Meeting with Animesh and Alex about the Edge Resource Management Reference Architecture paper
 
 ## What has been done

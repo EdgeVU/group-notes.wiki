@@ -2,7 +2,7 @@
 
 We focus on research of computer systems for edge computing
 
-[[papers]]
+[[paper-conference-notes]]
 
 [[deadlines-and-plan]]
 

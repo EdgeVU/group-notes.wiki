@@ -2,7 +2,7 @@
 What we have done:
 * Matthijs: Paper progress is going well. KubeEdge: A new bug appeared, I am waiting for the devs to answer a github issue.
 * Giulia: Worked on Fogify, will do a presentation and demo (we were out of time, so the demo will be in a next session).
-* George:
+* George: Exhausted the literature on in-network aggregation. Deployed DAIET (Sapio'17) artifacts but only the simple tuple-sending example. Issues with the MapReduce one (hope to resolve soon).
 
 Notes:
 * KubeEdge: Some new problems arose, so there is delay in successfully deploying it.
@@ -13,7 +13,7 @@ Notes:
 Planning:
 * Matthijs: Continue working on KubeEdge. Read on how KubeEdge works: What are the scheduling policies, docker overhead etc. Present this.
 * Giulia: Continue with Fogify. Try to prepare  more complex demo, cassandra deployment on fogify and bare docker containers on fogify. How to combine KubeEdge and Fogify.
-* George:
+* George: Understand the P4 programs of the more advanced INC papers (e.g. SwitchML). Try to justify arbitrary aggregation functions on the switch - Do we only care about addition (gradients all-reduce)? +Outcome of meeing with Lin.
 * Read EdgeSys (and ICPE) papers and search for interesting papers
 
 EuroSys papers:

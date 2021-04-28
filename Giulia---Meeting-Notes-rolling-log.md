@@ -1,5 +1,5 @@
 ## 23-04-2021
-###action points
+### action points
 - discussion about individual project for Tom, validate fogify and potentially port to kubernetes
 
 what I'm doing now:

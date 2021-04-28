@@ -1,3 +1,17 @@
+## 23-04-2021
+###action points
+- discussion about individual project for Tom, validate fogify and potentially port to kubernetes
+
+what I'm doing now:
+
+- stuck on cassandra multinode docker deployment
+- stuck on fogify deployment of infra
+
+### todo for next meeting
+- native cassandra benchmark
+- fogify benchmark for cassandra
+- docker benchmark on fogify
+---
 ## 16-04-2021
 ### action points
 - update on fogify demo and network capabilities

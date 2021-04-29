@@ -125,6 +125,7 @@ Systems / resource managers that focus on a specific thing instead of generaliza
 * _[Queering tiered storage systems]_ Mortazavi, Seyed Hossein, et al. "Feather: Hierarchical querying for the edge." Proceedings of the Fifth ACM/IEEE Symposium on Edge Computing (SEC). IEEE. 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a271/1rqEzVpBz5S
 * _[Power budget]_ Badri, Hossein, et al. "Risk-Aware Application Placement in Mobile Edge Computing Systems: A Learning-based Optimization Approach." 2020 IEEE International Conference on Edge Computing (EDGE). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/pds/api/csdl/proceedings/download-article/1pDrgMvmyQw/pdf
   * _[Energy]_ Li, Yuanzhe, and Shangguang Wang. "An energy-aware edge server placement algorithm in mobile edge computing." 2018 IEEE International Conference on Edge Computing (EDGE). IEEE, 2018. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/edge/2018/723800a066/141AnpAbeCf
+* _[Edge Scheduler]_ Rausch, Thomas, Alexander Rashed, and Schahram Dustdar. "Optimized container scheduling for data-intensive serverless edge computing." Future Generation Computer Systems 114 (2021): 259-271. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X2030399X
 
 ### Benchmarks
 Benchmarks that compare resource management systems at the edge

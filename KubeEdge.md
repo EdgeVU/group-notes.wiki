@@ -94,7 +94,7 @@ For the cloud VM only:
 
 * Get deployment plans / pods: `kubectl get pods`
 * Get all kubernetes connected nodes: `kubectl get nodes`
-* Delete pod: `kubectl delete -f <path-to-config-yaml>` or `kubectl delete pod <podname> --grace-period=0 --force`
+* Delete pod / deployment: `kubectl delete -f <path-to-config-yaml>`
 * Delete node: `kubectl delete node <nodename>`
 * Get pod details: `kubectl describe pods <podname>`
 * Get logs: `less /var/log/kubeedge/cloudcore.log`

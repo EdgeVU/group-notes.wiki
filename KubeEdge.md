@@ -92,8 +92,8 @@ TODO: This doesn't work yet
 ## Common Kubernetes / KubeEdge commands
 For the cloud VM only:
 
-* Get deployment plans / pods: `kubectl get pods`
-* Get all kubernetes connected nodes: `kubectl get nodes`
+* Get deployment plans / pods: `kubectl get pods -o wide`
+* Get all kubernetes connected nodes: `kubectl get nodes -o wide`
 * Delete pod / deployment: `kubectl delete -f <path-to-config-yaml>`
 * Delete node: `kubectl delete node <nodename>`
 * Get pod details: `kubectl describe pods <podname>`

@@ -1,13 +1,7 @@
 # How to run KubeEdge locally
-Using KVM to run KubeEdge on your local machine
-
-KubeEdge documentation:
-* https://github.com/kubeedge/kubeedge/blob/master/docs/getting-started.md
-* https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
-* https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
+Use KVM to run KubeEdge on your local machine
 
 ## Setting up the machines
-
 1. Get the Ubuntu 20.04 server iso: https://releases.ubuntu.com/20.04/
 2. Install KVM: https://linuxize.com/post/how-to-install-kvm-on-ubuntu-20-04/
 
@@ -23,7 +17,7 @@ To login via SSH, start the VM and do `ssh username@ip` with the username being 
 7. Check if the host can see both VMs and the VMs can see each other and the host by using the 'ping' command.
 
 ## Setting up Kubernetes
-Inspired by: https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/ <br>
+Source: https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/ <br>
 Do the following steps on the cloud and edge VM:
 
 1. Disable swap. First check if swap is enabled: `swapon -s`. If there is no output, swap is disabled. Otherwise, edit /etc/fstab by commenting out the line with 'swap' in it.
@@ -37,7 +31,9 @@ Do the following steps on the cloud VM only:
 6. Start using the cluster: `mkdir -p $HOME/.kube` and `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config` and `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
 ## Setting up KubeEdge
+Source: https://kubeedge.io/en/docs/ and https://kubeedge.io/en/docs/setup/keadm/ <br>
 Do the following step on the cloud and edge VM:
+
 1. Get keadm: `wget https://github.com/kubeedge/kubeedge/releases/download/v1.6.1/keadm-v1.6.1-linux-amd64.tar.gz`. Extract it: `tar -xvf keadm-v1.6.1-linux-amd64.tar.gz`. Make it an executable: `cd keadm-v1.6.1-linux-amd64/keadm && chmod +x keadm && sudo mv keadm /usr/local/bin`
 
 Do the following steps on the cloud VM only:
@@ -52,7 +48,7 @@ Do the following steps on the edge VM only:
 
 Do the following step on the cloud VM only:
 
-6. Check if the setup has succeeded: `kubectl get nodes`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge. `kubectl describe nodes edge1` should show the resources of the edge VM that are available to the cloudcore.
+6. Check if the setup has succeeded: `kubectl get nodes -o wide`. The cloud VM should have status 'NotReady', while the edge VM should have status 'Ready' and as version kubeedge. `kubectl describe nodes edge1` should show the resources of the edge VM that are available to the cloudcore.
 
 ## Enable the Metrics-server
 TODO: see https://github.com/kubeedge/kubeedge/blob/master/docs/setup/keadm.md
@@ -67,27 +63,48 @@ Do the following step on the cloud VM only:
 2. (Optional) Stop Kubernetes: `sudo kubeadm reset` and `rm -rf ~/.kube`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
 
 ## Run example application
-Source: https://github.com/kubeedge/examples/blob/master/apache-beam-analysis/README.md
-Do the following step on both the cloud and endpoint VM:
+Source: https://kubeedge.io/en/docs/advanced/edgemesh/ <br>
+For this example application we will run an nginx webserver <br>
+Do the following steps on the cloud VM:
 
-1. Clone the examples git: `git clone https://github.com/kubeedge/examples.git`
+1. Deploy the webserver: `kubectl apply -f https://raw.githubusercontent.com/kubeedge/kubeedge/master/build/deployment.yaml`
+2. Check that the pod is running on the edge: `kubectl get pods -o wide`
 
-Do the following step on the cloud VM only:
+Do the following step on the edge VM:
 
-2. Get the container with the app: `sudo docker pull containerise/ke_apache_beam:ke_apache_analysis_v1.1`.
-   Check if the image is correctly downloaded: `docker images`
-3. Deploy the app: `kubectl apply -f ~/examples/apache-beam-analysis/deployment.yaml`
-4. Check if the app is running: `kubectl get pods`
+1. Check if the webserver works: `curl 172.17.0.2`. You should get a welcome message
 
-Do the following step on the endpoint VM only:
+Do the following steps on the cloud VM:
 
-5. Install go: `wget https://dl.google.com/go/go1.14.1.linux-amd64.tar.gz`, and `sudo tar -xf go1.14.1.linux-amd64.tar.gz -C /usr/local`, then add the following line to ~/.profile: `export PATH=$PATH:/usr/local/go/bin`
-   and reload the environment: `source ~/.profile`.
-   Finally test if it works: `go version`
-6. Get go app dependencies: `go get -u github.com/yosssi/gmq/mqtt` and `go get -u github.com/yosssi/gmq/mqtt/client`
-7. Run the app: `cd examples/apache-beam-analysis/MQTT_Publisher/`, do `vim testmachines.go` and change the ip address on line 88 to the ip of the edge vm, then do `go build testmachine.go` and `./testmachine`
+1. Create a service for it:
+```
+$ cat <<EOF | kubectl apply -f -
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-svc
+  namespace: default
+spec:
+  clusterIP: None
+  selector:
+    app: nginx
+  ports:
+    - name: http-0
+      port: 12345
+      protocol: TCP
+      targetPort: 80
+EOF
+```
+2. Check if the service is up `kubectl get service` and the endpoint is up `kubectl get endpoints`
 
-TODO: This doesn't work yet
+Do the following step on the edge VM:
+
+1. Check if you can access the webserver via the service: `curl http://nginx-svc.default.svc.cluster.local:12345`
+
+Do the following steps on the cloud VM:
+
+1. Stop the service: `kubectl delete service nginx-svc`
+2. Stop the deployment / pod: `kubectl delete -f https://raw.githubusercontent.com/kubeedge/kubeedge/master/build/deployment.yaml` 
 
 ## Common Kubernetes / KubeEdge commands
 For the cloud VM only:

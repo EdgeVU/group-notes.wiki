@@ -12,6 +12,8 @@ if you are installing a new package with sudo apt-get on one machine, please mak
     * `sudo visudo`
     * then add `%sudo   ALL=(ALL) NOPASSWD: ALL` (if it is not there already)
 
+[[packages installed]]
+
 ## How to access 
 Ask us to setup an account for you. Send us a username (you) and your ssh public key. No password access please. 
 

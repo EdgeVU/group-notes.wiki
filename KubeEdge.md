@@ -100,5 +100,5 @@ For the cloud VM only:
 * Get logs: `less /var/log/kubeedge/cloudcore.log`
 
 For the edge VM only:
-* Get logs: `journalctl -u edgecore.service -b`
+* Get logs: `journalctl -u edgecore.service -b --since "2021-04-30 12:45"`
 * Clear old logs: `journalctl --vacuum-time=2d --vacuum-size=500M`

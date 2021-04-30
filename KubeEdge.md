@@ -101,3 +101,4 @@ For the cloud VM only:
 
 For the edge VM only:
 * Get logs: `journalctl -u edgecore.service -b`
+* Clear old logs: `journalctl --vacuum-time=2d --vacuum-size=500M`

@@ -111,10 +111,6 @@ Do the following steps on the cloud VM:
 
 ## Run example application 2: Image classification
 This example application will send images from an endpoint device to an edge device one by one over MQTT. The edge device runs TFLite to classify the incoming images. <br>
-Do the following step on the cloud, edge and endpoint VM:
-
-1. Login to Docker as the images are private at the moment: `sudo docker login --username=redplanet00` and enter the password
-
 Do the following step on the endpoint VM:
 
 2. Pull the publisher image: `sudo docker pull redplanet00/kubeedge-tflite-mqtt:publisher`

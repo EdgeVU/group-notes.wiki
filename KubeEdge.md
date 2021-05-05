@@ -65,21 +65,21 @@ Do the following step on the cloud VM only:
 
 2. (Optional) Stop Kubernetes: `sudo kubeadm reset` and `rm -rf ~/.kube`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
 
-## Run example application
+## Run example application 1: Nginx webserver
 Source: https://kubeedge.io/en/docs/advanced/edgemesh/ <br>
-For this example application we will run an nginx webserver <br>
+This example application will run an nginx webserver. <br>
 Do the following steps on the cloud VM:
 
 1. Deploy the webserver: `kubectl apply -f https://raw.githubusercontent.com/kubeedge/kubeedge/master/build/deployment.yaml`
-2. Check that the pod is running on the edge: `kubectl get pods -o wide`
+2. Check if the pod is running on the edge: `kubectl get pods -o wide`
 
 Do the following step on the edge VM:
 
-1. Check if the webserver works: `curl 172.17.0.2`. You should get a welcome message
+3. Check if the webserver works: `curl 172.17.0.2`. You should get a welcome message
 
 Do the following steps on the cloud VM:
 
-1. Create a service for it:
+4. Create a service for it:
 ```
 $ cat <<EOF | kubectl apply -f -
 apiVersion: v1
@@ -98,16 +98,62 @@ spec:
       targetPort: 80
 EOF
 ```
-2. Check if the service is up `kubectl get service` and the endpoint is up `kubectl get endpoints`
+5. Check if the service is up `kubectl get service` and the endpoint is up `kubectl get endpoints`
 
 Do the following step on the edge VM:
 
-1. Check if you can access the webserver via the service: `curl http://nginx-svc.default.svc.cluster.local:12345`
+6. Check if you can access the webserver via the service: `curl http://nginx-svc.default.svc.cluster.local:12345`
 
 Do the following steps on the cloud VM:
 
-1. Stop the service: `kubectl delete service nginx-svc`
-2. Stop the deployment / pod: `kubectl delete -f https://raw.githubusercontent.com/kubeedge/kubeedge/master/build/deployment.yaml` 
+7. Stop the service: `kubectl delete service nginx-svc`
+8. Stop the deployment / pod: `kubectl delete -f https://raw.githubusercontent.com/kubeedge/kubeedge/master/build/deployment.yaml` 
+
+## Run example application 2: Image classification
+This example application will send images from an endpoint device to an edge device one by one over MQTT. The edge device runs TFLite to classify the incoming images. <br>
+Do the following step on the cloud and endpoint VM:
+
+1. Login to Docker as the images are private at the moment: `sudo docker login --username=redplanet00` and enter the password
+
+Do the following step on the endpoint VM:
+
+2. Pull the publisher image: `sudo docker pull redplanet00/kubeedge-tflite-mqtt:publisher`
+
+Do the following steps on the cloud VM:
+
+3. Deploy the subscriber application in the cloud, which will run it on the edge:
+```
+$ cat <<EOF | kubectl apply -f -
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: img-class-sub-deployment
+  labels:
+    app: img-class-sub
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: img-class-sub
+  template:
+    metadata:
+      labels:
+        app: img-class-sub
+    spec:
+      containers:
+      - name: img-class-sub
+        image: redplanet00/kubeedge-tflite-mqtt:subscriber
+EOF
+```
+4. Check if the pod is running on the edge: `kubectl get pods -o wide`
+
+Do the following step on the endpoint VM:
+
+5. Run the endpoint application which will send data to the edge over MQTT: `sudo docker container run redplanet00/kubeedge-tflite-mqtt:publisher`
+
+Do the following steps on the cloud VM:
+
+6. Stop the deployment / pod: `kubectl delete -f redplanet00/kubeedge-tflite-mqtt:subscriber` 
 
 ## Common Kubernetes / KubeEdge commands
 For the cloud VM only:

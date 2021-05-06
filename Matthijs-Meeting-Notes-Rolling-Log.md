@@ -23,7 +23,7 @@ For next week's meeting
 * Make the ML application work on KubeEdge
 
 For a later week
-* Benchmark Kubernetes. Makes you understand how Kubernetes works, and what the container throughput is it can support on the control plane. The control plane only because we are not interested in benchmarking the underlying hardware. So we probably need some abstractions for the pods otherwise we can't run enough workload to overload Kubernetes' control plane.
+* Benchmark Kubernetes. Makes you understand how Kubernetes works, and what the container throughput is it can support on the control plane. The control plane only because we are not interested in benchmarking the underlying hardware. So we probably need some abstractions for the pods otherwise we can't run enough workload to overload Kubernetes' control plane. Software we can potentially use: KubeBench and [[1]](https://github.com/atlarge-research/apate) [[2]](https://github.com/liqotech/liqo)
 
 
 # 22-04-2021

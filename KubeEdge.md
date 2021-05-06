@@ -63,7 +63,8 @@ Do the following step on both the cloud and edge VM:
 
 Do the following step on the cloud VM only:
 
-2. (Optional) Stop Kubernetes: `sudo kubeadm reset` and `rm -rf ~/.kube`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
+2. Delete the edge node from Kubernetes: `kubectl delete node edge1`
+3. (Optional) Stop Kubernetes: `sudo kubeadm reset` and `rm -rf ~/.kube`. To start Kubernetes next time, repeat step 5 and 6 from the "Setting up Kubernetes" section.
 
 ## Run example application 1: Nginx webserver
 Source: https://kubeedge.io/en/docs/advanced/edgemesh/ <br>
@@ -113,11 +114,11 @@ Do the following steps on the cloud VM:
 This example application will send images from an endpoint device to an edge device one by one over MQTT. The edge device runs TFLite to classify the incoming images. <br>
 Do the following step on the endpoint VM:
 
-2. Pull the publisher image: `sudo docker pull redplanet00/kubeedge-tflite-mqtt:publisher`
+1. Pull the publisher image: `sudo docker pull redplanet00/kubeedge-tflite-mqtt:publisher`
 
 Do the following steps on the cloud VM:
 
-3. Deploy the subscriber application in the cloud, which will run it on the edge:
+2. Deploy the subscriber application in the cloud, which will run it on the edge:
 ```
 $ cat <<EOF | kubectl apply -f -
 apiVersion: apps/v1
@@ -139,17 +140,19 @@ spec:
       containers:
       - name: img-class-sub
         image: redplanet00/kubeedge-tflite-mqtt:subscriber
+        ports:
+        - containerPort: 1883
 EOF
 ```
-4. Check if the pod is running on the edge: `kubectl get pods -o wide`
+3. Check if the pod is running on the edge: `kubectl get pods -o wide`
 
 Do the following step on the endpoint VM:
 
-5. Run the endpoint application which will send data to the edge over MQTT: `sudo docker container run redplanet00/kubeedge-tflite-mqtt:publisher`
+4. Run the endpoint application which will send data to the edge over MQTT: `sudo docker container run redplanet00/kubeedge-tflite-mqtt:publisher`
 
 Do the following steps on the cloud VM:
 
-6. Stop the deployment / pod: `kubectl delete -f redplanet00/kubeedge-tflite-mqtt:subscriber` 
+5. Stop the deployment / pod: `kubectl delete -f redplanet00/kubeedge-tflite-mqtt:subscriber` 
 
 ## Common Kubernetes / KubeEdge commands
 For the cloud VM only:

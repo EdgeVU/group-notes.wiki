@@ -1,3 +1,21 @@
+## 30-04-2021
+### action points
+- from last week: I had to evaluate if fogify is good to experiment with cassandra
+
+results
+- ran ping and iperf in fogify topology to validate the latency and bandwidth
+- results seem reasonable within the constraints specified by the topology model
+
+discussion:
+- go on with fogify and go ahead with cassandra and pathstore deployment
+- goal for SEC is an initial evaluation of Cassandra and Pathstore
+- we need to find reasonable topologies
+
+### todo (for next meeting)
+- understand a good topology for cassandra/pathstore experiments
+- deploy cassandra on docker/fogify
+---
+
 ## 23-04-2021
 ### action points
 - discussion about individual project for Tom, validate fogify and potentially port to kubernetes

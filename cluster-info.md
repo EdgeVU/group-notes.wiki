@@ -128,7 +128,10 @@ https://www.thomas-krenn.com/en/wiki/Configuring_IPMI_under_Linux_using_ipmitool
 4. Login
     * username: username
     * password: password
-
+### Booting into bios from IPMI 
+```bash
+ipmitool -H 192.168.1.203 -U [username] -P [password] chassis bootdev bios
+```
 ## NFS server settings
 Ubuntu NFS write up: 
   * (short) https://ubuntu.com/server/docs/service-nfs 

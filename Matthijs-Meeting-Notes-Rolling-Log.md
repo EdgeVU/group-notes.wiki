@@ -1,3 +1,31 @@
+# 06-05-2021
+Weekly progress meeting with Animesh. We skipped the last one because of the many Holidays we had.
+
+## What has been done
+* Reference architecture paper: I have processed the feedback from Animesh on the paper. The introduction is better, the system model is shorter. I am working on the reference architecture chapter still.
+* KubeEdge: KubeEdge works, and I am working on an example application. An endpoint sends frames over MQTT to an edge node, which receives frames one by one, and uses TFLite ML image classification. The produced result is currently ignored, in the future something should be done with it
+
+## Comments
+* The reference architecture page 2 visualization looks better than before
+* Mapping section: Map general resource managers / edge systems, see [[1]](https://arxiv.org/pdf/1808.04224.pdf) [[2]](https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf). Pick ~ 10-12 systems from the reading list. On page 6 a table like [1][2], on page 7 a heatmap like fig 5 [2], and do the general explanation like [1].
+* Application specific architectures: For now focus on 1, the machine learning app I am working on. Explain what the challenges are for machine learning inference at the edge, then map KubeEdge + application to the reference architecture pipeline (the heatmap version without the heatmap, not the page 2 figure). Then do some basic experiments with 2 different datasets, show latency / throughput.
+
+### Next paper
+* Do we want to build on top of KubeEdge or start something ourselves?
+* Either way, we use it as baseline for what we build later
+* Goal: Build something like KubeEdge, but you can also use the cloud to run stuff (which you can't with KubeEdge). For the cloud, use Kubernetes as we can argue that that is the best system, and us making something new doesn't make sense. For the edge, present the entire edge (all nodes) as a single big resource to Kubernetes, so when we deploy something on Kubernetes for the edge it goes to that single device. That device then contains our code (resource management for edge, scheduling etc)
+* Application: Something that uses both endpoints (which we don't manage, they only offload), edge and cloud. Example: Endpoints send frames from a video to the edge, the edge nodes do ML inference, send the result to the cloud which then makes a decision (and sends that decision to the edge?)
+
+## Planning
+For next week's meeting
+* Finish the reference architecture section
+* Finish (partially) the mapping section
+* Make the ML application work on KubeEdge
+
+For a later week
+* Benchmark Kubernetes. Makes you understand how Kubernetes works, and what the container throughput is it can support on the control plane. The control plane only because we are not interested in benchmarking the underlying hardware. So we probably need some abstractions for the pods otherwise we can't run enough workload to overload Kubernetes' control plane.
+
+
 # 22-04-2021
 Weekly progress meeting with Animesh
 

@@ -68,7 +68,7 @@ MapReduce-like workloads. Specifically the step where a reducer has to receive d
 
 [Accelerating Distributed Reinforcement Learning with In-Switch Computing](https://jianh.web.engr.illinois.edu/papers/iswitch-isca2019.pdf)<sub>Li et. al. - ISCA '19</sub>
 
-**Main Idea:** FPGA Switch with an aggregation accelerator + custom protocol and packet format.
+FPGA Switch with an aggregation accelerator + custom protocol and packet format.
 
 Switch arbiter forwards tagged packets to the accelerator and non-tagged to the forwarding module. Accelerator output treated as ingress queue packet (untagged) and subsequently sent to the forwarding module.
 
@@ -76,9 +76,7 @@ Switch arbiter forwards tagged packets to the accelerator and non-tagged to the 
 
 [SwitchAgg: A Further Step Towards In-Network Computation](https://arxiv.org/pdf/1904.04024.pdf)<sub>Yang et. al - FPGA '19</sub>
 
-**Main Idea:** Yet another switch arch for in-net aggregation (FPGA)
-
-Key-Value pairs payload. 
+Yet another switch arch for in-net aggregation (FPGA). Key-Value pairs payload. 
 
 Multiple processing engines on the switch, aggregate values of the same key. Each processing engine is dedicated to fixed-length KV-pair processing.
 

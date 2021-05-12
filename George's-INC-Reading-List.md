@@ -10,10 +10,10 @@
 - [In-Network Computation is a Dumb Idea Whose Time Has Come](https://mcanini.github.io/papers/daiet.hotnets17.pdf)<sub>Sapio et. al. - HotNets '17</sub> **[Aggregation]**
 - [Accelerating Distributed Reinforcement Learning with In-Switch Computing](https://jianh.web.engr.illinois.edu/papers/iswitch-isca2019.pdf)<sub>Li et. al. - ISCA '19</sub> **[Aggregation]**
 - [SwitchAgg: A Further Step Towards In-Network Computation](https://arxiv.org/pdf/1904.04024.pdf)<sub>Yang et. al - FPGA '19</sub> **[Aggregation]**
-- [Scaling Distributed Machine Learning with In-Network Aggregation](https://www.usenix.org/conference/nsdi21/presentation/sapio)<sub>Sapio et. al. - NSDI '20</sub> **[Aggregation]** **[ML]**
+- [Scaling Distributed Machine Learning with In-Network Aggregation](https://www.usenix.org/conference/nsdi21/presentation/sapio)<sub>Sapio et. al. - NSDI '20</sub> **[Aggregation][ML][Training]**
+- [NetReduce: RDMA-Compatible In-Network Reduction for Distributed DNN Training Acceleration](https://arxiv.org/pdf/2009.09736.pdf)<sub>Liu et. al. - arXiv preprint</sub> **[Aggegation][ML][Training]**
 - [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub> **[Aggregation]**
 - [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub> **[Aggregation]**
-- [NetReduce: RDMA-Compatible In-Network Reduction for Distributed DNN Training Acceleration](https://arxiv.org/pdf/2009.09736.pdf)<sub>Liu et. al. - arXiv preprint</sub> **[Aggegation]** **[ML]**
 - [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation]** **[ML]**
 - [In-Network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et. al. - MLSys '21</sub>
 - [The Case For In-Network Computing On Demand](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3302424.3303979)<sub>Tokusashi, Yuta, et al - EuroSys '19</sub>
@@ -145,22 +145,6 @@ Overall performance gains come from traffic reduction, compared to model updates
 
 ---
 
-[Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub>
-
-**Main Idea:** Map MapReduce operations to the FlowBlaze architecture
-
-FlowBlaze is an architecture for *stateful* packet processing. Only skimmed for now because i need to learn more about FlowBlaze and the paper is not very descriptive on that part. Will revisit.
-
----
-
-[An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub>
-
-**Main Idea:** In-network aggregation for PGAS GPU systems
-
-Have only skimmed. Need to carefully read as the paper has many details on the PGAS side of things, and how loads/stores are translated into network ops.
-
----
-
 [NetReduce: RDMA-Compatible In-Network Reduction for Distributed DNN Training Acceleration](https://arxiv.org/pdf/2009.09736.pdf)<sub>Liu et. al. - arXiv preprint</sub>
 
 **Main Idea**: AllReduce with in-network aggregation implemented over [RoCE](https://community.mellanox.com/s/article/roce-v2-considerations)
@@ -180,6 +164,22 @@ FGPA and offloading the network stack processing to RDMA NIC.
 I don't understand the first point. AFAIK Ethernet frames are up to 1.5KB which (i think?) is well within the capabilities of a switch ASIC, in which case i don't see how the FPGA can be faster than an ASIC. Not sure about jumbo frames though. 
 
 **?:** Is this even about frame size being too large for the switch, or something about the SwitchML algorithm that doesn't allow to saturate the MTU?
+
+---
+
+[Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub>
+
+**Main Idea:** Map MapReduce operations to the FlowBlaze architecture
+
+FlowBlaze is an architecture for *stateful* packet processing. Only skimmed for now because i need to learn more about FlowBlaze and the paper is not very descriptive on that part. Will revisit.
+
+---
+
+[An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub>
+
+**Main Idea:** In-network aggregation for PGAS GPU systems
+
+Have only skimmed. Need to carefully read as the paper has many details on the PGAS side of things, and how loads/stores are translated into network ops.
 
 ---
 

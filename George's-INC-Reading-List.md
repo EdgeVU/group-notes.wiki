@@ -109,7 +109,7 @@ AllReduce with in-network aggregation implemented over [RoCE](https://community.
 
 [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub>
 
-**Main Idea:** Map MapReduce operations to the FlowBlaze architecture
+Map MapReduce operations to the FlowBlaze architecture
 
 FlowBlaze is an architecture for *stateful* packet processing. Only skimmed for now because i need to learn more about FlowBlaze and the paper is not very descriptive on that part. Will revisit.
 
@@ -117,7 +117,7 @@ FlowBlaze is an architecture for *stateful* packet processing. Only skimmed for 
 
 [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub>
 
-**Main Idea:** In-network aggregation for PGAS GPU systems
+In-network aggregation for PGAS GPU systems
 
 Have only skimmed. Need to carefully read as the paper has many details on the PGAS side of things, and how loads/stores are translated into network ops.
 
@@ -125,7 +125,7 @@ Have only skimmed. Need to carefully read as the paper has many details on the P
 
 [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> [[website](https://in-atp.github.io/)][[repo](https://github.com/in-ATP/ATP)]
 
-**Main Idea**: Multiple in-network aggregations, from different training jobs. 
+Multiple in-network aggregations, from different training jobs. 
 
 Switch has a number of aggregation slots. Aggregations for the same part of the tensor fall under the same slot. Aggregation data for a slot must fit a packet.
 

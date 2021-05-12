@@ -173,9 +173,7 @@ Implementation based on N2Net (BNN -> P4). Extend to handle NIC.
 
 [ZipLine: in-network compression at line speed](https://arxiv.org/abs/2101.05323)<sub>Vaucher et. al. - CoNEXT '20</sub>
 
-**Main Idea:** Compress/Decompress at line-rate on the switch. Saves energy/time on the end-host
-
-TODO: Finish reading
+Compress/Decompress at line-rate on the switch. Saves energy/time on the end-host
 
 ---
 ---

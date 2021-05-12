@@ -12,9 +12,9 @@
 - [SwitchAgg: A Further Step Towards In-Network Computation](https://arxiv.org/pdf/1904.04024.pdf)<sub>Yang et. al - FPGA '19</sub> **[Aggregation]**
 - [Scaling Distributed Machine Learning with In-Network Aggregation](https://www.usenix.org/conference/nsdi21/presentation/sapio)<sub>Sapio et. al. - NSDI '20</sub> **[Aggregation][ML][Training]**
 - [NetReduce: RDMA-Compatible In-Network Reduction for Distributed DNN Training Acceleration](https://arxiv.org/pdf/2009.09736.pdf)<sub>Liu et. al. - arXiv preprint</sub> **[Aggegation][ML][Training]**
+- [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation][ML][Training]**
 - [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub> **[Aggregation]**
 - [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub> **[Aggregation]**
-- [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation]** **[ML]**
 - [In-Network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et. al. - MLSys '21</sub>
 - [The Case For In-Network Computing On Demand](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3302424.3303979)<sub>Tokusashi, Yuta, et al - EuroSys '19</sub>
 - [LaKe: The Power of In-Network Computing](https://www.cl.cam.ac.uk/~nz247/publications/tokusashi2018lake.pdf)<sub>Y Tokusashi, H Matsutani, N Zilberman - ReConFig '18</sub>
@@ -107,6 +107,18 @@ AllReduce with in-network aggregation implemented over [RoCE](https://community.
 
 ---
 
+[ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> [[website](https://in-atp.github.io/)][[repo](https://github.com/in-ATP/ATP)]
+
+Multiple in-network aggregations, from different training jobs. 
+
+Switch has a number of aggregation slots. Aggregations for the same part of the tensor fall under the same slot. Aggregation data for a slot must fit a packet.
+
+Collisions: forward the packet to the next hop towards the parameter server.
+
+Aggregation at the ToR switch of the workers, or at the ToR switch of the PS.
+
+---
+
 [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub>
 
 Map MapReduce operations to the FlowBlaze architecture
@@ -120,18 +132,6 @@ FlowBlaze is an architecture for *stateful* packet processing. Only skimmed for 
 In-network aggregation for PGAS GPU systems
 
 Have only skimmed. Need to carefully read as the paper has many details on the PGAS side of things, and how loads/stores are translated into network ops.
-
----
-
-[ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> [[website](https://in-atp.github.io/)][[repo](https://github.com/in-ATP/ATP)]
-
-Multiple in-network aggregations, from different training jobs. 
-
-Switch has a number of aggregation slots. Aggregations for the same part of the tensor fall under the same slot. Aggregation data for a slot must fit a packet.
-
-Collisions: forward the packet to the next hop towards the parameter server.
-
-Aggregation at the ToR switch of the workers, or at the ToR switch of the PS.
 
 ---
 

@@ -14,7 +14,7 @@
 - [NetReduce: RDMA-Compatible In-Network Reduction for Distributed DNN Training Acceleration](https://arxiv.org/pdf/2009.09736.pdf)<sub>Liu et. al. - arXiv preprint</sub> **[Aggegation][ML][Training]**
 - [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub> **[Aggregation]**
 - [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub> **[Aggregation]**
-- [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation]** **[ML]**
+- [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation][ML]**
 - [In-Network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et. al. - MLSys '21</sub>
 - [The Case For In-Network Computing On Demand](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3302424.3303979)<sub>Tokusashi, Yuta, et al - EuroSys '19</sub>
 - [LaKe: The Power of In-Network Computing](https://www.cl.cam.ac.uk/~nz247/publications/tokusashi2018lake.pdf)<sub>Y Tokusashi, H Matsutani, N Zilberman - ReConFig '18</sub>

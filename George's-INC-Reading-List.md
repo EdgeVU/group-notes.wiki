@@ -1,10 +1,10 @@
-## Contents
+# Contents
 - [Applications and Use Cases](#applications-and-use-cases)
 - [Surveys-Visions](#surveys-visions)
 
 ---
 
-### Applications and Use Cases
+## Applications and Use Cases
 - [NetAgg: Using Middleboxes for Application-specific On-path Aggregation in Data Centres](https://conferences2.sigcomm.org/co-next/2014/CoNEXT_papers/p249.pdf)<sub>L Mai et al - CoNEXT '14</sub> **[Aggregation]**
 - [Scalable Hierarchical Aggregation Protocol (SHArP): A Hardware Architecture for Efficient Data Reduction](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/comhpc/2016/3829a001/1h0PmBXGuw8)<sub>RL Graham et al. - COMHPC '16</sub> **[Aggregation]**
 - [In-Network Computation is a Dumb Idea Whose Time Has Come](https://mcanini.github.io/papers/daiet.hotnets17.pdf)<sub>Sapio et. al. - HotNets '17</sub> **[Aggregation]**
@@ -183,7 +183,7 @@ TODO: Finish reading
 ---
 ---
 
-### Surveys-Visions
+## Surveys-Visions
 - [When Should The Network Be The Computer?](https://drkp.net/papers/innetwork-hotos19.pdf) <sub>DRK Ports, J Nelson - HotOS’19</sub>
 
 ---

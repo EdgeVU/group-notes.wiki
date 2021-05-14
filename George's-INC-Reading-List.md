@@ -150,7 +150,7 @@ In-net agg. principles are the same as the other papers. The extra contribution 
 
 Consider the set of switches as a parallel computing device. Identify the costs.
 
-Word-count on switch. Server sends out (a) 1 packet per item or [CPU cost] (b) k items, and the switch forwards k packets (k - 1 recirculations) [Throughput cost]. <br/>
+Word-count on switch. Server sends out (a) 1 packet per item [CPU cost] or (b) k items and the switch forwards k packets (k - 1 recirculations) [Throughput cost]. <br/>
 Reducer(s) in later switch(es). Assumes items of same size.
 Results show case (b) is more efficient. This case is like the Map phase on MapReduce.
 

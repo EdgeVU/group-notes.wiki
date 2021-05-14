@@ -15,7 +15,7 @@
 - [ATP: In-network Aggregation for Multi-tenant Learning](https://laochanlam.com/files/atp.pdf)<sub>Lao et. al. - NSDI '21</sub> **[Aggregation][ML][Training]**
 - [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub> **[Aggregation]**
 - [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub> **[Aggregation]**
-- [PANAMA: In-network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et al. - MLSys'21</sub>
+- [PANAMA: In-network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et al. - MLSys'21</sub> **[Aggegation][ML]**
 - [Programmable Switch as a Parallel Computing Device](https://arxiv.org/abs/1803.01491)<sub>Chen et al. - arXiv '18</sub>
 - [The Case For In-Network Computing On Demand](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3302424.3303979)<sub>Tokusashi, Yuta, et al - EuroSys '19</sub>
 - [LaKe: The Power of In-Network Computing](https://www.cl.cam.ac.uk/~nz247/publications/tokusashi2018lake.pdf)<sub>Y Tokusashi, H Matsutani, N Zilberman - ReConFig '18</sub>
@@ -143,6 +143,8 @@ The paper argues that INC does not benefit aggregation itself as much, but rathe
 **PSwitch** -> Traditional Switch + Aggregation Accelerator (FPGA)
 
 The system handles congestion and load balancing.
+
+Traffic load same as SwitchML. ML job completion slightly worse than SwitchML.
 
 ---
 

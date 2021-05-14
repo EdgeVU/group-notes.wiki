@@ -136,13 +136,13 @@ Have only skimmed. Need to carefully read as the paper has many details on the P
 
 ---
 
-[In-Network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et. al. - MLSys '21</sub>
+[PANAMA: In-network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et al. - MLSys'21</sub>
 
-Support in-net aggregation flows alongside non-agg. flows in a DC environment.
+The paper argues that INC does not benefit aggregation itself as much, but rather doing in-net aggregation reduces data-parallel traffic, freeing up BW for other traffic, which is a bigger gain.
 
-In-net agg. principles are the same as the other papers. The extra contribution is the support for both aggregation and non-aggregation traffic in the same system, and the incorporation of load-balancing, congestion control and fairness.
+**PSwitch** -> Traditional Switch + Aggregation Accelerator (FPGA)
 
-- *PSwitch* -> Traditional Switch + Aggregation Accelerator (FPGA)
+The system handles congestion and load balancing.
 
 ---
 

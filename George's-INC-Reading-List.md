@@ -16,6 +16,7 @@
 - [Offloading Online MapReduce tasks with Stateful Programmable Data Planes](https://www.researchgate.net/publication/340555566_Offloading_Online_MapReduce_tasks_with_Stateful_Programmable_Data_Planes)<sub>V Bruschi et. al - ICIN '20</sub> **[Aggregation]**
 - [An In-Network Architecture for Accelerating Shared-Memory Multiprocessor Collectives](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isca/2020/09138924/1lsasD3jWCI)<sub>Klenk et. al. - ISCA '20</sub> **[Aggregation]**
 - [In-Network Aggregation for Shared Machine Learning Clusters](https://www.microsoft.com/en-us/research/publication/panama-in-network-aggregation-for-shared-machine-learning-clusters/)<sub>Gebara et. al. - MLSys '21</sub>
+- [Programmable Switch as a Parallel Computing Device](https://arxiv.org/abs/1803.01491)<sub>Chen et al. - arXiv '18</sub>
 - [The Case For In-Network Computing On Demand](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3302424.3303979)<sub>Tokusashi, Yuta, et al - EuroSys '19</sub>
 - [LaKe: The Power of In-Network Computing](https://www.cl.cam.ac.uk/~nz247/publications/tokusashi2018lake.pdf)<sub>Y Tokusashi, H Matsutani, N Zilberman - ReConFig '18</sub>
 - [Can the Network be the AI Accelerator?](https://dl.acm.org/doi/10.1145/3229591.3229594)<sub>D Sanvito, G Siracusano, R Bifulco - NetCompute '18</sub> **[ML]**
@@ -142,6 +143,19 @@ Support in-net aggregation flows alongside non-agg. flows in a DC environment.
 In-net agg. principles are the same as the other papers. The extra contribution is the support for both aggregation and non-aggregation traffic in the same system, and the incorporation of load-balancing, congestion control and fairness.
 
 - *PSwitch* -> Traditional Switch + Aggregation Accelerator (FPGA)
+
+---
+
+[Programmable Switch as a Parallel Computing Device](https://arxiv.org/abs/1803.01491)<sub>Chen et al. - arXiv '18</sub> [[repo](https://github.com/in-ATP/ATP)]
+
+Consider the set of switches as a parallel computing device. Identify the costs.
+
+Word-count on switch. Server sends out (a) 1 packet per item or [CPU cost] (b) k items, and the switch forwards k packets (k - 1 recirculations) [Throughput cost]. <br/>
+Reducer(s) in later switch(es). Assumes items of same size.
+Results show case (b) is more efficient. This case is like the Map phase on MapReduce.
+
+p4mr: program -> [p4mr cmpl. (topo, constraints)] -> p4 programs for each switch
+The repository does not include the compiler.
 
 ---
 

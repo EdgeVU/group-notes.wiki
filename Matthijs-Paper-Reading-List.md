@@ -16,32 +16,29 @@
 General information on the edge, edge resources and edge resource management.
 * Hong, Cheol-Ho, and Blesson Varghese. "Resource management in fog/edge computing: a survey on architectures, infrastructure, and algorithms." ACM Computing Surveys (CSUR) 52.5 (2019): 1-37. [Paper](https://dl.acm.org/doi/10.1145/3326066)
 * Linux Foundation (2021). State of the Edge 2021. [Paper](https://project.linuxfoundation.org/hubfs/LF%20Edge/StateoftheEdgeReport_2021.pdf), [Presentation](https://www.lfedge.org/wp-content/uploads/2021/03/LF-Edge-web-mar2021.pdf) 
-* Wang, Junjue, et al. "Towards scalable edge-native applications." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3318216.3363308 
-* Satyanarayanan, Mahadev, Wei Gao, and Brandon Lucia. "The computing landscape of the 21st century." Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357 
-* Maheshwari, Sumit, et al. "Scalability and performance evaluation of edge cloud systems for latency constrained applications." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://fbronzino.com/documents/papers/sec18.pdf
-* Gedeon, Julien, et al. "From cell towers to smart street lamps: Placing cloudlets on existing urban infrastructures." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/gedeon-sec18.pdf
-* Caprolu, Maurantonio, et al. "Edge computing perspectives: architectures, technologies, and open security issues." 2019 IEEE International Conference on Edge Computing (EDGE). IEEE, 2019. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/edge/2019/270800a116/1cMFjxxnkC4
+* Wang, Junjue, et al. "Towards scalable edge-native applications." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. [Paper](https://dl.acm.org/doi/10.1145/3318216.3363308)
+* Satyanarayanan, Mahadev, Wei Gao, and Brandon Lucia. "The computing landscape of the 21st century." Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications. 2019. [Paper](https://dl-acm-org.vu-nl.idm.oclc.org/doi/10.1145/3301293.3302357) 
+* Maheshwari, Sumit, et al. "Scalability and performance evaluation of edge cloud systems for latency constrained applications." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. [Paper](https://fbronzino.com/documents/papers/sec18.pdf)
+* Gedeon, Julien, et al. "From cell towers to smart street lamps: Placing cloudlets on existing urban infrastructures." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. [Paper](https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/gedeon-sec18.pdf)
+* Caprolu, Maurantonio, et al. "Edge computing perspectives: architectures, technologies, and open security issues." 2019 IEEE International Conference on Edge Computing (EDGE). IEEE, 2019. [Paper](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/edge/2019/270800a116/1cMFjxxnkC4)
 
 ### Related Reference Architectures
 The 'competition', prior work on reference architectures in the same field.
-* Van Eyk, Erwin, et al. "The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms." IEEE Internet Computing 23.6 (2019): 7-18. https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf 
-* Liu, Fang, et al. "NIST cloud computing reference architecture." NIST special publication 500.2011 (2011): 1-28. http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf 
-* Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. https://arxiv.org/pdf/2008.04164.pdf 
-* OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf 
-  * Later version: https://standards.ieee.org/standard/1934-2018.html
-* ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
-* OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. https://support.opennebula.pro/hc/en-us/articles/360050302811. 
-  * [Related work 1](https://support.opennebula.pro/hc/en-us/articles/360050159871)
-  * [Related work 2](https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3)
+* Van Eyk, Erwin, et al. "The SPEC-RG reference architecture for faas: From microservices and containers to serverless platforms." IEEE Internet Computing 23.6 (2019): 7-18. [Paper](https://atlarge-research.com/pdfs/spec-rg-referece-architecture-for-faas-2019.pdf) 
+* Liu, Fang, et al. "NIST cloud computing reference architecture." NIST special publication 500.2011 (2011): 1-28. [Paper](http://www.mofa-easj.dk/docs/cods/docs/NIST_Cloud_Computing_Reference_Architecture.pdf) 
+* Willner, Alexander, and Varun Gowtham. "Toward a Reference Architecture Model for Industrial Edge Computing." IEEE Communications Standards Magazine 4.4 (2020): 42-48. [Paper](https://arxiv.org/pdf/2008.04164.pdf )
+* OpenFog Consortium Architecture Working Group. "OpenFog reference architecture for fog computing." OPFRA001 20817 (2017): 162. [Paper](http://site.ieee.org/denver-com/files/2017/06/OpenFog_Reference_Architecture_2_09_17-FINAL-1.pdf), [Later version](https://standards.ieee.org/standard/1934-2018.html)
+* ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). [Paper](https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf)
+* OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. [Paper](https://support.opennebula.pro/hc/en-us/articles/360050302811), [Related work 1](https://support.opennebula.pro/hc/en-us/articles/360050159871), [Related work 2](https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3)
 * Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. [Paper](https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf), [Related work 1](http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf), [Related work 2](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf)
-* Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
-* Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
-* Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963
-* Mahmud, Redowan, Fernando Luiz Koch, and Rajkumar Buyya. "Cloud-fog interoperability in IoT-enabled healthcare solutions." Proceedings of the 19th international conference on distributed computing and networking. 2018. https://dl.acm.org/doi/abs/10.1145/3154273.3154347
-* Pop, Paul, et al. "The FORA fog computing platform for industrial IoT." Information Systems 98 (2021): 101727. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0306437921000053?dgcid=rss_sd_all
+* Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. [Paper](http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf)
+* Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. [Paper](https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X)
+* Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963)
+* Mahmud, Redowan, Fernando Luiz Koch, and Rajkumar Buyya. "Cloud-fog interoperability in IoT-enabled healthcare solutions." Proceedings of the 19th international conference on distributed computing and networking. 2018. [Paper](https://dl.acm.org/doi/abs/10.1145/3154273.3154347)
+* Pop, Paul, et al. "The FORA fog computing platform for industrial IoT." Information Systems 98 (2021): 101727. [Paper](https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0306437921000053?dgcid=rss_sd_all)
 
 Surveys, reviews, overviews
-* Ray, Partha Pratim, and Neeraj Kumar. "SDN/NFV architectures for edge-cloud oriented IoT: A systematic review." Computer Communications (2021). https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0140366421000396
+* Ray, Partha Pratim, and Neeraj Kumar. "SDN/NFV architectures for edge-cloud oriented IoT: A systematic review." Computer Communications (2021). [Paper](https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0140366421000396)
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.

@@ -60,22 +60,14 @@ Surveys, reviews, overviews
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.
-* AWS IoT Greengrass. 
-  * Documentation: https://aws.amazon.com/greengrass/
-  * Code: https://github.com/aws-greengrass
-* Google Cloud IoT Core. https://cloud.google.com/iot-core
-* Microsoft Azure IoT. 
-  * Documentation: https://azure.microsoft.com/en-us/services/iot-hub/ 
-  * Documentation: https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot
-  * Code: https://github.com/Azure/iotedge
-* IBM Watson IoT. https://www.ibm.com/cloud/watson-iot-platform 
-* Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 
-* LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
-* LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
-* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. 
-  * Paper: https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf 
-  * Documentation: https://kubeedge.io/en/docs/kubeedge/
-  * Code: https://github.com/kubeedge/kubeedge
+* AWS IoT Greengrass. [Documentation](https://aws.amazon.com/greengrass/), [Code](https://github.com/aws-greengrass)
+* Google Cloud IoT Core. [Documentation](https://cloud.google.com/iot-core), No code
+* Microsoft Azure IoT. [Documentation 1](https://azure.microsoft.com/en-us/services/iot-hub/), [Documentation 2](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot), [Code](https://github.com/Azure/iotedge)
+* IBM Watson IoT. [Documentation]( https://www.ibm.com/cloud/watson-iot-platform), No code 
+* Alibaba Link IoT Edge. [Documentation](https://www.alibabacloud.com/product/linkiotedge), No code
+* LFEdge EdgeXFoundry. [Documentation](https://www.lfedge.org/projects/edgexfoundry/), Not interesting 
+* LFEdge Akraino. [Documentation](https://www.lfedge.org/projects/akraino/), Not interesting 
+* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. [Paper](https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf), [Documentation](https://kubeedge.io/en/docs/kubeedge/), [Code](https://github.com/kubeedge/kubeedge)
 
 ### Interesting Applications
 Applications we may want to map onto the edge reference architecture.

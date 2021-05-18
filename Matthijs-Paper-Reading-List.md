@@ -42,23 +42,21 @@ Surveys, reviews, overviews
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.
-* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). 
-  * Paper: https://www-computer-org.vu-nl.idm.oclc.org/csdl/journal/sc/5555/01/08039523/13rRUIIVl9T
-  * Code: https://github.com/qub-blesson/ENORM
-* Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
-* Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
-* Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
-* Arkian, Hamid Reza, Abolfazl Diyanat, and Atefe Pourkhalili. "MIST: Fog-based data analytics scheme with cost-efficient resource provisioning for IoT crowdsensing applications." Journal of Network and Computer Applications 82 (2017): 152-165. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804517300188
-* Skarlat, Olena, et al. "A framework for optimization, service placement, and runtime operation in the fog." 2018 IEEE/ACM 11th International Conference on Utility and Cloud Computing (UCC). IEEE, 2018. https://dsg.tuwien.ac.at/team/skarlat/2018UCC.pdf
-* Mortazavi, Seyed Hossein, et al. "Cloudpath: A multi-tier cloud computing framework." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3132211.3134464
-* Gadepalli, Phani Kishore, et al. "Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge." Proceedings of the 21st International Middleware Conference. 2020. https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3423211.3425680
-* Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314 
-  * NanoLamdba is built on top of CSPOT: https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a220/1rqEvEI5zFK
-* Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a206/1rqEwGyHrFu
-* Shekhar, Shashank, et al. "Urmila: A performance and mobility-aware fog/edge resource management middleware." 2019 IEEE 22nd International Symposium on Real-Time Distributed Computing (ISORC). IEEE, 2019. https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isorc/2019/015100a118/1bzYE6ZtlXW
+* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). [Paper](https://www-computer-org.vu-nl.idm.oclc.org/csdl/journal/sc/5555/01/08039523/13rRUIIVl9T), [Code](https://github.com/qub-blesson/ENORM)
+* Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. [Paper](https://par.nsf.gov/servlets/purl/10077210 )
+* Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. [Paper](https://par.nsf.gov/servlets/purl/10067801 )
+* Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. [Paper](https://arxiv.org/pdf/1710.01567.pdf)
+* Arkian, Hamid Reza, Abolfazl Diyanat, and Atefe Pourkhalili. "MIST: Fog-based data analytics scheme with cost-efficient resource provisioning for IoT crowdsensing applications." Journal of Network and Computer Applications 82 (2017): 152-165. [Paper](https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S1084804517300188)
+* Skarlat, Olena, et al. "A framework for optimization, service placement, and runtime operation in the fog." 2018 IEEE/ACM 11th International Conference on Utility and Cloud Computing (UCC). IEEE, 2018. [Paper](https://dsg.tuwien.ac.at/team/skarlat/2018UCC.pdf)
+* Mortazavi, Seyed Hossein, et al. "Cloudpath: A multi-tier cloud computing framework." Proceedings of the Second ACM/IEEE Symposium on Edge Computing. 2017. [Paper](https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3132211.3134464)
+* Gadepalli, Phani Kishore, et al. "Sledge: a Serverless-first, Light-weight Wasm Runtime for the Edge." Proceedings of the 21st International Middleware Conference. 2020. [Paper](https://dl-acm-org.vu-nl.idm.oclc.org/doi/abs/10.1145/3423211.3425680)
+* Wolski, Rich, et al. "CSPOT: Portable, Multi-scale Functions-as-a-service for IoT." Proceedings of the 4th ACM/IEEE Symposium on Edge Computing. 2019. [Paper](https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3318216.3363314) 
+  * NanoLamdba is built on top of CSPOT. [Paper](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a220/1rqEvEI5zFK)
+* Essameldin, Aliaa, Mohammed Nurul Hoque, and Khaled A. Harras. "More than the sum of its things: Resource sharing across iots at the edge." 2020 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2020. [Paper](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/sec/2020/594300a206/1rqEwGyHrFu)
+* Shekhar, Shashank, et al. "Urmila: A performance and mobility-aware fog/edge resource management middleware." 2019 IEEE 22nd International Symposium on Real-Time Distributed Computing (ISORC). IEEE, 2019. [Paper](https://www-computer-org.vu-nl.idm.oclc.org/csdl/proceedings-article/isorc/2019/015100a118/1bzYE6ZtlXW)
 
 Surveys, reviews, overviews
-* Reuther, Albert, et al. "Scalable system scheduling for HPC and big data." Journal of Parallel and Distributed Computing 111 (2018): 76-92. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0743731517301983
+* Reuther, Albert, et al. "Scalable system scheduling for HPC and big data." Journal of Parallel and Distributed Computing 111 (2018): 76-92. [Paper](https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0743731517301983)
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.

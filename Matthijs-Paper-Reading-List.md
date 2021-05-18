@@ -47,7 +47,9 @@ Surveys, reviews, overviews
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.
-* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). https://www-computer-org.vu-nl.idm.oclc.org/csdl/journal/sc/5555/01/08039523/13rRUIIVl9T
+* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). 
+  * Paper: https://www-computer-org.vu-nl.idm.oclc.org/csdl/journal/sc/5555/01/08039523/13rRUIIVl9T
+  * Code: https://github.com/qub-blesson/ENORM
 * Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
 * Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
 * Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf
@@ -65,16 +67,22 @@ Surveys, reviews, overviews
 
 ### Commercial Resource Management Systems
 Systems that need to be mapped onto our architecture. Some of these systems may not have any explanation or source code.
-* AWS Greengrass. https://aws.amazon.com/greengrass/
+* AWS IoT Greengrass. 
+  * Documentation: https://aws.amazon.com/greengrass/
+  * Code: https://github.com/aws-greengrass
 * Google Cloud IoT Core. https://cloud.google.com/iot-core
-* Microsoft Azure IoT. https://azure.microsoft.com/en-us/services/iot-hub/ and https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot
+* Microsoft Azure IoT. 
+  * Documentation: https://azure.microsoft.com/en-us/services/iot-hub/ 
+  * Documentation: https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/iot
+  * Code: https://github.com/Azure/iotedge
 * IBM Watson IoT. https://www.ibm.com/cloud/watson-iot-platform 
 * Alibaba Link IoT Edge. https://www.alibabacloud.com/product/linkiotedge 
 * LFEdge EdgeXFoundry. https://www.lfedge.org/projects/edgexfoundry/ 
 * LFEdge Akraino. https://www.lfedge.org/projects/akraino/ 
-* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf 
-  * Official docs: https://kubeedge.io/en/docs/kubeedge/
-  * KubeEdge is part of Akraino.
+* Xiong, Ying, et al. "Extend cloud to edge with kubeedge." 2018 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2018. 
+  * Paper: https://acm-ieee-sec.org/2018/pdfs/SEC2018-5cLAs0rQH8wBym0gnRmRKv/5ZjYOIzvugB9geU0moDCYi/4QFQJTAEEuxp945BKw68sQ.pdf 
+  * Documentation: https://kubeedge.io/en/docs/kubeedge/
+  * Code: https://github.com/kubeedge/kubeedge
 
 ### Interesting Applications
 Applications we may want to map onto the edge reference architecture.

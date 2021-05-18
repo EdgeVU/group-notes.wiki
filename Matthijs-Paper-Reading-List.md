@@ -47,7 +47,7 @@ Surveys, reviews, overviews
 
 ### Academic Resource Management Systems
 Systems that need to be mapped onto our architecture.
-* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). https://arxiv.org/pdf/1709.04061.pdf 
+* Wang, Nan, et al. "ENORM: A framework for edge node resource management." IEEE transactions on services computing (2017). https://www-computer-org.vu-nl.idm.oclc.org/csdl/journal/sc/5555/01/08039523/13rRUIIVl9T
 * Zhang, Quan, et al. "Firework: Data processing and sharing for hybrid cloud-edge analytics." IEEE Transactions on Parallel and Distributed Systems 29.9 (2018): 2004-2017. https://par.nsf.gov/servlets/purl/10077210 
 * Liu, Peng, Dale Willis, and Suman Banerjee. "Paradrop: Enabling lightweight multi-tenancy at the network’s extreme edge." 2016 IEEE/ACM Symposium on Edge Computing (SEC). IEEE, 2016. IEEE. https://par.nsf.gov/servlets/purl/10067801 
 * Xiong, Zehui, et al. "Cloud/fog computing resource management and pricing for blockchain networks." IEEE Internet of Things Journal 6.3 (2018): 4585-4600. https://arxiv.org/pdf/1710.01567.pdf

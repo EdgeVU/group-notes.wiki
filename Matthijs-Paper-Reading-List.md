@@ -31,11 +31,11 @@ The 'competition', prior work on reference architectures in the same field.
   * Later version: https://standards.ieee.org/standard/1934-2018.html
 * ETSI, MECISG. "Mobile edge computing (mec); framework and reference architecture." ETSI, DGS MEC 3 (2016). https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/01.01.01_60/gs_MEC003v010101p.pdf
 * OpenNebula. Edge Cloud Architecture - White Paper. OpenNebula 2020. https://support.opennebula.pro/hc/en-us/articles/360050302811. 
-  * Related work 1: https://support.opennebula.pro/hc/en-us/articles/360050159871 
-  * Related work 2: https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3
+  * [Related work 1](https://support.opennebula.pro/hc/en-us/articles/360050159871)
+  * [Related work 2](https://link-springer-com.vu-nl.idm.oclc.org/article/10.1007/s10723-021-09545-3)
 * Intel and SAP. IoT Joint Reference Architecture from Intel and SAP. Intel 2018. https://www.intel.com/content/dam/www/public/us/en/documents/reference-architectures/sap-iot-reference-architecture.pdf. 
-  * Related work 1: http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf 
-  * Related work 2: https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf
+  * [Related work 1](http://d885pvmm0z6oe.cloudfront.net/hubs/intel_80616/assets/downloads/general/Architecture_Specification_Of_An_IOT_Platform.pdf)
+  * [Related work 2](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/unified-edge-framework-white-paper.pdf)
 * Edge Computing Consortium (ECC) and Alliance of Industrial Internet (All). Edge Computing Reference Architecture 2.0. ECC 2017. http://en.ecconsortium.net/Uploads/file/20180328/1522232376480704.pdf
 * Sittón-Candanedo, Inés, et al. "A review of edge computing reference architectures and a new global edge proposal." Future Generation Computer Systems 99 (2019): 278-294. https://www-sciencedirect-com.vu-nl.idm.oclc.org/science/article/pii/S0167739X1930264X
 * Qi, Qinglin, and Fei Tao. "A smart manufacturing service system based on edge computing, fog computing, and cloud computing." IEEE Access 7 (2019): 86769-86777. https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8740963

@@ -1,6 +1,6 @@
 ## 19/5/2021
 What we have done:
-* Matthijs: Paper writing (reference architecture for edge computing). KubeEdge example application works.
+* Matthijs: Paper writing (reference architecture for edge computing), working on mapping systems to the architecture. KubeEdge example application works.
 * Giulia: 
 * George: 
 

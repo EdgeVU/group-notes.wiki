@@ -1,11 +1,10 @@
 ## 19/5/2021
+Normal meeting, with a discussion about the EdgeSys 21 proceedings
+
 What we have done:
 * Matthijs: Paper writing (reference architecture for edge computing), working on mapping systems to the architecture. KubeEdge example application works.
 * Giulia: 
 * George: 
-
-Notes: 
-* .
 
 Planning: 
 * Matthijs: Continue writing the paper up to application specific architectures. Have a very simple KubeEdge benchmark which produces some latency / throughput data.

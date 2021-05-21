@@ -1,3 +1,40 @@
+# 21-05-2021
+Weekly progress meeting with Animesh. We skipped the last one because of Ascension Day.
+
+## What has been done
+* Paper writing, reference architecture section is almost done, started working on mapping
+* KubeEdge: Same as last time, didn't have much time to work on it.
+
+## Comments 
+Paper
+* Reference architecture
+  * Currently there are too many boring facts. We need more "why" instead of "how". 
+  * For each subsection, add a part on "implications and open challenges". What should edge nodes (example) do, how is it currently done (see reference architecture), what are the implications of the current solutions and what are the open challenges.
+  * Why is it a challenge, why is it needed. What do we still need to solve.
+  * Make it half survey, half vision / implication
+  * Example paper for this approach: granular computing paper from HotOS, stanford, 2 years ago
+  * What would be ideal (e.g. all user code gets automatically deployed without a user needing to do anything), what needs to be done to reach that
+* Reference architecture networking
+  * What are the options, what are the differences (with figure). Which are used / how popular
+* Mapping
+  * Ignore application / engines in the mapping, see the application specific architecture section
+  * In the table, add typical application domain (ML, video processing)
+  * Remove the heatmap as all systems map to the same small subset of components
+* App specific architectures
+  * Pick a use case: ML at the edge. What is the state-of-the-art, what is needed
+    * Example: splitting model between endpoint / edge and cloud
+  * Second use case: industrial iot related
+* Guidelines / open challenges: what is the ideal situation, what are the challenges we need to face.
+
+### KubeEdge
+* Automate the deployment as much as possible using the Docker API and Kubernetes API (https://kubernetes.io/docs/reference/using-api/client-libraries/)
+* Use a local timing server to which all nodes can connect and send (timestamp, device, event)
+
+
+## Planning
+* Finish up to page 7 (reference architecture + mapping section). For all other pages / sections / subsections, add short descriptions on what the content should be like.
+* KubeEdge (~ 2 weeks): Have a simple benchmark ready. Given 1 cloud node, 1 edge node and 1 endpoint running 1 application, give a timeline breakdown (deploy, communication, computation latency). 
+
 # 06-05-2021
 Weekly progress meeting with Animesh. We skipped the last one because of the many Holidays we had.
 

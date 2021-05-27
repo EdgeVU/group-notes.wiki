@@ -1,3 +1,44 @@
+# 27-05-2021
+Weekly progress meeting with Animesh and Alex.
+
+## What has been done
+* Paper writing, up to the application specific architecture section will be finished tomorrow (first 7 pages)
+
+## Comments
+See todo comments in the pdf for all details: [Paper Repository](https://github.com/EdgeVU/paper-edge-resource-management-reference-architecture)
+
+Change the title to something like "A Reference Architecture for the Edge Continuum and its Implications (for ...)"
+* Do we still want to use the term edge continuum? Maybe compute continuum? Or no continuum at all?
+
+Introduction
+* Clouds are not that far away (I hosted a training session on this last week). "The latency to the edge is much lower than to the cloud" is not always true anymore.
+
+Reference architecture
+* Endpoints do data sensing. Edge nodes do data aggregation. Clouds do data processing. But this depends on the paradigm:
+  * Endpoints can do data processing with mobile crowdsourcing
+  * Clouds can do data aggregation with mobile cloud computing.
+* Add a new 3.1 overview. Present an overview of the architecture
+  * Argue why we go in depth in the following sections
+  * Split sec3.3 cloud up into multiple sections
+* Figure 2: Add subsection numbers so it's easy to see how the figure and text are linked
+* Call sec3.4 "Networking and storage" or similar. Talk about storage, even if it's super short. Refer to some papers. If there only are application specific solutions, talk about it in the application specific architectures section
+  * How to extend the text: Talk about more application level choices (synchronization, group communication etc). Maybe ask Lin.
+* Figure 1 / 2: Label network arrows, refer to it in the text. 
+* For networking, add Terahertz (THz), VLC, 6G(?), radio / microwave. These are the SotA.
+* Table 1: Add typical latency
+* Table 2: Why these protocols. Query them, do they have many references? Otherwise ask Jan Rellermeyer
+* Explain what QoS is, refer to industry standards. 
+
+Application specific
+* Go one level deeper than the general architecture / mapping. Think about the components inside the boxes.
+
+Guidelines
+* Change the name to challenges to align with the new title
+
+## Planning
+* Ask Alessandro Papadopoulos in ~10 days to have a look at a draft of the paper, especially the industrial IoT specific architecture. 
+
+
 # 21-05-2021
 Weekly progress meeting with Animesh. We skipped the last one because of Ascension Day.
 

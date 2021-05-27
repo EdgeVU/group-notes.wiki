@@ -12,3 +12,5 @@ We focus on research of computer systems for edge computing
 
 [[cluster-info]]
 
+[[project-list]]
+

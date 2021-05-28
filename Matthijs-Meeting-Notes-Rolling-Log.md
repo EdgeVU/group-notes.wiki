@@ -24,7 +24,7 @@ Reference architecture
 * Call sec3.4 "Networking and storage" or similar. Talk about storage, even if it's super short. Refer to some papers. If there only are application specific solutions, talk about it in the application specific architectures section
   * How to extend the text: Talk about more application level choices (synchronization, group communication etc). Maybe ask Lin.
 * Figure 1 / 2: Label network arrows, refer to it in the text. 
-* For networking, add Terahertz (THz), VLC, 6G(?), radio / microwave. These are the SotA.
+* For networking, add Terahertz (THz), VLC, 6G(?), radio / microwave, [Quic](https://www.fastly.com/blog/quic-is-now-rfc-9000). These are the SotA.
 * Table 1: Add typical latency
 * Table 2: Why these protocols. Query them, do they have many references? Otherwise ask Jan Rellermeyer
 * Explain what QoS is, refer to industry standards. 

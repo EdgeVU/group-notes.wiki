@@ -1,3 +1,45 @@
+# 2021-05-28 
+We discussed about the early benchmarks for cassandra. Testing in localhost with a 5 node cluster, the difference between different consistency protocols is not that evident
+
+ping to localhost is in the order of microseconds, but the total cost of the get put operations is in the order of 2-3 ms for 16-byte kv pair
+
+todo:
+- match number of replicas with number of nodes, makes more sense
+- plot the distribution of the latency for all the iterations
+- try to distribute the cassandra nodes on all the different machines
+- tc on one machine to see if the latency adds up and how it affects multiple quorum levels
+- e.g. tc with 5 ms latency on localhost
+- compare python and c++ driver
+	- python can be justify for ml workloads and whatnot
+	- c++ for efficiency
+- clone and build cassandra on my own, will have to do that soon for benchmarking purposes
+- it makes sense to think about the project as an evaluation of the footprint of cassandra
+
+**read paper** [link](https://dl.acm.org/doi/10.1145/3447786.3456238)
+
+## next steps
+-  basic traffic shaping single machine
+-  traffic shaping on multiple physical nodes so we dont have interference in the NIC
+-  try to understand performance breakdown of the get-put operation. with basically null RTT cost it takes 2-3 ms for the get-put of 16 bytes even in single-copy consistency -> goal is to have performance breakdown
+-  extend python script for benchmarking, support multithreading, different kv sizes, different load distributions for requests to the cluster...
+-  look into cassandra consistency algorithm -> paxos
+-  medium-term goal is to scope down the phd project to decide the angle, **mobility** vs **programmabilty** vs **dynamic monitoring/replica placement**
+
+---
+## 20-05-2021
+---
+## 14-5-2021
+---
+## 7-5-2021
+todo:
+- deploy dockerized cassandra
+- deploy native cassandra
+
+target: deploy 5/7 nodes in cassandra → then add tc rules with different latencies
+also look at pathstore, necessary to benchmark as well as cassandra
+
+---
+
 ## 30-04-2021
 ### action points
 - from last week: I had to evaluate if fogify is good to experiment with cassandra

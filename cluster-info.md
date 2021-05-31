@@ -1,3 +1,20 @@
+### Cluster users 
+
+|  Who 	|  Useranme  	| Project  	| Node |
+|---	|---	|---	|--- |
+|   Peter-Jan Gootze <p.j.m.gootzen@student.vu.nl>	|   pj	| Working on Bento Rust FS - individual research project, June 2021  	| node 1 
+|   Niels de Waal <nielsdewaal@protonmail.com>	|   chell	| Working on io_uring benchmarking - individual research project, June 2021  	| node 2 
+|   Marco Spaziani Brunella <marco.spaziani.brunella@uniroma2.it> |   marocs	| Working on FPGA, zero-cpu research project, June-Oct 2021  	| Node ?
+|   Marta Jansone <m.a.jansone@student.vu.nl> |   mje650	| ML thesis work , April-May 2021 (should be done)  	| node 1
+|   Emil Dudev <e.dudev@student.vu.nl> |   emil	| MSc thesis work , Feb-May 2021 (should be done)  	| node 1
+|   Corne Lukken <c.k2.lukken@student.vu.nl> |  corne	| programmable storage, now-end 2021, msc thesis 	| node 3
+|   Giulia  |   giulia	| edge storage 	| node 2
+|   Animesh |   atr 	| who knows | node 3
+
+
+
+
+### Cluster Information 
 We have 4 machine cluster that we will do experiments one. Here are the notes. 
 
 ***Please enjoy the cluster responsibly*** whenever in doubt please post issues on the slack as well. There are many clusters in the world, but I like mine :) 

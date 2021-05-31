@@ -1,17 +1,5 @@
 ### Cluster users 
-
-|  Who 	|  Useranme  	| Project  	| Node |
-|---	|---	|---	|--- |
-|   Peter-Jan Gootze <br /> <p.j.m.gootzen@student.vu.nl>	|   pj	| Working on Bento Rust FS <br/> individual research project, June 2021  	| node 1 
-|   Niels de Waal <br /><nielsdewaal@protonmail.com>	|   chell	| Working on io_uring benchmarking <br/>  individual research project, June 2021  	| node 2 
-|   Marco Spaziani Brunella <br /><marco.spaziani.brunella@uniroma2.it> |   marocs	| Working on FPGA, zero-cpu research project<br/>  June-Oct 2021  	| node ?
-|   Marta Jansone <br /><m.a.jansone@student.vu.nl> |   mje650	| ML thesis work <br/>  April-May 2021 (should be done)  	| node 1
-|   Emil Dudev <br />e.dudev@student.vu.nl> |   emil	| MSc thesis work <br/>  Feb-May 2021 (should be done)  	| node 1
-|   Corne Lukken <br /><c.k2.lukken@student.vu.nl> |  corne	| programmable storage <br/>  now-end 2021, MSc thesis 	| node 3
-|   Giulia  |   giulia	| edge storage 	| node 2
-|   Animesh |   atr 	| who knows | node 3
-
-
+https://docs.google.com/spreadsheets/d/1yUdQA4BveaQWB5d_t_VRTdcXiYVFT3FkxpIX6Ej_4og/edit#gid=0
 
 
 ### Cluster Information 

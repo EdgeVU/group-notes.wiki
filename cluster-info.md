@@ -111,6 +111,9 @@ in /etc/netplan
 ## How to add a new user with sudo access 
 `sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr`
 
+delete user: `sudo userdel -f -r [???]`
+
+
 On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. After a user is created, change its password 
 ```bash 
 # as atl 

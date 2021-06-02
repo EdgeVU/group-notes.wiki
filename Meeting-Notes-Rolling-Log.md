@@ -1,4 +1,15 @@
 ## 19/5/2021
+What we have done:
+* Matthijs: Paper writing only. Have 9 / 12 pages ready, and the deadline is in 3 weeks.
+* Giulia: 
+* George: 
+
+Planning
+* Matthijs: Finish filling in all pages at the end of next week (June 12). Then reiterate, prepare for submission. KubeEdge and coding has to wait until after the SEC deadline.
+* Giulia: 
+* George:
+
+## 19/5/2021
 Normal meeting, with a discussion about the EdgeSys 21 proceedings
 
 What we have done:

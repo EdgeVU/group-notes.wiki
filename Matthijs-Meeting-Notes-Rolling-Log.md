@@ -1,3 +1,26 @@
+# 03-06-2021
+Weekly progress meeting with Animesh.
+
+## What has been done
+* Paper writing, I am currently working on the application specific architecture. 9/12 pages are filled.
+
+## Feedback from Animesh on the current version of the paper
+* See Slack for the document
+* Animesh will rewrite the introduction. Currently it's not very clear what I'm trying to sell in the paper. Think of a short sales pitch of the paper, what is the most important contribution.
+* Maybe remove resource management from the title of the paper? It's not only about resource management, but more about the edge continuum (that should be the selling point compared to previous work).
+* Define clearly what offloading is, and whereto you can offload.
+* Give more examples in the edge reference architecture. Show how components are different between endpoints and edge nodes.
+* Networking section: Spend only a single paragraph on table 1, spend the rest of the page on table 2. And leave out the high level introduction (what application level networking is, what TCP is etc.)
+  * Also look into application level services like nats.io (Kafka like framework for the edge)
+* Change the mapping section into three subsections: One for public cloud, one for open-source, one for academia. First explain their common components, then only the differences. Currently you're repeating too much.
+  * Remove details (e.g. 'MQTT is used for communication'), add how the systems are mapped (see table), that's currently ignored in the text.
+* Mapping -> overview, change to something like 'takeaway lessons'. Overview looks like it can safely be ignored.
+* Definition of resource management: Can be used by multiple tenants (like a driver). Something inside an individual application, like an efficient algorithm which uses the driver API, isn't part of resource management.
+
+## Planning
+* Email Alessandro tomorrow with a draft which includes the ML application specific architecture. Ask if he can help write a similar section but for industrial applications.
+* For next week's meeting: Have a concept version of the paper ready, all pages filled out, no summations anymore. Then we have 2 weeks left to streamline and improve the paper.
+
 # 27-05-2021
 Weekly progress meeting with Animesh and Alex.
 

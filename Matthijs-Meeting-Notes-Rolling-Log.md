@@ -1,3 +1,18 @@
+# 07-06-2021
+Meeting with Animesh to discuss the paper narrative
+* Main contribution: We present a unified reference architecture for compute offloading in the edge continuum, showing how popular offloading paradigms such as edge and fog computing can be mapped onto a single model.
+  * Remove the resource management part. That's just a part of the paper, not the main thing.
+* Section 2: Motivation (for a unified model). Merge the current system model chapter (workload, resources) with an explanation / comparison of offloading paradigms (big table, what are the differences / commonalities between the paradigms) and related work (the related reference architectures)
+  * Goal: Show how the offloading paradigms compare to each other. Given the commonalities between the paradigms we can create a single unified reference architecture.
+* Section 3, reference architecture: This is how the unified model looks like. Explain how each offloading paradigm comes into play (is missing at the moment)
+* Section 4, mapping: Why do we compare resource managers, not a different part of the architecture -> talk about single tenant / multi-tenant, we focus on single-tenant so we do not have to dive deep into that part for now. Instead we focus on RM, as edge computing is all about efficiently offloading workload on restrained resources.
+  * More emphasis on how the systems map to the offloading paradigms. Possibly add columns to the table like 'common use case', and expand upon the 'main feature', make it more systematical.
+* Section 5, application-specific: The goal is to show how an application using a specific offloading paradigm can map to our architecture.
+  * For industrial-IoT this is relatively simple, because the deployment / infrastructure is tightly coupled with the application.
+  * ML can be used in many different ways, so explain for each thing for which paradigm it can be used, and how.
+* Guidelines: We will do this at the end. Used to finish the story: We have presented a unified model, and made systems and applications onto it -> what have we learned from it, how can this help others.
+
+
 # 03-06-2021
 Weekly progress meeting with Animesh.
 

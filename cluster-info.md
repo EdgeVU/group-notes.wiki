@@ -131,6 +131,12 @@ Get to the al01 node. From there (broken atm):
   * Rebooting a machine : `ipmitool -H 192.168.1.201 -U username -P password power reset`  (do not do power cycle) 
 
 https://www.thomas-krenn.com/en/wiki/Configuring_IPMI_under_Linux_using_ipmitool
+### IP forwarding NAT 
+on al01 
+
+```shell 
+sudo iptables -t nat -I POSTROUTING --out-interface eno2 -j MASQUERADE
+```
 
 ### Setting up the web interface access to IPMI using it on Firefox
 1. Create ssh tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl

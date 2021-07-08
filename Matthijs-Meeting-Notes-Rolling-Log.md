@@ -1,3 +1,12 @@
+# 08-07-2021
+Matthijs, Animesh and Alex discuss the just submitted reference architecture paper (what went right / wrong), and what to do in the next couple of months.
+* The NWO Klein grant proposal has 3 requirements for Matthijs: A reference architecture (which we already did), an offloading model (what are the dimensions for edge continuum offloading) and a RM portfolio scheduling system. 
+  * Over the summer Matthijs will first work on a benchmark / experimental setup because this is needed to run experiments of future papers. This benchmark is part of the task description of an academic programmer (which we still need to hire), we should discuss with Henri / Lin how we should handle this now that Matthijs is already doing such a benchmark. This academic programmer can be used for other purposes.
+  * After the benchmark we will focus on the offloading model, and aim for a workshop paper at the end of this year / start of next year. We will make a case why a new RM&S scheduling solution is needed (because of the edge continuum), and show that we are working on this.
+  * Alex: Maybe we want to focus on serverless for the edge. The serverless model is underexplored for edge so this gives us novelty.
+  * Animesh: We want to incorporate ML techniques in the RM&S system as Matthijs has experience with ML.
+* Fernando Kuipers runs the TU Delft Living Lab, they have infrastructure for 3/4/5G IoT / Edge. Mail him at some point, explain that we also do edge stuff and that Alexandru Iosup told us vaguely about what Fernando is doing. It would be nice to have access to other edge infrastructure outside of our own.
+
 # 07-06-2021
 Meeting with Animesh to discuss the paper narrative
 * Main contribution: We present a unified reference architecture for compute offloading in the edge continuum, showing how popular offloading paradigms such as edge and fog computing can be mapped onto a single model.

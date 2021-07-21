@@ -167,3 +167,40 @@ For the cloud VM only:
 For the edge VM only:
 * Get logs: `journalctl -u edgecore.service -b --since "2021-04-30 12:45"`
 * Clear old logs: `journalctl --vacuum-time=2d --vacuum-size=500M`
+
+## Extra: How to use docker
+Images
+1. List docker images 
+   `sudo docker image ls`
+2. Remove (referenced) docker image
+   `sudo docker image rm (-f) <image_id>`
+
+Containers
+1. List all (running and stopped) containers
+   `sudo docker container ls -a`
+2. Remove a stopped (/ running) docker container
+   `sudo docker container rm (-f) <container_id>`
+3. Remove all running and stopped containers
+   `sudo docker container rm -f $(docker ps -aq)`
+
+Building and running
+1. Build image in current directory
+   `sudo docker build -t myimage:1.0 .`
+2. Retag image
+   `sudo docker tag this_image:1.0 that_image:2.0`
+3. Run a container named 'x' based on an image myimage:1.0
+   `sudo docker container run --name x myimage:1.0`
+4. Stop running container
+   `sudo docker container stop x`
+
+Saving an image
+1. Save and zip
+   `sudo docker save myimage:version | gzip > myimage_latest.tar.gz`
+2. Load saved image
+   `sudo docker load -i ./myimage_latest`
+
+Upload an image
+1. Login to docker (if it doesn't work, first do 'docker logout')
+   `docker login`
+2. Push image to repository
+   `docker push user/repository:tagname`

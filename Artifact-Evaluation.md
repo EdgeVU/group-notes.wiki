@@ -8,9 +8,10 @@ This document provides an overview of potential projects we can use in the cours
 * OSDI '20: [Artifacts](https://sysartifacts.github.io/osdi2020/results.html)
 * SIGCOMM '18: [Papers](https://dl.acm.org/doi/proceedings/10.1145/3230543)
 * SOSP '19: [Artifacts](https://sysartifacts.github.io/sosp2019/results.html)
+* Usenix ATC '21: [Papers](https://www.usenix.org/conference/atc21/technical-sessions)
 
 Database with evaluated artifacts, mostly ASPLOS [[1](https://ctuning.org/ae/), [2](https://cknowledge.io/)].
-With examples on how to use the database [[1](https://cknowledge.io/?q=%22reproduced-papers%22+AND+ASPLOS), [2](https://cknowledge.io/?q=%22reproduced-papers%22+AND+%28+asplos+OR+sc+%29)]
+With examples on how to use the database [[1](https://cknowledge.io/?q=%22reproduced-papers%22+AND+ASPLOS), [2](https://cknowledge.io/?q=%22reproduced-papers%22+AND+%28+asplos+OR+sc+%29)].
 
 # Conferences
 ## Eurosys '21
@@ -27,8 +28,8 @@ Light-touch Data-Parallel Shell Processing [[Artifact](https://github.com/binpas
 * Con: Data parallel shell processing does not fit in the course?
 
 ## Usenix ATC '21
-Papers: https://www.usenix.org/conference/atc21/technical-sessions
+ZNS: Avoiding the Block Interface Tax for Flash-based SSDs [[artifact(?)](http://lightnvm.io/), [paper](https://www.usenix.org/conference/atc21/presentation/bjorling)]
+* Recommended by Animesh
 
-ZNS: Avoiding the Block Interface Tax for Flash-based SSDs
-
-
+Naos: Serialization-free RDMA networking in Java [[Artifact](https://github.com/spcl/naos/), [paper](https://www.usenix.org/conference/atc21/presentation/taranov)]
+* Recommended by Animesh

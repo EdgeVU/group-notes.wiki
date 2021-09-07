@@ -6,6 +6,7 @@ sudo apt install \
 docker.io \
 ansible
 gnupg software-properties-common curl terraform (terraform and some dependencies)
+libvirt-daemon-system libvirt-clients bridge-utils
 
 
 pip3 install docker

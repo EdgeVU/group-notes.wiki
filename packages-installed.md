@@ -1,3 +1,17 @@
+### node 1
+* qemu (from [source](https://www.qemu.org/download/))
+
+```
+sudo apt install \
+docker.io \
+ansible
+gnupg software-properties-common curl terraform (terraform and some dependencies)
+
+
+pip3 install docker
+```
+
+
 ### node3
 ```
 apt-get install libgflags-dev

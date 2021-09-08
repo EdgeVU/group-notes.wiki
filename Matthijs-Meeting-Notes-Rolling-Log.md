@@ -1,3 +1,14 @@
+# 08-09-2021
+Matthijs, Animesh and Alex on what to do next after the reference architecture paper got rejected at SEC.
+* The reviewers did like the paper, and thought it was a novel idea, however an implementation of some sorts is required according to them for SEC.
+* Next target: ICDCS conference (deadline most likely January 2022), and if that fails TPDS journal.
+  * Most likely a 11 page limit including references.
+  * Implement the feedback from the SEC reviewers
+  * Shorten the references to 1 page and 
+  * Replace the application-specific architecture section with a benchmark part for which you then have ~3 pages
+* Matthijs is currently working on a benchmark suite for cloud-edge-endpoint. This 
+
+
 # 08-07-2021
 Matthijs, Animesh and Alex discuss the just submitted reference architecture paper (what went right / wrong), and what to do in the next couple of months.
 * The NWO Klein grant proposal has 3 requirements for Matthijs: A reference architecture (which we already did), an offloading model (what are the dimensions for edge continuum offloading) and a RM portfolio scheduling system. 

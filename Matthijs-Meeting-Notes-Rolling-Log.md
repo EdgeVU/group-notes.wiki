@@ -1,13 +1,14 @@
 # 08-09-2021
 Matthijs, Animesh and Alex on what to do next after the reference architecture paper got rejected at SEC.
 * The reviewers did like the paper, and thought it was a novel idea, however an implementation of some sorts is required according to them for SEC.
-* Next target: ICDCS conference (deadline most likely January 2022), and if that fails TPDS journal.
+* Next target: [ICDCS conference](https://icdcs2022.icdcs.org/) (deadline most likely January 2022), and if that fails TPDS journal.
   * Most likely a 11 page limit including references.
   * Implement the feedback from the SEC reviewers
-  * Shorten the references to 1 page and 
+  * Shorten the references to 1 page
   * Replace the application-specific architecture section with a benchmark part for which you then have ~3 pages
-* Matthijs is currently working on a benchmark suite for cloud-edge-endpoint. This 
-
+* Matthijs is currently working on a benchmark suite for cloud-edge-endpoint. This allows one to deploy applications on cloud/edge/endpoint and get both system (KubeEdge) and application (inside container) level metrics.
+  * Prepare a ML terraform / KubeEdge benchmark for the paper, and build this system on top of the reference architecture (figure 2 in the paper). Map to all boxes of the architecture
+  * Be able to run cloud-only, edge-only, endpoint-only and combinations between those to relate to the reference architecture. For this we will use Tensorflow and Tensorflow-lite. The goal is to show what the trade-offs are, so show all possibilities and do not make a Tensorflow vs Lite argument ourselves.
 
 # 08-07-2021
 Matthijs, Animesh and Alex discuss the just submitted reference architecture paper (what went right / wrong), and what to do in the next couple of months.

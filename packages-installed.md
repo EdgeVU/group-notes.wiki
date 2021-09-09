@@ -4,8 +4,9 @@
 ```
 sudo apt install \
 docker.io \
-ansible
-gnupg software-properties-common curl terraform (terraform and some dependencies)
+ansible \
+gnupg software-properties-common curl terraform \
+cpu-checker 
 
 pip3 install docker
 ```

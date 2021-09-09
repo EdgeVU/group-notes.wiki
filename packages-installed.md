@@ -2,11 +2,12 @@
 * qemu (from [source](https://www.qemu.org/download/))
 
 ```
-sudo apt install \
-docker.io \
-ansible \
-gnupg software-properties-common curl terraform \
-cpu-checker 
+sudo apt install ...
+docker.io
+ansible
+gnupg software-properties-common curl terraform (terraform and its dependencies)
+cpu-checker (for kvm)
+qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils (kvm / libvirt)
 
 pip3 install docker
 ```

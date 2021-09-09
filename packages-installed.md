@@ -8,6 +8,7 @@ ansible
 gnupg software-properties-common curl terraform (terraform and its dependencies)
 cpu-checker (for kvm)
 qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils (kvm / libvirt)
+meson
 
 pip3 install docker
 ```

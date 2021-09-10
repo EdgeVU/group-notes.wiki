@@ -1,15 +1,19 @@
 ### node 1
-* qemu (from [source](https://www.qemu.org/download/))
+From source:
+* [qemu](https://www.qemu.org/download/)
 
+**sudo apt install**
 ```
-sudo apt install ...
 docker.io
 ansible
 gnupg software-properties-common curl terraform (terraform and its dependencies)
 qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils (kvm / libvirt)
 meson (for building qemu from source)
+```
 
-pip3 install docker
+**pip3 install**
+```
+docker
 ```
 
 

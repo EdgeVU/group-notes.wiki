@@ -6,10 +6,8 @@ sudo apt install ...
 docker.io
 ansible
 gnupg software-properties-common curl terraform (terraform and its dependencies)
-cpu-checker (for kvm)
 qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils (kvm / libvirt)
-meson
-virt-manager
+meson (for building qemu from source)
 
 pip3 install docker
 ```

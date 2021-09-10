@@ -1,3 +1,14 @@
+# 10-09-2021
+Meeting with Matthijs and Animesh in the morning, followed by a SPEC edge meeting with Auday and Alessandro.
+* Auday's paper: Add the ML use-case text before the next SPEC meeting (September 24)
+  * Also share the source for the reference architecture image via Google Drive & notify via mail
+  * At some point Matthijs needs to add the reference architecture section to the paper, but how should it be made different compared to the reference architecture paper itself?
+* For the new ref.arch paper we replace the application-specific architecture section with experiments using the edge benchmark, but we need applications for the benchmark. Matthijs works on an ML application, Alessandro / Auday / Bjarne can provide an IIoT application
+  * Meeting at 17 September to further discuss this
+* What applications can further be added? What is already out there? Maybe someone in the SPEC edge group has something
+* Matthijs will show a demo of the edge benchmark in 2 weeks (September 24)
+
+
 # 08-09-2021
 Matthijs, Animesh and Alex on what to do next after the reference architecture paper got rejected at SEC.
 * The reviewers did like the paper, and thought it was a novel idea, however an implementation of some sorts is required according to them for SEC.
@@ -9,6 +20,7 @@ Matthijs, Animesh and Alex on what to do next after the reference architecture p
 * Matthijs is currently working on a benchmark suite for cloud-edge-endpoint. This allows one to deploy applications on cloud/edge/endpoint and get both system (KubeEdge) and application (inside container) level metrics.
   * Prepare a ML terraform / KubeEdge benchmark for the paper, and build this system on top of the reference architecture (figure 2 in the paper). Map to all boxes of the architecture
   * Be able to run cloud-only, edge-only, endpoint-only and combinations between those to relate to the reference architecture. For this we will use Tensorflow and Tensorflow-lite. The goal is to show what the trade-offs are, so show all possibilities and do not make a Tensorflow vs Lite argument ourselves.
+
 
 # 08-07-2021
 Matthijs, Animesh and Alex discuss the just submitted reference architecture paper (what went right / wrong), and what to do in the next couple of months.

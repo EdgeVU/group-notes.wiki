@@ -1,3 +1,12 @@
+# 23-09-2021
+Meeting with Matthijs and Animesh in the morning, followed by a meeting with Alex.
+* Tuesday October 5: Give a small presentation (5-10 min) for the IntroCS course about what you're working on and how it impacts society to motivate students.
+  * Idea: Edge computing -> Low latency (see paper on this). Can be used for every application
+  * Story: Using web services -> running somewhere = cloud -> data centers are relatively far away -> what about 'smaller' clouds closerby
+  * [Link](https://drive.google.com/drive/u/0/folders/1S-Dhhz_jPmRJrX0azmsooqzqluCg0eqt) to talks of previous year
+* For the ref.arch, what about TinyML, TinyOS etc, are these covered by our design?
+* Can we use [The Web Conf](https://www2022.thewebconf.org/important-dates-for-authors/) (previously known as WWW conf.) as intermediate deadline before ICDCS? October 21 is deadline, but January 13 is reply which is same date as ICDCS so probably not usable.
+
 # 10-09-2021
 Meeting with Matthijs and Animesh in the morning, followed by a SPEC edge meeting with Auday and Alessandro.
 * Auday's paper: Add the ML use-case text before the next SPEC meeting (September 24)

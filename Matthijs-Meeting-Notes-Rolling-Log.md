@@ -6,6 +6,7 @@ Meeting with Matthijs and Animesh in the morning, followed by a meeting with Ale
   * [Link](https://drive.google.com/drive/u/0/folders/1S-Dhhz_jPmRJrX0azmsooqzqluCg0eqt) to talks of previous year
 * For the ref.arch, what about TinyML, TinyOS etc, are these covered by our design?
 * Can we use [The Web Conf](https://www2022.thewebconf.org/important-dates-for-authors/) (previously known as WWW conf.) as intermediate deadline before ICDCS? October 21 is deadline, but January 13 is reply which is same date as ICDCS so probably not usable.
+* Benchmark: Add more metrics, time to deploy edge container, communication delay etc. What is causing this delay, try to understand this in-depth. Possibly collaborate with Erwin who is working on understanding K8s performance.
 
 # 10-09-2021
 Meeting with Matthijs and Animesh in the morning, followed by a SPEC edge meeting with Auday and Alessandro.

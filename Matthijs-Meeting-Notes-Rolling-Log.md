@@ -1,3 +1,19 @@
+# 30-09-2021
+Meeting with Matthijs and Animesh in the morning, followed by a PhD groupmeeting including Alex.
+* Update the ref-arch paper: Make a new overleaf and change to ICDCS format
+* Ref-arch experiments:
+  * Different infrastructure: Deploy on cloud-only, edge-only, endpoint-only
+  * Different applications: ML, pathstore (or cstore), Clownfish (video analysis, project from Lin Wang), IIoT (Bjarne and Alessandro)
+  * Different metrics: Network latency / throughput, CPU and memory usage, total time etc. How do these help us to make better decisions.
+  * We only use KubeEdge, not other edge resource managers discussed in the paper. KubeEdge represents a large group of Kubernetes-based resource managers, and implementing more systems would take lots of time and not add much to this paper. However it is future work for a benchmarking paper or similar
+  * Can we present the internal state of the benchmark implementation as some nice object? Coupling physical machines with VMs etc
+* Schedule: 
+  1. Add support for multiple physical machines
+  2. Add cloud-only, edge-only and endpoint-only deployment models
+  3. Add network delays between VMs (meeting with Animesh and Lin on this)
+  4. Add more metrics and apps
+
+
 # 23-09-2021
 Meeting with Matthijs and Animesh in the morning, followed by a meeting with Alex.
 * Tuesday October 5: Give a small presentation (5-10 min) for the IntroCS course about what you're working on and how it impacts society to motivate students.

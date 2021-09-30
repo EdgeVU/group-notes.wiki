@@ -7,12 +7,17 @@ Meeting with Matthijs and Animesh in the morning, followed by a PhD groupmeeting
   * Different metrics: Network latency / throughput, CPU and memory usage, total time etc. How do these help us to make better decisions.
   * We only use KubeEdge, not other edge resource managers discussed in the paper. KubeEdge represents a large group of Kubernetes-based resource managers, and implementing more systems would take lots of time and not add much to this paper. However it is future work for a benchmarking paper or similar
   * Can we present the internal state of the benchmark implementation as some nice object? Coupling physical machines with VMs etc
+  * If we have time left: Add a multiplexer experiment, multiple different applications instead of the current homogeneous approach. Run more than 1 app per node as we have now.
+  * Experimental setup: Really try to run at least 1 experiment on Chameleon. That makes our setup legit, reviewers won't question our setup. Other experiments can be run on our infrastructure, but at least the first should be run on Chameleon. **Email Kate Katarzyna for access, and that I will be the technical contact point for our group**
 * Schedule: 
   1. Add support for multiple physical machines
   2. Add cloud-only, edge-only and endpoint-only deployment models
   3. Add network delays between VMs (meeting with Animesh and Lin on this)
   4. Add more metrics and apps
-
+* Future work 
+  * Performance of Kubernetes scheduler: It is a 2 phase scheduler, first select candidate nodes using constraints specified by job, then select the best node using info on current usage. Does adding more constraints slow the scheduler down? Or does it become slow if you add no constraints and the pool of candidate nodes is very large
+  * Dynamic edge scheduler: Besides CPU and memory usage, also take network delays / throughput into account. Don't put all jobs which need to send lots of data from cloud <-> edge on the same edge node. And what about a constraint such as 'put me on an edge node 10ms from the cloud'? That's not possible at the moment.
+* Possible Master thesis supervision with Jesse: Running serverless games from Jesse on my cloud/edge infrastructure. This requires the installation of OpenWhisk for example to run serverless jobs. Plan meeting with Jesse
 
 # 23-09-2021
 Meeting with Matthijs and Animesh in the morning, followed by a meeting with Alex.

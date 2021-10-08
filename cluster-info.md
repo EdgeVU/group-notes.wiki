@@ -73,6 +73,31 @@ IB network
   * 10.10.1.102
   * 10.10.1.101 
 
+`al01` has following 
+```shell
+  IPv4 address for br-fb53e8de1dd2: 172.18.0.1
+  IPv4 address for docker0:         172.17.0.1
+  IPv4 address for docker_gwbridge: 172.19.0.1
+  IPv4 address for eno1:            192.168.1.100
+  IPv4 address for eno2:            130.37.193.10
+  IPv6 address for eno2:            2001:610:110:6e1::a
+  IPv4 address for ibs2f1:          10.10.1.100
+  IPv4 address for tun0:            10.8.0.3
+
+atr@al01:~$ ifconfig eno2 
+eno2: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 130.37.193.10  netmask 255.255.255.0  broadcast 130.37.193.255
+        inet6 2001:610:110:6e1::a  prefixlen 128  scopeid 0x0<global>
+        inet6 fe80::3eec:efff:fe04:c317  prefixlen 64  scopeid 0x20<link>
+        ether 3c:ec:ef:04:c3:17  txqueuelen 1000  (Ethernet)
+        RX packets 989652951  bytes 974806124551 (974.8 GB)
+        RX errors 0  dropped 505195  overruns 0  frame 0
+        TX packets 203380698  bytes 77332779571 (77.3 GB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device memory 0xaae00000-aae1ffff  
+
+
+``` 
 ### Hostnames 
 This file has been copied to all hosts `/etc/hosts`, please check the hostname and convention here: 
 ```

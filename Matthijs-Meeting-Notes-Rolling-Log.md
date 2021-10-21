@@ -1,3 +1,12 @@
+# 21-10-2021
+Meeting with Matthijs and Animesh.
+* The benchmark can be deployed on multiple physical machines to emulate more virtual cloud/edge/endpoint nodes. Edge deployment and endpoint-only deployment work, and cloud deployment will work before the weekend.
+* Then add metrics, so we can get an idea on how to write the experimental section in the paper
+  * e.g. Data exchanged and CPU usage between cloud / edge / endpoint
+  * Create a container per edge node that listens to all MQTT topics and all traffic -> calculate network usage.
+* Only when all deployment modes and metrics work, go use more applications than ML and IIoT
+* Add network delay between VMs and containers. Requires to run the endpoint containers inside of a VM.
+
 # 30-09-2021
 Meeting with Matthijs and Animesh in the morning, followed by a PhD groupmeeting including Alex.
 * Update the ref-arch paper: Make a new overleaf and change to ICDCS format

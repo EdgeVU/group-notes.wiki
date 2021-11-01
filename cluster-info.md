@@ -239,3 +239,24 @@ System Configuration
 * Boot Drive: 480GB Intel SATA SSD D3-S4510
 * NIC: Mellanox Bluefield (ConnectX-5 generation)
 * PCIe ports: 4 x x16; 1 x x8
+
+# Raspberry Pi 
+How to setup a raspberry Pi. The goal is to be able to SSH into it using a USB-C -> USB-A/C connection to your PC, which is also used for power.
+
+1. Connect the power and a monitor to the Pi, and boot. Internet is not needed. Remember your username and password
+2. Add `dtoverlay=dwc2` to /boot/config.txt
+3. Add `modules-load=dwc2,g_ether` to /boot/cmdline.txt
+4. Reboot
+5. Edit /etc/dhcpcd.conf to set a static IP, similar to this:
+```
+# Example static IP configuration:
+interface usb0
+static ip_address=192.168.100.10/24
+static routers=192.168.100.1
+static domain_name_servers=8.8.8.8
+```
+6. Shut the Pi down and connect it to a PC (using USB for example)
+7. Your PC will attempt to connect to the Raspberry Pi via the wired link. Open the settings of this network, and on the IPv4 tab (this was tested on Ubuntu) change the following:
+  - IPv4 Method: Manual
+  - Create a new address entry: Address = 192.168.100.11. Netmask = 24 (same as 255.255.255.0). Gateway = 192.168.100.1
+8. Now the connection should be established. Open a terminal, `ping 192.168.100.10` to test the connection, if that works then `ssh pi@192.168.100.10` to get access to the Pi over SSH.

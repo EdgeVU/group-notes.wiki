@@ -1,8 +1,26 @@
+# 11-11-2021
+Meeting with Matthijs and Animesh in the morning, followed by a PhD group meeting including Alex.
+* Communication delay between VMs is implemented, what values to choose
+  * We have 1 paper with latency values for local, regional, etc: https://dl.acm.org/doi/pdf/10.1145/3472883.3487004 (page 4)
+  * Try to find multiple papers with latency numbers, take the average of 2/3 papers
+  * Best: Do an invariance study as a survey. Take many papers which talk about this, and perform analysis. These papers are high profile, high citation. Maybe something for in the future. (names such as Carey Williamson)
+* Benchmark figure
+  * Indicate more clearly that there can be 0/1/many VMs and containers by placing boxes behind each other
+  * Show the most general setup in the picture, a clear overview. Make it flexible
+  * Arrows aren't mirrored and perfectly aligned in the figure (both horizontal and vertical)
+  * Make sure each machine box looks the same. Maybe remove the mirror to highlight infinite scalability
+* Benchmark API
+  * Define the API clearly in a table. This has the benefit that it's easier to understand for new people, and you can check if you overlooked something
+
+
+
+
+
 # 21-10-2021
 Meeting with Matthijs and Animesh.
 * The benchmark can be deployed on multiple physical machines to emulate more virtual cloud/edge/endpoint nodes. Edge deployment and endpoint-only deployment work, and cloud deployment will work before the weekend.
 * Then add metrics, so we can get an idea on how to write the experimental section in the paper
-  * e.g. Data exchanged and CPU usage between cloud / edge / endpoint
+  * e.g. Data exchanged and CPU usage between cloud/edge/endpoint
   * Create a container per edge node that listens to all MQTT topics and all traffic -> calculate network usage.
 * Only when all deployment modes and metrics work, go use more applications than ML and IIoT
 * Add network delay between VMs and containers. Requires to run the endpoint containers inside of a VM.

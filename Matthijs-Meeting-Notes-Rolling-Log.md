@@ -1,5 +1,7 @@
 # 11-11-2021
 Meeting with Matthijs and Animesh in the morning, followed by a PhD group meeting including Alex.
+
+### Reference architecture paper
 * Communication delay between VMs is implemented, what values to choose
   * We have 1 paper with latency values for local, regional, etc: https://dl.acm.org/doi/pdf/10.1145/3472883.3487004 (page 4)
   * Try to find multiple papers with latency numbers, take the average of 2/3 papers
@@ -12,8 +14,16 @@ Meeting with Matthijs and Animesh in the morning, followed by a PhD group meetin
 * Benchmark API
   * Define the API clearly in a table. This has the benefit that it's easier to understand for new people, and you can check if you overlooked something
 
-
-
+### Beyond cloud computing survey
+* In the page budget, mark pages for tech report
+  * And make a new section below the main page budget showing extra tech report pages
+* Mark on each page who does what
+* Make the 'methodology' section a separate section. Nothing technical should be part of the introduction
+* Related work: Early on you can incorporate this in the introduction. You can't make a separate section about this at the start because you haven't yet explained all technical details required to understand the comparison
+  * The main related work section should be at the end instead
+* The 'beyond cloud computing' section should start immediately after the intro. You should not wait for 8 pages or more before explaining the main topic of the paper
+  * In the current 1st page budget draft, add page 7 between sec 3 and sec 3.1. Explain in 1 page what cloud computing problems are, use lots of references. Do not explain stuff that you can just reference. It's mostly about a table.
+  * You can talk a small bit about SLA in the cloud section when talking about metrics
 
 
 # 21-10-2021

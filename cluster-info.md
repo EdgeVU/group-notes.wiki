@@ -1,4 +1,6 @@
 ### Events 
+  * Nov 11th, 2021 - node 4 and node5 are operational 
+  * node 3 is also updated. 
   * node 1 is upgraded to 5.12+ (deb packages in atr@node1:/home/atr/linux-v5.12, compiled as https://wiki.ubuntu.com/KernelTeam/GitKernelBuild) 
   * 
 ### Cluster users 
@@ -22,6 +24,39 @@ if you are installing a new package with sudo apt-get on one machine, please mak
 
 [[packages installed]]
 
+## On a freshly installed machine 
+  1. Make your account using atl account 
+  2. change default text editor 
+```
+sudo update-alternatives --config editor
+```
+3. Enable passwordless sudo 
+```
+%sudo   ALL=(ALL) NOPASSWD: ALL
+```
+4. Disable password login (if needed, we have this on al01) 
+
+in `/etc/ssh/ssd_config` 
+
+```
+PasswordAuthentication no
+PubkeyAuthentication yes
+
+```
+5. Put the name and IP in all nodes /etc/hosts file 
+```
+atr@al01:~$ cat /etc/hosts
+127.0.0.1 localhost
+#127.0.1.1 al01
+192.168.1.100 al01
+192.168.1.100 node0
+192.168.1.101 node1
+192.168.1.102 node2
+192.168.1.103 node3
+192.168.1.104 node4
+192.168.1.105 node5
+```
+   
 ## How to access 
 Ask us to setup an account for you. Send us a username (you) and your ssh public key. No password access please. 
 

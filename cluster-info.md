@@ -121,6 +121,30 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
+### How to setup a new node
+1. Plugin a usb-stick with ubuntu-server iso
+2. Plugin a monitor / keyboard / mouse
+3. Boot the server
+4. Enter bios, disable hyperthread and move usb-stick to the top of the boot order
+5. Restart and boot ubuntu server. Install on a non-nvme SSD if possible
+6. Set hostname to nodeX, username to atl and password to ...
+7. `ip a` to get your ethernet interface, then `ethtool eno1` to check if ethernet connection is detected
+8. Set the static IP. You can do this in many ways, one way is to use netplan. Edit /etc/netplan/00-installer-config.yaml to look as follows, with X being your node number
+```
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    eno1:
+      addresses:
+      - 192.168.1.10X/16
+      gateway4: 192.168.1.100
+      nameservers:
+        addresses: [1.1.1.1, 8.8.8.8]
+        search: []
+  version: 2
+```
+9. Set the configuration: `sudo netplan generate` and `sudo netplan apply`
+
 ### To make NAT work
 (needed on the head node after reboot)
 This is not persistent

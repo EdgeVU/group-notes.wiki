@@ -323,6 +323,10 @@ sudo ufw show added
 ```
 sudo ufw status verbose
 ```
+8. Allow traffic from other nodes to be forwarded to the internet
+```
+sudo ufw route allow in on eno1 out on eno2
+```
 
 ## Specs
 

@@ -1,4 +1,5 @@
 ### Events 
+  * Enable firewall on headnode al01. Only port 22 traffic is allowed in.
   * Nov 11th, 2021 - node 4 and node5 are operational 
   * node 3 is also updated. 
   * node 1 is upgraded to 5.12+ (deb packages in atr@node1:/home/atr/linux-v5.12, compiled as https://wiki.ubuntu.com/KernelTeam/GitKernelBuild) 
@@ -288,6 +289,40 @@ atr@node1:/mnt/nfs$
 
 ## InfiniBand details 
 [[infiniband-setup]]
+
+## Firewall Config
+
+1. First allow all traffic by default
+```
+sudo ufw default allow all
+sudo ufw default deny all
+```
+2. Allow incoming traffic on port 22 at top priority
+```
+sudo ufw insert 1 allow from any proto tcp to any port 22
+```
+3. Deny incoming traffic on all other ports on interface eno2 (connection to internet)
+```
+sudo ufw deny in on eno2
+```
+4. Commands to enable or disable firewall
+```
+sudo ufw enable
+sudo ufw disable
+```
+5. Commands to delete rules
+```
+sudo ufw status numbered
+sudo ufw delete <number>
+```
+6. Command to see added rules without enabling firewall
+```
+sudo ufw show added
+```
+7. Command to see default rules
+```
+sudo ufw status verbose
+```
 
 ## Specs
 

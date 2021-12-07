@@ -201,6 +201,8 @@ in /etc/netplan
 
 delete user: `sudo userdel -f -r [???]`
 
+add user to the sudo group: usermod -aG sudo id 
+
 
 On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. After a user is created, change its password 
 ```bash 

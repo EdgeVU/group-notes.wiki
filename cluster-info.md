@@ -366,5 +366,6 @@ static domain_name_servers=8.8.8.8
 8. Now the connection should be established. Open a terminal, `ping 192.168.100.10` to test the connection, if that works then `ssh pi@192.168.100.10` to get access to the Pi over SSH.
 
 ## Network boot deployment
-1. Enable network booting on the Raspberry Pi. Connect it to a PC via USB and connect it to ethernet as we will download packages. Follow this [tutorial](https://warmestrobot.com/blog/2021/6/21/raspberry-pi-network-boot-guide) to enable network booting on the Pi. Finally, reboot the Pi, SSH back into it and check if the default boot option is set to network booting: `vcgencmd bootloader_config` should contain the line `BOOT_ORDER=0xf21`.
+1. Update the Pi: `sudo apt update && sudo apt full-upgrade && sudo apt install rpi-eeprom && sudo apt autoremove`.
+2. Enable network booting on the Raspberry Pi. Connect it to a PC via USB and connect it to ethernet as we will download packages. Follow this [tutorial](https://warmestrobot.com/blog/2021/6/21/raspberry-pi-network-boot-guide) to enable network booting on the Pi. Finally, reboot the Pi, SSH back into it and check if the default boot option is set to network booting: `vcgencmd bootloader_config` should contain the line `BOOT_ORDER=0xf21`.
 2. 

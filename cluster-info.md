@@ -341,8 +341,12 @@ System Configuration
 * PCIe ports: 4 x x16; 1 x x8
 
 # Raspberry Pi 
-How to setup a raspberry Pi. The goal is to be able to SSH into it using a USB-C -> USB-A/C connection to your PC, which is also used for power.
+Deployment phases of the Raspberry Pi:
+1. By default, a Raspberry Pi 4 can only boot using a dedicated power cable, and a monitor cable (e.g. HDMI).
+2. We want to enable booting a Pi without a dedicated power cable, using only USB-C -> USB-A/C connected to a PC. With this, you can operate a Pi by SSH'ing from your PC. This step is needed to install everything necessary for network booting.
+3. Finally, we want to enable network booting so a Pi is connected with an ethernet cable to a network switch in the cluster (and so to the head node). This allows us to stop using the Pi's SD card by storing the OS on the head node. The Pi gets its power from a USB hub.
 
+## USB deployment
 1. Connect the power and a monitor to the Pi, and boot. Internet is not needed. Remember your username and password
 2. Add `dtoverlay=dwc2` to /boot/config.txt
 3. Add `modules-load=dwc2,g_ether` to /boot/cmdline.txt
@@ -360,3 +364,6 @@ static domain_name_servers=8.8.8.8
   - IPv4 Method: Manual
   - Create a new address entry: Address = 192.168.100.11. Netmask = 24 (same as 255.255.255.0). Gateway = 192.168.100.1
 8. Now the connection should be established. Open a terminal, `ping 192.168.100.10` to test the connection, if that works then `ssh pi@192.168.100.10` to get access to the Pi over SSH.
+
+## Network boot deployment
+.

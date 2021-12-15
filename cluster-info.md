@@ -163,10 +163,10 @@ ff02::2 ip6-allrouters
 3. Boot the server
 4. Enter bios, disable hyperthread and move usb-stick to the top of the boot order
 5. Restart and boot ubuntu server.
-    a. Install on a non-nvme SSD if possible.
-    b. Do not use the LVM option during partitioning.
-    c. Use separate partitions for / and /home. This allows us to retain user data after we nuke the OS.
-    d. Use 200GB for the root partition. The rest for /home.
+    1. Install on a non-nvme SSD if possible.
+    2. Do not use the LVM option during partitioning.
+    3. Use separate partitions for / and /home. This allows us to retain user data after we nuke the OS.
+    4. Use 200GB for the root partition. The rest for /home.
 6. Set hostname to nodeX, username to atl and password to ...
 7. `ip a` to get your ethernet interface, then `ethtool eno1` to check if ethernet connection is detected
 8. Set the static IP. You can do this in many ways, one way is to use netplan. Edit /etc/netplan/00-installer-config.yaml to look as follows, with X being your node number

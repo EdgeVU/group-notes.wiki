@@ -201,12 +201,27 @@ in /etc/netplan
 2. sudo systemctl restart systemd=network
 
 ## How to add a new user with sudo access 
-`sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr`
+```
+# Give access to the head node
+# Do on the head node:
+sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr # Create user
+usermod -aG sudo id                                    # Add user to sudo group
+sudo su - atr                                          # Login as that user
+mkdir .ssh && vim .ssh/authorized_keys                 # Create ssh files, paste public key here
+
+# Give user access to other nodes
+# On the head node:
+sudo su - atr                                          # Login as that user
+ssh-keygen -t rsa -b 4096                              # Create public key to forward to worker nodes
+
+# On the worker node
+sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr # Create user
+usermod -aG sudo id                                    # Add user to sudo group
+sudo su - atr                                          # Login as that user
+mkdir .ssh && vim .ssh/authorized_keys                 # Create ssh files, paste public key and key from head node here
+```
 
 delete user: `sudo userdel -f -r [???]`
-
-add user to the sudo group: usermod -aG sudo id 
-
 
 On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to create the user on machines. After a user is created, change its password 
 ```bash 

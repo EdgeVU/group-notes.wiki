@@ -238,12 +238,12 @@ There is a `gst` (guest) account that we should give out to anyone who wants to 
 ```shell 
 # as authorized user 
 sudo useradd -s /bin/bash -d /home/gst/ -m gst 
-sudo su - gst 
 sudo visudo 
 # in the editor add the following line and save, gives access to qemu without password on sudo 
 gst     ALL=(ALL) NOPASSWD: /usr/local/bin/qemu-system-x86_64
 
 # as gst, add the public keys in the authorized_keys 
+sudo su - gst 
 $ mkdir .ssh && vim .ssh/authorized_keys
 ```
 

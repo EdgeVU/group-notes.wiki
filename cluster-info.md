@@ -201,6 +201,7 @@ in /etc/netplan
 2. sudo systemctl restart systemd=network
 
 ## How to add a new user with sudo access 
+
 ```
 # Give access to the head node
 # Do on the head node:
@@ -232,6 +233,19 @@ $ (as root) passwd new_user
 ~*note* we may want to share this with students and let them do their own user account management.~
 
 There is a `gst` (guest) account that we should give out to anyone who wants to do experiments. It does not have sudo acccees, but can start qemu-system-x86. 
+
+## How to add a new user WITHOUT sudo access but selective sudo access on commands 
+```shell 
+# as authorized user 
+sudo useradd -s /bin/bash -d /home/gst/ -m gst 
+sudo su - gst 
+sudo visudo 
+# in the editor add the following line and save, gives access to qemu without password on sudo 
+gst     ALL=(ALL) NOPASSWD: /usr/local/bin/qemu-system-x86_64
+
+# as gst, add the public keys in the authorized_keys 
+$ mkdir .ssh && vim .ssh/authorized_keys
+```
 
 ## How to power cycle and reboot machines and use IPMI tools 
 Get to the al01 node. From there (broken atm): 

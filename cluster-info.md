@@ -246,6 +246,119 @@ gst     ALL=(ALL) NOPASSWD: /usr/local/bin/qemu-system-x86_64
 sudo su - gst 
 $ mkdir .ssh && vim .ssh/authorized_keys
 ```
+# logical volumn resizing 
+https://www.linuxtechi.com/extend-lvm-partitions/
+
+on node5 
+```shell 
+gst@node5:~$ df -h / 
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  196G   33G  154G  18% /
+
+gst@node5:~$ lsblk 
+NAME                      MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+loop0                       7:0    0  55.5M  1 loop /snap/core18/2253
+loop1                       7:1    0  43.4M  1 loop /snap/snapd/14549
+loop2                       7:2    0  43.3M  1 loop /snap/snapd/14295
+loop3                       7:3    0  67.2M  1 loop /snap/lxd/21835
+loop4                       7:4    0  55.5M  1 loop /snap/core18/2284
+loop5                       7:5    0  42.2M  1 loop 
+loop6                       7:6    0  70.3M  1 loop /snap/lxd/21029
+loop7                       7:7    0  61.9M  1 loop 
+loop8                       7:8    0  61.9M  1 loop /snap/core20/1270
+loop9                       7:9    0  61.9M  1 loop /snap/core20/1328
+sda                         8:0    0 894.3G  0 disk 
+├─sda1                      8:1    0     1M  0 part 
+├─sda2                      8:2    0     1G  0 part /boot
+└─sda3                      8:3    0 893.3G  0 part 
+  └─ubuntu--vg-ubuntu--lv 253:0    0   200G  0 lvm  /
+sdb                         8:16   0 894.3G  0 disk 
+nvme0n1                   259:0    0   1.8T  0 disk 
+nvme1n1                   259:1    0   1.8T  0 disk 
+
+atr@node5:/home/atr/src/qemu-6.1.0/build$ sudo vgdisplay
+  --- Volume group ---
+  VG Name               ubuntu-vg
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  2
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                1
+  Open LV               1
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <893.25 GiB
+  PE Size               4.00 MiB
+  Total PE              228671
+  Alloc PE / Size       51200 / 200.00 GiB
+  Free  PE / Size       177471 / <693.25 GiB
+  VG UUID               5Cp5wd-YRGe-o2eX-CqU4-vEJ1-hrW9-Bpec9m
+   
+atr@node5:~$ sudo lvextend -L +690G /dev/mapper/ubuntu--vg-ubuntu--lv  
+  Size of logical volume ubuntu-vg/ubuntu-lv changed from 200.00 GiB (51200 extents) to 890.00 GiB (227840 extents).
+  Logical volume ubuntu-vg/ubuntu-lv successfully resized.
+atr@node5:~$ sudo vgdisplay
+  --- Volume group ---
+  VG Name               ubuntu-vg
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  3
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                1
+  Open LV               1
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <893.25 GiB
+  PE Size               4.00 MiB
+  Total PE              228671
+  Alloc PE / Size       227840 / 890.00 GiB
+  Free  PE / Size       831 / <3.25 GiB
+  VG UUID               5Cp5wd-YRGe-o2eX-CqU4-vEJ1-hrW9-Bpec9m
+   
+atr@node5:~$ sudo lvextend -L +3.2G /dev/mapper/ubuntu--vg-ubuntu--lv  
+  Rounding size to boundary between physical extents: 3.20 GiB.
+  Size of logical volume ubuntu-vg/ubuntu-lv changed from 890.00 GiB (227840 extents) to 893.20 GiB (228660 extents).
+  Logical volume ubuntu-vg/ubuntu-lv successfully resized.
+atr@node5:~$ sudo vgdisplay
+  --- Volume group ---
+  VG Name               ubuntu-vg
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  4
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                1
+  Open LV               1
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <893.25 GiB
+  PE Size               4.00 MiB
+  Total PE              228671
+  Alloc PE / Size       228660 / 893.20 GiB
+  Free  PE / Size       11 / 44.00 MiB
+  VG UUID               5Cp5wd-YRGe-o2eX-CqU4-vEJ1-hrW9-Bpec9m
+atr@node5:~$ sudo resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv 
+resize2fs 1.45.5 (07-Jan-2020)
+Filesystem at /dev/mapper/ubuntu--vg-ubuntu--lv is mounted on /; on-line resizing required
+old_desc_blocks = 25, new_desc_blocks = 112
+The filesystem on /dev/mapper/ubuntu--vg-ubuntu--lv is now 234147840 (4k) blocks long.
+
+atr@node5:~$ df -h / 
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  879G   33G  809G   4% /
+atr@node5:~$ 
+```
 
 ## How to power cycle and reboot machines and use IPMI tools 
 Get to the al01 node. From there (broken atm): 

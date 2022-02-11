@@ -204,8 +204,8 @@ in /etc/netplan
 ```
 # Give access to the head node
 # Do on the head node:
-sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr # Create user
-usermod -aG sudo id                                    # Add user to sudo group
+sudo useradd -s /bin/bash -d /home/atr/ -m -G sudo atr # Create user, -m is create home, and -G is to add to groups, here sudo 
+usermod -aG sudo id                                    # Add user to sudo group (not needed, if already done in the previous steps) 
 sudo su - atr                                          # Login as that user
 mkdir .ssh && vim .ssh/authorized_keys                 # Create ssh files, paste public key here
 
@@ -229,7 +229,9 @@ On nodes 2, 3 and 4 there is a default username (atl) and password. Use that to 
 $ sudo su 
 $ (as root) passwd new_user 
 ```
-*note* we may want to share this with students and let them do their own user account management. 
+~*note* we may want to share this with students and let them do their own user account management.~
+
+There is a `gst` (guest) account that we should give out to anyone who wants to do experiments. It does not have sudo acccees, but can start qemu-system-x86. 
 
 ## How to power cycle and reboot machines and use IPMI tools 
 Get to the al01 node. From there (broken atm): 

@@ -14,5 +14,4 @@
   - Full paper submission: June 25, 2021
   - http://conferences.sigcomm.org/hotnets/2021/cfp.html
 -------
-* Giulia: SEC (?)
-* Matthijs: SC (?)
+* Matthijs: [NSDI23](NSDI23) 

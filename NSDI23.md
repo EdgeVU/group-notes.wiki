@@ -10,4 +10,6 @@ Experiment heavy papers
   * https://parallel.princeton.edu/papers/micro19-shahrad.pdf (Architectural Implications of Function-as-a-Service Computing) 
   * https://www.microsoft.com/en-us/research/wp-content/uploads/2016/06/asplos12_clearing_the_clouds.pdf , Clearing the Clouds
   * https://sigops.org/s/conferences/sosp/2013/papers/p33-david.pdf, Everything You Always Wanted to Know About Synchronization but Were Afraid to Ask 
-  * 
+
+### Edge scope paper 
+  * Model-driven Cluster Resource Management for AI Workloads in Edge Clouds, https://arxiv.org/pdf/2201.07312.pdf 

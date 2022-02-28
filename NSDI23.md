@@ -15,4 +15,4 @@ Experiment heavy papers
   * Model-driven Cluster Resource Management for AI Workloads in Edge Clouds, https://arxiv.org/pdf/2201.07312.pdf 
 
 ### Survey
-  * A Survey on Edge Performance Benchmarking, https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145
+  * A Survey on Edge Performance Benchmarking, https://dl-acm-org.vu-nl.idm.oclc.org/doi/pdf/10.1145/3444692

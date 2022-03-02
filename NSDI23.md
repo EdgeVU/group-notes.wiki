@@ -1,6 +1,6 @@
 ## Prep for NSDI'23 submission 
 
-Paper repo: https://github.com/animeshtrivedi/paper-edge-scale-benchmarking 
+Paper repo: https://github.com/animeshtrivedi/paper-edge-scale-benchmarking \
 Draw.io: https://drive.google.com/file/d/18WWN2vwCKQV7SukFU3WFZnqIRRVVVSPf/view?usp=sharing
 
 ### Paper templates 

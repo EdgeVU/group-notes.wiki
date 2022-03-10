@@ -538,7 +538,7 @@ We have most of our machines in a rack in the server room in the WN building, bu
 | 8  	| Node 1        	| Node 2    	|                                                                                                                                                    	|
 | 9  	| Node 4        	| Node 3    	| Was node 3                                                                                                                                         	|
 | 10 	| Node 4        	| Node 3    	|                                                                                                                                                    	|
-| 11 	| Node 3        	| Node 4    	| Was node 4                                                                                                                                         	|
+| 11 	| Node 3        	| Node 4    	| Was node 4. PCIe needs debugging, storage won't connect.                                                                                                                                         	|
 | 12 	| Node 3        	| Node 4    	|                                                                                                                                                    	|
 | 13 	| DAS-4 1       	| Node 5    	| Was node 5                                                                                                                                         	|
 | 14 	| DAS-4 1       	| Node 6    	| Was the previous head node                                                                                                                         	|

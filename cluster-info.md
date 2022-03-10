@@ -519,6 +519,32 @@ static domain_name_servers=8.8.8.8
 2. 
 
 
-
 ## Benchmark installation
 The Raspberry Pi's run Raspbian 10 (Buster), with the armv7l instruction set. This is an 32-bit ARM instruction set! We will not run QEMU/KVM VMs on the Pi as this would be too stressful. Instead, we install KubeEdge on it and use the Pi as is.
+
+
+# Physical machines management
+We have most of our machines in a rack in the server room in the WN building, but the setup is a bit messy. Therefore, we propose the following plan:
+
+| U  	| Current setup 	| New setup 	| Comments                                                                                                                                           	|
+|----	|---------------	|-----------	|----------------------------------------------------------------------------------------------------------------------------------------------------	|
+| 1  	| -             	| -         	| Needed to route to front cables from the switch and NUC to the back                                                                                	|
+| 2  	| Node 5        	| NUC / Pi  	| Head node, with a 2U Pi x 16 mount in the back, and the NUC in the middle. <br> We can add a mount in the front in the future, for Jetsons for example. 	|
+| 3  	| -             	| NUC / Pi  	|                                                                                                                                                    	|
+| 4  	| Switch        	| Switch    	|                                                                                                                                                    	|
+| 5  	| Head node     	| Node 1    	| Was node 1                                                                                                                                         	|
+| 6  	| Head node     	| Node 1    	|                                                                                                                                                    	|
+| 7  	| Node 1        	| Node 2    	| Was node 2, at VUSec at the moment                                                                                                                 	|
+| 8  	| Node 1        	| Node 2    	|                                                                                                                                                    	|
+| 9  	| Node 4        	| Node 3    	| Was node 3                                                                                                                                         	|
+| 10 	| Node 4        	| Node 3    	|                                                                                                                                                    	|
+| 11 	| Node 3        	| Node 4    	| Was node 4                                                                                                                                         	|
+| 12 	| Node 3        	| Node 4    	|                                                                                                                                                    	|
+| 13 	| DAS-4 1       	| Node 5    	| Was node 5                                                                                                                                         	|
+| 14 	| DAS-4 1       	| Node 6    	| Was the previous head node                                                                                                                         	|
+| 15 	| DAS-4 2       	| Node 6    	|                                                                                                                                                    	|
+| 16 	| DAS-4 2       	| Node 7    	| New machine we ordered                                                                                                                             	|
+| 17 	| DAS-4 3       	| Node 7    	|                                                                                                                                                    	|
+| 18 	| DAS-4 3       	| -         	|                                                                                                                                                    	|
+| 19 	| DAS-4 4       	| -         	|                                                                                                                                                    	|
+| 20 	| DAS-4 4       	| -         	|                                                                                                                                                    	|

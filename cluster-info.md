@@ -548,3 +548,7 @@ We have most of our machines in a rack in the server room in the WN building, bu
 | 18 	| DAS-4 3       	| -         	|                                                                                                                                                    	|
 | 19 	| DAS-4 4       	| -         	|                                                                                                                                                    	|
 | 20 	| DAS-4 4       	| -         	|                                                                                                                                                    	|
+
+Note:
+* U = 1 starts right below the DAS-5 machines
+* There is a rack right beside the rack we currently use, which is full of old DAS-4 machines. If needed, we can use this rack as well.

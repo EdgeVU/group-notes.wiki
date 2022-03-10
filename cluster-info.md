@@ -528,7 +528,7 @@ We have most of our machines in a rack in the server room in the WN building, bu
 
 | U  	| Current setup 	| New setup 	| Comments                                                                                                                                           	|
 |----	|---------------	|-----------	|----------------------------------------------------------------------------------------------------------------------------------------------------	|
-| 1  	| -             	| -         	| Needed to route to front cables from the switch and NUC to the back                                                                                	|
+| 1  	| -             	| -         	| Needed to route to front cables from the switch and NUC to the back. <br> Also, the powersupply for the Pi's is taller than 2U, so this extra space is required.                                                                                	|
 | 2  	| Node 5        	| NUC / Pi  	| Head node, with a 2U Pi x 16 mount in the back, and the NUC in the middle. <br> We can add a mount in the front in the future, for Jetsons for example. 	|
 | 3  	| -             	| NUC / Pi  	|                                                                                                                                                    	|
 | 4  	| Switch        	| Switch    	|                                                                                                                                                    	|

@@ -540,8 +540,8 @@ We have most of our machines in a rack in the server room in the WN building, bu
 | 10 	| Node 4        	| Node 3    	|                                                                                                                                                    	|
 | 11 	| Node 3        	| Node 4    	| Was node 4. PCIe needs debugging, storage won't connect.                                                                                                                                         	|
 | 12 	| Node 3        	| Node 4    	|                                                                                                                                                    	|
-| 13 	| DAS-4 1       	| Node 5    	| Was node 5                                                                                                                                         	|
-| 14 	| DAS-4 1       	| Node 6    	| Was the previous head node                                                                                                                         	|
+| 13 	| Node 6       	        | Node 5    	| Was node 5                                                                                                                                         	|
+| 14 	| Node 6       	        | Node 6    	| Was the previous head node                                                                                                                         	|
 | 15 	| DAS-4 2       	| Node 6    	|                                                                                                                                                    	|
 | 16 	| DAS-4 2       	| Node 7    	| New machine we ordered                                                                                                                             	|
 | 17 	| DAS-4 3       	| Node 7    	|                                                                                                                                                    	|

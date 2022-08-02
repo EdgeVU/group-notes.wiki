@@ -90,6 +90,19 @@ Host al01
 	ProxyJump vu-ssh
 	IdentityFile ~/.ssh/al01.pub
 ```
+
+or direct ssh to al01 without the proxy jump from DAS
+
+```
+Host node4
+    HostName node4
+    User gst
+    ProxyJump gst@al01.anac.cs.vu.nl 
+    IdentityFile ~/.ssh/gst.pub
+    IdentitiesOnly yes
+    ForwardAgent yes
+```
+
 ## What is the network configuration 
 1 Gbps link is 
   * 192.168.1.100 (al01, head node) 

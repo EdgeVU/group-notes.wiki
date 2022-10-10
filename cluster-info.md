@@ -190,12 +190,19 @@ network:
     eno1:
       addresses:
       - 192.168.1.10X/16
+      # For Ubuntu 20.04
       gateway4: 192.168.1.100
+      # For Ubuntu 22.04, use this instead of gateway4
+      routes:
+      - to: default
+        via: 192.168.1.100
+      # End of changes
       nameservers:
         addresses: [1.1.1.1, 8.8.8.8]
         search: []
   version: 2
 ```
+
 9. Set the configuration: `sudo netplan generate` and `sudo netplan apply`
 
 ### To make NAT work

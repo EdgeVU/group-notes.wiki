@@ -572,3 +572,31 @@ We have most of our machines in a rack in the server room in the WN building, bu
 Note:
 * U = 1 starts right below the DAS-5 machines
 * There is a rack right beside the rack we currently use, which is full of old DAS-4 machines. If needed, we can use this rack as well.
+
+## Mount a new disk
+```
+# Check all available drives
+# For this example, the drive is called 'sdb'
+lsblk
+
+# Auto-mount disk on next reboot
+sudo vim /etc/fstab
+	- Add line like '/dev/sdb        /mnt/sdb        ext4    defaults        0       0'
+	- This will work from next reboot onward
+
+# Format disk
+sudo mkfs -t ext4 /dev/sdb
+
+# Mount by hand for now
+mkdir /mnt/sdb
+sudo mount /dev/sdb /mnt/sdb
+
+# Should show you that the drive is mounted now
+lsblk
+
+# Make a folder for your account on this drive
+# For this example, username = guest
+cd /mnt/sdb
+sudo mkdir guest
+sudo chown -R guest guest/
+```

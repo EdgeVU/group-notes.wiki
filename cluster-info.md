@@ -577,6 +577,7 @@ Note:
 ```
 # Check all available drives
 # For this example, the drive is called 'sdb'
+# If the drive is already mounted, you don't have to do anything!
 lsblk
 
 # Auto-mount disk on next reboot

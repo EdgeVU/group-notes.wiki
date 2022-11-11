@@ -594,7 +594,10 @@ sudo mount /dev/sdb /mnt/sdb
 
 # Should show you that the drive is mounted now
 lsblk
+```
 
+How to use the new mounted drive
+```
 # Make a folder for your account on this drive
 # For this example, username = guest
 cd /mnt/sdb

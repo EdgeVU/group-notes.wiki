@@ -171,7 +171,7 @@ ff02::2 ip6-allrouters
 ```
 
 ### How to setup a new node
-1. Plugin a usb-stick with ubuntu-server iso
+1. Plugin a usb-stick with ubuntu-server iso (this should also be possible remotely with netboot: see https://github.com/EdgeVU/group-notes/wiki/netboot)
 2. Plugin a monitor / keyboard / mouse
 3. Boot the server
 4. Enter bios, disable hyperthread and move usb-stick to the top of the boot order

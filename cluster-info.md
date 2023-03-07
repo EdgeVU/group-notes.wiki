@@ -203,6 +203,45 @@ network:
   version: 2
 ```
 
+For node3, custom-built kernel 5.12.0+:
+```
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    eno1:
+      dhcp4: false
+      dhcp6: false
+    ibs2f1:
+      dhcp4: no
+      addresses:
+        - 10.10.1.103/16
+      routes:
+      - to: default
+        via: 192.168.1.100
+        metric: 200
+      nameservers:
+        addresses: [1.1.1.1, 8.8.8.8]
+        search: []
+  bridges:
+    br0:
+      interfaces: [eno1]
+      addresses: [192.168.1.103/16]
+      routes:
+      - to: default
+        via: 192.168.1.100
+        metric: 100
+      mtu: 1500
+      nameservers:
+        addresses: [1.1.1.1, 8.8.8.8]
+        search: []
+      parameters:
+        stp: true
+        forward-delay: 0
+      dhcp4: false
+      dhcp6: false
+  version: 2
+```
+
 9. Set the configuration: `sudo netplan generate` and `sudo netplan apply`
 
 ### To make NAT work

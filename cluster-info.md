@@ -643,3 +643,11 @@ cd /mnt/sdb
 sudo mkdir guest
 sudo chown -R guest guest/
 ```
+
+## Mellanox SN2100 ethernet switch configuration
+The switch came with ports configured in a breakout configuration.
+I changed them to 1x100G ports in the /etc/cumulus/ports.conf file.
+Reference: https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-59/Layer-1-and-Switch-Ports/Interface-Configuration-and-Management/Switch-Port-Attributes/#breakout-ports
+
+The switch network interfaces can be configured in /etc/network/interfaces. We just want a simple bridge for all ports.
+Reference: https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-42/Layer-2/Ethernet-Bridging-VLANs/VLAN-aware-Bridge-Mode/#

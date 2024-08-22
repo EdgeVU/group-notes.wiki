@@ -105,6 +105,7 @@ Host node4
 
 ## What is the network configuration 
 1 Gbps link is 
+  * 192.168.1.9 (sn2100 ethernet switch)
   * 192.168.1.100 (al01, head node) 
   * 192.168.1.101
   * 192.168.1.102
@@ -114,7 +115,10 @@ IPMI IPs
   * 192.168.1.200 (al01, head node) 
   * 192.168.1.201
   * 192.168.1.202
-  * 192.168.1.203 
+  * 192.168.1.203
+
+100 Gbps network
+  * 10.100.1.1[nodenum]
 
 IB network 
   * 10.10.1.100 (al01, head node) 

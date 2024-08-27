@@ -655,3 +655,22 @@ Reference: https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-59
 
 The switch network interfaces can be configured in /etc/network/interfaces. We just want a simple bridge for all ports.
 Reference: https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-42/Layer-2/Ethernet-Bridging-VLANs/VLAN-aware-Bridge-Mode/#
+
+## Configuring IPMI on a new node
+Network setup with static IP.
+```
+ipmitool lan set 1 ipsrc static
+ipmitool lan set 1 ipaddr 192.168.1.2<xx>
+ipmitool lan set 1 netmask 192.168.255.255
+ipmitool lan set 1 defgw ipaddr 192.168.1.100
+ipmitool lan set 1 access on
+```
+
+Adding a new user.
+```
+ipmitool user set name 10 <username>
+ipmitool user set password 10 <password>
+ipmitool user priv 10 0x4
+ipmitool user enable 10
+ipmitool channel setaccess 1 10 link=on ipmi=on callin=on privilege=4
+```

@@ -657,6 +657,7 @@ The switch network interfaces can be configured in /etc/network/interfaces. We j
 Reference: https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-42/Layer-2/Ethernet-Bridging-VLANs/VLAN-aware-Bridge-Mode/#
 
 ## Configuring IPMI on a new node
+Reference: https://www.thomas-krenn.com/en/wiki/Configuring_IPMI_under_Linux_using_ipmitool#User_Configuration
 Network setup with static IP.
 ```
 ipmitool lan set 1 ipsrc static

@@ -551,6 +551,68 @@ System Configuration
 * NIC: Mellanox Bluefield (ConnectX-5 generation)
 * PCIe ports: 4 x x16; 1 x x8
 
+# PowerPDU
+Currently node3 is connected to a powerPDU. This PDU can measure power/energy and can be accessed on any node in the cluster through `192.168.1.78`. There are multiple ways to access the PDU detailed below. We also explain how to install the sensor.
+
+## Installation
+
+Each PowerPDU supports 10A at MOST, but has 4 sockets (allowing for multiple servers). Carefully check if a new node can be hooked up or not by FIRST testing the max power a server uses.
+
+### Stress test node (how much power does it draw)
+
+Memory:
+Workload independent.
+
+CPU:
+CPU 1x all cores: `stress-ng -c $(( $(nproc --all) * 1)) -l 100`
+CPU 4x all cores: `stress-ng -c $(( $(nproc --all) * 4)) -l 100`
+
+Cooling/other components:
+Run the CPU test of a long time; I am not sure if we can test it another way.
+
+Storage:
+Should not be >20W for each SSD
+
+Accelerators:
+TBD
+
+### How to install
+
+1. Attach PowerPDU ethernet cable to where all other nodes are connected
+2. Attach PowerPDU to power
+3. Press reset button on bottom of the PDU for 30s
+4. Ssh to atl proxy, ping to the IP specified on bottom of PDU, check with curl as well to see if this is NetIO.
+5. Make a tunnel to laptop/PC (see HTTP web app) and check if you can login.
+6. Login and go to settings and configure (1) static IP; (2) gateway to 192.168.1.x; (3) press SAVE
+7. Unplug PowerPDU, Plug it back again and see if the static IP is stil respected
+8. Plug in all servers that need to be attached to the PowerPDU. 
+9. Check if power makes sense. Should be >50W for each connected server. 
+
+### How to reset
+
+Settings -> System -> Reset power counters
+Output->Reset all plugs manually
+
+## HTTP web app
+
+Setup tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
+Open webbrowser -> network settings -> Manual proxy configuration (SOCKS Host = localhost, port = 1080, SOCKS v5)
+go to https://192.168.1.78
+
+## JSON API
+wget http://192.168.1.78/netio.json
+
+For example to get the load on all sensors, you can try:
+`for i in $(seq 1 1000); do curl http://192.168.1.78/netio.json -s | jq '.Outputs[].Load, .GlobalMeasure.EnergyStart' | grep -n ''; echo -n "Time:"; date ; done`
+Or to get the curl latency (not a realistic experiment, but gives an idea of the overhead):
+`for i in $(seq 1 1000); do curl -s https://192.168.1.78 -w '1000*%{time_total}\n' -o /dev/nul | bc | xargs echo "ms:" ; done`
+
+Always use the "Time:" timestamp as there is a bit of network latency involved. Check if the sensor has internet, timestamp should not be 1970. To measure you need to actively poll with HTTP GET requests (I recommend every 500ms as the server can not measure at lower granulity)
+
+## Other
+
+There is support for XML, URL API, Telnet, Modbus/TCP, MQTT-flex. If you want to use these enable them manually through the web app.
+
 # Raspberry Pi 
 Deployment phases of the Raspberry Pi:
 1. By default, a Raspberry Pi 4 can only boot using a dedicated power cable, and a monitor cable (e.g. HDMI).

@@ -609,6 +609,10 @@ Or to get the curl latency (not a realistic experiment, but gives an idea of the
 
 Always use the "Time:" timestamp as there is a bit of network latency involved. Check if the sensor has internet, timestamp should not be 1970. To measure you need to actively poll with HTTP GET requests (I recommend every 500ms as the server can not measure at lower granulity)
 
+You can also use software by the company itself:
+1. pip3 install netio
+2. Netio
+
 ## Other
 
 There is support for XML, URL API, Telnet, Modbus/TCP, MQTT-flex. If you want to use these enable them manually through the web app.

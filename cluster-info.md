@@ -560,21 +560,21 @@ Each PowerPDU supports 10A at MOST, but has 4 sockets (allowing for multiple ser
 
 ### Stress test node (how much power does it draw)
 
-Memory:
-Workload independent.
+Memory: <br />
+Workload independent. <br />
 
-CPU:
-CPU 1x all cores: `stress-ng -c $(( $(nproc --all) * 1)) -l 100`
-CPU 4x all cores: `stress-ng -c $(( $(nproc --all) * 4)) -l 100`
+CPU: <br />
+CPU 1x all cores: `stress-ng -c $(( $(nproc --all) * 1)) -l 100` <br />
+CPU 4x all cores: `stress-ng -c $(( $(nproc --all) * 4)) -l 100` <br />
 
-Cooling/other components:
-Run the CPU test of a long time; I am not sure if we can test it another way.
+Cooling/other components: <br />
+Run the CPU test of a long time; I am not sure if we can test it another way. <br />
 
-Storage:
-Should not be >20W for each SSD
+Storage: <br />
+Should not be >20W for each SSD <br />
 
-Accelerators:
-TBD
+Accelerators: <br />
+TBD <br />
 
 ### How to install
 
@@ -590,20 +590,20 @@ TBD
 
 ### How to reset
 
-Settings -> System -> Reset power counters
-Output->Reset all plugs manually
+Settings -> System -> Reset power counters <br />
+Output->Reset all plugs manually <br />
 
 ## HTTP web app
 
-Setup tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl
-Open webbrowser -> network settings -> Manual proxy configuration (SOCKS Host = localhost, port = 1080, SOCKS v5)
+Setup tunnel: ssh -D 1080 -q -N username@al01.anac.cs.vu.nl <br />
+Open webbrowser -> network settings -> Manual proxy configuration (SOCKS Host = localhost, port = 1080, SOCKS v5) <br />
 go to https://192.168.1.78
 
 ## JSON API
 wget http://192.168.1.78/netio.json
 
-For example to get the load on all sensors, you can try:
-`for i in $(seq 1 1000); do curl http://192.168.1.78/netio.json -s | jq '.Outputs[].Load, .GlobalMeasure.EnergyStart' | grep -n ''; echo -n "Time:"; date ; done`
+For example to get the load on all sensors, you can try: <br />
+`for i in $(seq 1 1000); do curl http://192.168.1.78/netio.json -s | jq '.Outputs[].Load, .GlobalMeasure.EnergyStart' | grep -n ''; echo -n "Time:"; date ; done` <br />
 Or to get the curl latency (not a realistic experiment, but gives an idea of the overhead):
 `for i in $(seq 1 1000); do curl -s https://192.168.1.78 -w '1000*%{time_total}\n' -o /dev/nul | bc | xargs echo "ms:" ; done`
 
